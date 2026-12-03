@@ -1,0 +1,61 @@
+name: IT Новини
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Перевірити стрічки без надсилання
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telegram-news
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Load history
+        run: |
+          state_dir="$RUNNER_TEMP/telegram-news-state"
+          if git ls-remote --exit-code origin refs/heads/bot-state; then
+            git fetch origin refs/heads/bot-state
+            git worktree add --detach "$state_dir" FETCH_HEAD
+          else
+            code=$?
+            if [ "$code" -ne 2 ]; then exit "$code"; fi
+            git worktree add --detach "$state_dir" HEAD
+          fi
+          echo "NEWS_STATE_DIR=$state_dir" >> "$GITHUB_ENV"
+
+      - name: Collect news
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          if [ "$DRY_RUN" = true ] || [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+            if [ -z "$TELEGRAM_BOT_TOKEN" ] || [ -z "$TELEGRAM_CHAT_ID" ]; then
+              echo "::notice::Додайте TELEGRAM_BOT_TOKEN і TELEGRAM_CHAT_ID, щоб увімкнути відправлення."
+            fi
+            python3 bot.py --dry-run --state "$NEWS_STATE_DIR/state.json"
+          else
+            python3 bot.py --state "$NEWS_STATE_DIR/state.json"
+          fi
+
+      - name: Save history
+        if: ${{ always() && env.NEWS_STATE_DIR != '' }}
+        working-directory: ${{ env.NEWS_STATE_DIR }}
+        run: |
+          if [ -z "$(git status --porcelain -- state.json)" ]; then exit 0; fi
+          git add -- state.json
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update sent news history'
+          git push origin HEAD:refs/heads/bot-state
