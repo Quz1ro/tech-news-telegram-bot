@@ -21,7 +21,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+      - uses: actions/checkout@9f698171ed81b15d1823a05fc7211befd50c8ae0 # v6.0.3
 
       - name: Load history
         run: |
@@ -53,9 +53,9 @@ jobs:
 
       - name: Save history
         if: ${{ always() && env.NEWS_STATE_DIR != '' }}
-        working-directory: ${{ env.NEWS_STATE_DIR }}
         run: |
-          if [ -z "$(git status --porcelain -- state.json)" ]; then exit 0; fi
-          git add -- state.json
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update sent news history'
-          git push origin HEAD:refs/heads/bot-state
+          if [ -z "$(git -C "$NEWS_STATE_DIR" status --porcelain -- state.json)" ]; then exit 0; fi
+          git -C "$NEWS_STATE_DIR" add -- state.json
+          git -C "$NEWS_STATE_DIR" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update sent news history'
+          state_commit=$(git -C "$NEWS_STATE_DIR" rev-parse HEAD)
+          git push origin "$state_commit:refs/heads/bot-state"
