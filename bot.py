@@ -56,6 +56,13 @@ BUSINESS = re.compile(
     r"онлайн|технолог|сервіс|застосун|дефенс|\b(?:IT|ІТ|AI|ШІ)\b",
     re.I,
 )
+AI_HEADLINE = re.compile(
+    r"\b(?:ШІ|ИИ|AI|LLM|OpenAI|ChatGPT|GPT|Claude|Gemini|DeepSeek|Copilot|"
+    r"нейромереж\w*|нейросет\w*|штучн\w*\s+інтелект\w*|"
+    r"искусственн\w*\s+интеллект\w*|artificial intelligence|"
+    r"машинн\w*\s+навчан\w*|machine learning)\b",
+    re.I,
+)
 BULLET = re.compile(r"^\s*[🔘🔹▪•▫]\s*")
 
 
@@ -262,6 +269,12 @@ def save_history(path, history):
     temp.replace(path)
 
 
+def news_tag(news):
+    if news.topic == "ШІ" or AI_HEADLINE.search(news.title):
+        return "#ШІ_новини"
+    return "#Загальні_новини"
+
+
 def message_text(news):
     title = html.escape(textwrap.shorten(news.title, width=280, placeholder="…"))
     link = html.escape(news.article or news.post, quote=True)
@@ -271,7 +284,7 @@ def message_text(news):
         original += f' · <a href="{html.escape(news.post, quote=True)}">{source}</a>'
     else:
         original += f" · {source}"
-    return f"<b>{html.escape(news.topic)}</b>\n\n{title}\n\n{original}"
+    return f"<b>{html.escape(news.topic)}</b>\n\n{title}\n\n{original}\n{news_tag(news)}"
 
 
 def send_message(token, chat, news):
@@ -365,7 +378,7 @@ def main():
         print(f"Нових матеріалів: {len(news)}")
         if args.dry_run:
             for item in news:
-                print(f"[{item.topic}] {item.title[:280]} — {item.article or item.post}")
+                print(f"[{item.topic}] {item.title[:280]} — {item.article or item.post} {news_tag(item)}")
             return
         for item in news:
             send_message(token, chat, item)
