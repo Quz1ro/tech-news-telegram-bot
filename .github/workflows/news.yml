@@ -54,8 +54,9 @@ jobs:
       - name: Save history
         if: ${{ always() && env.NEWS_STATE_DIR != '' }}
         run: |
-          if [ -z "$(git -C "$NEWS_STATE_DIR" status --porcelain -- state.json)" ]; then exit 0; fi
-          git -C "$NEWS_STATE_DIR" add -- state.json
+          if [ ! -f "$NEWS_STATE_DIR/state.json" ]; then exit 0; fi
+          git -C "$NEWS_STATE_DIR" add -f -- state.json
+          if git -C "$NEWS_STATE_DIR" diff --cached --quiet -- state.json; then exit 0; fi
           git -C "$NEWS_STATE_DIR" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update sent news history'
           state_commit=$(git -C "$NEWS_STATE_DIR" rev-parse HEAD)
           git push origin "$state_commit:refs/heads/bot-state"
