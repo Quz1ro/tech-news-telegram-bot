@@ -1,0 +1,24 @@
+[Unit]
+Description=IT Новини Telegram bot
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=tech-news
+Group=tech-news
+WorkingDirectory=/opt/tech-news-telegram-bot
+EnvironmentFile=/etc/tech-news-telegram-bot.env
+StateDirectory=tech-news-telegram-bot
+StateDirectoryMode=0700
+ExecStart=/usr/bin/python3 -u /opt/tech-news-telegram-bot/bot.py --watch --state /var/lib/tech-news-telegram-bot/state.json
+Restart=always
+RestartSec=15s
+UMask=0077
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectHome=yes
+ProtectSystem=strict
+
+[Install]
+WantedBy=multi-user.target

@@ -6,9 +6,11 @@ import os
 import re
 import sys
 import textwrap
+import time
 import unicodedata
 import xml.etree.ElementTree as ET
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
 from difflib import SequenceMatcher
@@ -287,6 +289,12 @@ def message_text(news):
     return f"<b>{html.escape(news.topic)}</b>\n\n{title}\n\n{original}\n{news_tag(news)}"
 
 
+class TelegramRateLimit(RuntimeError):
+    def __init__(self, retry_after):
+        super().__init__(f"Telegram обмежив надсилання. Пауза {retry_after} с")
+        self.retry_after = retry_after
+
+
 def send_message(token, chat, news):
     body = json.dumps({
         "chat_id": chat,
@@ -306,9 +314,17 @@ def send_message(token, chat, news):
         # Log only known reasons. The request URL contains the bot token.
         try:
             payload = json.load(error)
-            description = payload.get("description", "").casefold() if isinstance(payload, dict) else ""
-        except (OSError, ValueError, AttributeError):
-            description = ""
+        except (OSError, ValueError):
+            payload = {}
+        if not isinstance(payload, dict):
+            payload = {}
+        if error.code == 429:
+            parameters = payload.get("parameters")
+            retry_after = parameters.get("retry_after") if isinstance(parameters, dict) else None
+            if not isinstance(retry_after, int) or retry_after <= 0:
+                retry_after = 60
+            raise TelegramRateLimit(retry_after) from None
+        description = str(payload.get("description", "")).casefold()
         reasons = {
             "chat not found": "чат не знайдено. Перевірте TELEGRAM_CHAT_ID і натисніть Start у чаті з ботом",
             "bot was blocked by the user": "бот заблокований одержувачем",
@@ -327,20 +343,26 @@ def send_message(token, chat, news):
         raise RuntimeError("Telegram не підтвердив відправлення")
 
 
-def collect(cutoff, history, limit):
+def fetch_telegram(source):
+    try:
+        return list(telegram_news(fetch(f"https://t.me/s/{source.channel}"), source))
+    except (OSError, ValueError) as error:
+        print(f"{source.name}: {error}", file=sys.stderr)
+        return None
+
+
+def collect(cutoff, history, limit, check_rss=True):
     candidates = []
     successes = 0
-    for source in SOURCES:
-        try:
-            items = list(telegram_news(fetch(f"https://t.me/s/{source.channel}"), source))
-        except (OSError, ValueError) as error:
-            print(f"{source.name}: {error}", file=sys.stderr)
-            continue
-        successes += 1
-        candidates.extend(item for item in items if item.date >= cutoff)
-        print(f"{source.name}: {len(items)} матеріалів у стрічці")
+    with ThreadPoolExecutor(max_workers=len(SOURCES)) as pool:
+        for source, items in zip(SOURCES, pool.map(fetch_telegram, SOURCES)):
+            if items is None:
+                continue
+            successes += 1
+            candidates.extend(item for item in items if item.date >= cutoff)
+            print(f"{source.name}: {len(items)} матеріалів у стрічці")
     selected = pick_news(candidates, history, limit)
-    if len(selected) < 3:
+    if check_rss and len(selected) < 3:
         fallback = []
         for name, topic, url in RSS:
             try:
@@ -359,33 +381,59 @@ def collect(cutoff, history, limit):
     return selected
 
 
+def run_batch(state, token, chat, dry_run, check_rss=True):
+    now = datetime.now(UTC)
+    existing = state.exists()
+    history = json.loads(state.read_text(encoding="utf-8")) if existing else []
+    history = [item for item in history if datetime.fromisoformat(item["date"]) >= now - timedelta(days=7)]
+    cutoff = now - timedelta(hours=72 if existing else 24)
+    news = collect(cutoff, history, limit=12, check_rss=check_rss)
+    print(f"Нових матеріалів: {len(news)}")
+    if dry_run:
+        for item in news:
+            print(f"[{item.topic}] {item.title[:280]} — {item.article or item.post} {news_tag(item)}")
+        return
+    for item in news:
+        send_message(token, chat, item)
+        history.append(fingerprint(item))
+        save_history(state, history)
+    if not existing and not news:
+        save_history(state, history)
+
+
+def watch(state, token, chat, dry_run):
+    next_rss = 0
+    while True:
+        started = time.monotonic()
+        check_rss = started >= next_rss
+        if check_rss:
+            next_rss = started + 15 * 60
+        delay = 60
+        try:
+            run_batch(state, token, chat, dry_run, check_rss=check_rss)
+        except TelegramRateLimit as error:
+            print(error, file=sys.stderr)
+            delay = max(delay, time.monotonic() - started + error.retry_after)
+        except RuntimeError as error:
+            print(error, file=sys.stderr)
+        time.sleep(max(0, started + delay - time.monotonic()))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true", help="перевірити джерела без надсилання")
+    parser.add_argument("--watch", action="store_true", help="перевіряти Telegram щохвилини")
     parser.add_argument("--state", type=Path, default=Path("state.json"))
     args = parser.parse_args()
     token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
     chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not args.dry_run and (not re.fullmatch(r"\d+:[\w-]+", token) or not chat):
         parser.error("вкажіть TELEGRAM_BOT_TOKEN і TELEGRAM_CHAT_ID")
-    now = datetime.now(UTC)
-    existing = args.state.exists()
-    history = json.loads(args.state.read_text(encoding="utf-8")) if existing else []
-    history = [item for item in history if datetime.fromisoformat(item["date"]) >= now - timedelta(days=7)]
-    cutoff = now - timedelta(hours=72 if existing else 24)
     try:
-        news = collect(cutoff, history, limit=12)
-        print(f"Нових матеріалів: {len(news)}")
-        if args.dry_run:
-            for item in news:
-                print(f"[{item.topic}] {item.title[:280]} — {item.article or item.post} {news_tag(item)}")
-            return
-        for item in news:
-            send_message(token, chat, item)
-            history.append(fingerprint(item))
-            save_history(args.state, history)
-        if not existing and not news:
-            save_history(args.state, history)
+        if args.watch:
+            watch(args.state, token, chat, args.dry_run)
+        else:
+            run_batch(args.state, token, chat, args.dry_run)
     except RuntimeError as error:
         sys.exit(str(error))
 

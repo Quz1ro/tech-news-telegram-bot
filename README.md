@@ -34,3 +34,52 @@ python3 bot.py --dry-run
 ```
 
 Без `--dry-run` програма читає `TELEGRAM_BOT_TOKEN` і `TELEGRAM_CHAT_ID` зі змінних середовища та зберігає історію в локальному `state.json`.
+
+## Цілодобовий запуск на Linux VPS
+
+Режим `--watch` перевіряє канали Telegram щохвилини й перевіряє резервні RSS до одного разу на 15 хвилин. Якщо відправлення тимчасово не вдається, матеріали залишаються доступними для наступної спроби. Коли Telegram обмежує частоту надсилання, бот витримує паузу, яку повернув Telegram. Сервіс systemd запускає бота після завантаження сервера й відновлює процес після збою.
+
+1. На VPS із systemd, Git і Python 3.11+ підготуйте сервіс. Команди розраховані на Debian або Ubuntu.
+
+   ```sh
+   sudo git clone https://github.com/Quz1ro/tech-news-telegram-bot.git /opt/tech-news-telegram-bot
+   sudo useradd --system --user-group --no-create-home --shell /usr/sbin/nologin tech-news
+   sudo install -m 0644 /opt/tech-news-telegram-bot/deploy/tech-news-telegram-bot.service /etc/systemd/system/
+   sudo install -d -m 0700 -o tech-news -g tech-news /var/lib/tech-news-telegram-bot
+   sudo touch /etc/tech-news-telegram-bot.env
+   sudo chmod 0600 /etc/tech-news-telegram-bot.env
+   sudoedit /etc/tech-news-telegram-bot.env
+   ```
+
+   У файлі вкажіть токен і цільовий чат. GitHub Secrets на VPS автоматично не копіюються.
+
+   ```dotenv
+   TELEGRAM_BOT_TOKEN=токен_від_BotFather
+   TELEGRAM_CHAT_ID=ідентифікатор_чату
+   ```
+
+   Перевірте доступ до джерел без надсилання.
+
+   ```sh
+   sudo -u tech-news /usr/bin/python3 /opt/tech-news-telegram-bot/bot.py --dry-run
+   ```
+
+2. Якщо бот уже працював на GitHub Actions, вимкніть workflow **IT Новини** через меню **⋯ → Disable workflow** на сторінці Actions. Дочекайтеся завершення активного запуску. Після цього один раз перенесіть історію з гілки `bot-state`, щоб VPS продовжив із наявного списку надісланих матеріалів.
+
+   ```sh
+   sudo git -C /opt/tech-news-telegram-bot fetch origin bot-state
+   saved_state=$(mktemp)
+   sudo git -C /opt/tech-news-telegram-bot show FETCH_HEAD:state.json > "$saved_state" &&
+     sudo install -m 0600 -o tech-news -g tech-news "$saved_state" /var/lib/tech-news-telegram-bot/state.json
+   rm -f "$saved_state"
+   ```
+
+   Якщо бот іще нічого не надсилав і гілки `bot-state` немає, перенесення можна пропустити.
+
+3. Запустіть сервіс і перевірте журнал.
+
+   ```sh
+   sudo systemctl daemon-reload
+   sudo systemctl enable --now tech-news-telegram-bot
+   sudo journalctl -u tech-news-telegram-bot -n 30 --no-pager
+   ```
