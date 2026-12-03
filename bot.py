@@ -290,8 +290,24 @@ def send_message(token, chat, news):
         with urlopen(request, timeout=20) as response:
             result = json.load(response)
     except HTTPError as error:
-        # The request URL contains the secret token.
-        raise RuntimeError(f"Telegram відхилив повідомлення (HTTP {error.code})") from None
+        # Log only known reasons. The request URL contains the bot token.
+        try:
+            payload = json.load(error)
+            description = payload.get("description", "").casefold() if isinstance(payload, dict) else ""
+        except (OSError, ValueError, AttributeError):
+            description = ""
+        reasons = {
+            "chat not found": "чат не знайдено. Перевірте TELEGRAM_CHAT_ID і натисніть Start у чаті з ботом",
+            "bot was blocked by the user": "бот заблокований одержувачем",
+            "bot can't initiate conversation with a user": "відкрийте чат із ботом і натисніть Start",
+            "not enough rights": "у бота бракує прав на надсилання повідомлень",
+            "can't parse entities": "Telegram не прийняв форматування повідомлення",
+            "message is too long": "повідомлення перевищує ліміт Telegram",
+            "unauthorized": "Telegram не прийняв токен бота",
+        }
+        reason = next((message for key, message in reasons.items() if key in description), "")
+        details = f". Причина: {reason}" if reason else ""
+        raise RuntimeError(f"Telegram відхилив повідомлення (HTTP {error.code}){details}") from None
     except (URLError, TimeoutError, ValueError):
         raise RuntimeError("Не вдалося підтвердити відправлення до Telegram") from None
     if result.get("ok") is not True:
