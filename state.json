@@ -1,0 +1,62 @@
+[
+  {
+    "title": "openai добавили dots в тарифы plus",
+    "article": "https://openai.com/index/introducing-dots",
+    "date": "2026-12-02T17:42:31+00:00"
+  },
+  {
+    "title": "гугл релизнули gemini 4 live новая голосовая модель с которой ты разговариваешь вслух вместо переписки",
+    "article": "",
+    "date": "2026-12-02T18:09:04+00:00"
+  },
+  {
+    "title": "максим караша solution architect у banza розробив власний інструмент для моніторингу сесій claude code та проаналізував роботу своїх ai агентів за два тижні за цей час вони використали 18 млрд токенів із яких 97 6 припало на читання кешу автор розповідає куди витрачаються токени скільки коштує запуск субагентів і як оптимізувати роботу з claude code",
+    "article": "https://dou.ua/goto/92aK",
+    "date": "2026-12-03T13:00:05+00:00"
+  },
+  {
+    "title": "у macpaw викрали код і частину даних користувачів через заражену ші бібліотеку",
+    "article": "https://ain.media/5wAZP",
+    "date": "2026-12-03T13:10:26+00:00"
+  },
+  {
+    "title": "компанія superhuman придбала ші таск менеджер hoop від колишніх керівників trello для створення нового продукту superhuman tasks та інтеграції у свої сервіси",
+    "article": "https://dou.ua/lenta/news/superhuman-grammarly-bought-hoop",
+    "date": "2026-12-03T14:15:29+00:00"
+  },
+  {
+    "title": "ші система circumvolve від американських дослідників знайшла 47 способів обходу державних інтернет фільтрів зокрема 34 методи для великого китайського фаєрвола",
+    "article": "https://itc.ua/ua/novini/velykyj-diryavyj-kytajskyj-fayervol-shi-mensh-yak-za-1-znajshov-34-sposoby-obhodu",
+    "date": "2026-12-03T14:15:29+00:00"
+  },
+  {
+    "title": "openai google та інші технокомпанії закликали оновити шифрування через розвиток ші",
+    "article": "https://ain.ua/2026/12/03/openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje",
+    "date": "2026-12-03T14:15:29+00:00"
+  },
+  {
+    "title": "в іт як і в стрибках з трампліна інвестор не може стрибнути замість фаундера але може дати йому трасу та спорядження",
+    "article": "https://ain.ua/2026/12/03/tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes",
+    "date": "2026-12-03T14:34:47+00:00"
+  },
+  {
+    "title": "ai зберігає 89 98 зі 100 інформаційних одиниць а люди лише 73 76 витрачаючи решту на стиль та звучання",
+    "article": "https://dou.ua/goto/l1W1",
+    "date": "2026-12-03T15:01:03+00:00"
+  },
+  {
+    "title": "amd розширила лінійку процесорів ryzen 8000 ще сімома моделями",
+    "article": "https://mezha.ua/news/amd-ryzen-8000-7-more-cpus-317837",
+    "date": "2026-12-03T15:04:12+00:00"
+  },
+  {
+    "title": "carplay не потрібен bmw і mini отримали окремий застосунок apple music",
+    "article": "https://mezha.ua/news/bmw-i-mini-otrimali-apple-music-317839",
+    "date": "2026-12-03T15:14:12+00:00"
+  },
+  {
+    "title": "microsoft спрощує розробку ігор для xbox менше бюрократії швидше тестування та нові інструменти",
+    "article": "https://mezha.ua/news/xbox-makes-releasing-games-easier-317826",
+    "date": "2026-12-03T15:29:12+00:00"
+  }
+]
