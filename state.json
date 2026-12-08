@@ -638,5 +638,65 @@
     "title": "автор книги багатий тато бідний тато продав усі біткоїни через побоювання що ші зламає криптовалюту",
     "article": "https://mezha.ua/news/kiyosaki-sells-all-crypto-over-ai-fears-318018",
     "date": "2026-12-07T22:44:12+00:00"
+  },
+  {
+    "title": "дослідники anthropic та openai виявили математичні вразливості у традиційній криптографії під час тестування неанонсованих ші моделей",
+    "article": "https://channeltech.space/ai/anthropic-openai-post-quantum-cryptography-migration-2027",
+    "date": "2026-12-07T14:15:29+00:00"
+  },
+  {
+    "title": "nasa створила ші модель для медичних досліджень bridgerna навчали на даних майже 1 млн зразків",
+    "article": "https://vctr.media/ua/nasa-stvorila-shi-model-dlya-medichnih-doslidzhen-bridgerna-navchali-na-danih-majzhe-miljona-zrazkiv-360354",
+    "date": "2026-12-07T14:15:29+00:00"
+  },
+  {
+    "title": "ші допоміг відстежити тисячі ракових клітин у мозку дослідники створили метод gliotrace",
+    "article": "https://vctr.media/ua/shi-dopomig-vidstezhiti-tisyachi-rakovih-klitin-u-mozku-doslidniki-stvorili-metod-gliotrace-360351",
+    "date": "2026-12-07T14:15:29+00:00"
+  },
+  {
+    "title": "інструмент claude code від anthropic автоматично витрачає токени користувачів на створення чернеток звітів про власні помилки які надсилаються лише після підтвердження",
+    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-claude-code-is-spending-your-tokens",
+    "date": "2026-12-07T14:15:29+00:00"
+  },
+  {
+    "title": "керівник виробництва акумуляторів tesla залишив компанію на тлі планів наростити випуск",
+    "article": "https://mezha.ua/news/viceprezident-tesla-vidpovidalniy-za-akumulyatori-zalishiv-kompaniyu-318023",
+    "date": "2026-12-08T08:29:12+00:00"
+  },
+  {
+    "title": "12 000 завантажень і 5 000 активних користувачів як азов розвиває мобільний застосунок для військових і чи можна на ньому заробляти",
+    "article": "https://ain.media/hwA9H",
+    "date": "2026-12-08T08:48:26+00:00"
+  },
+  {
+    "title": "в україні запустили портал як вдома через нього можна повідомити про відсутність світла води та тепла",
+    "article": "https://mezha.ua/news/v-ukrajini-zapustili-portal-yak-vdoma-318029",
+    "date": "2026-12-08T09:04:14+00:00"
+  },
+  {
+    "title": "lego почала масово друкувати на 3d принтері деталі з робочими механізмами",
+    "article": "https://mezha.ua/news/lego-vivela-3d-druk-na-noviy-riven-teper-jiji-detali-spravdi-pracyuyut-318025",
+    "date": "2026-12-08T09:44:12+00:00"
+  },
+  {
+    "title": "в ячеслав кацуба засновник scalicon представляє openai erlang sdk неофіційну open source бібліотеку для інтеграції openai api безпосередньо в erlang otp проєкти",
+    "article": "https://dou.ua/goto/bOq0",
+    "date": "2026-12-08T10:00:07+00:00"
+  },
+  {
+    "title": "nvidia openai microsoft та notion обʼєднаються для розвитку ші агентів",
+    "article": "https://ain.media/xwA3t",
+    "date": "2026-12-08T10:05:47+00:00"
+  },
+  {
+    "title": "хакери зламали платіжну систему держдепартаменту сша її використовували посольства цру та фбр",
+    "article": "https://mezha.ua/news/hakeri-zlamali-platizhnu-sistemu-derzhdepartamentu-ssha-318033",
+    "date": "2026-12-08T10:24:12+00:00"
+  },
+  {
+    "title": "nyt розкрило подробиці відкриття openai та anthropic ші знайшов слабкість у сучасному шифруванні",
+    "article": "https://mezha.ua/news/openai-anthropic-digital-security-318024",
+    "date": "2026-12-08T10:54:12+00:00"
   }
 ]
