@@ -1,15 +1,5 @@
 [
   {
-    "title": "openai добавили dots в тарифы plus",
-    "article": "https://openai.com/index/introducing-dots",
-    "date": "2026-12-02T17:42:31+00:00"
-  },
-  {
-    "title": "гугл релизнули gemini 4 live новая голосовая модель с которой ты разговариваешь вслух вместо переписки",
-    "article": "",
-    "date": "2026-12-02T18:09:04+00:00"
-  },
-  {
     "title": "максим караша solution architect у banza розробив власний інструмент для моніторингу сесій claude code та проаналізував роботу своїх ai агентів за два тижні за цей час вони використали 18 млрд токенів із яких 97 6 припало на читання кешу автор розповідає куди витрачаються токени скільки коштує запуск субагентів і як оптимізувати роботу з claude code",
     "article": "https://dou.ua/goto/92aK",
     "date": "2026-12-03T13:00:05+00:00"
@@ -58,11 +48,6 @@
     "title": "microsoft спрощує розробку ігор для xbox менше бюрократії швидше тестування та нові інструменти",
     "article": "https://mezha.ua/news/xbox-makes-releasing-games-easier-317826",
     "date": "2026-12-03T15:29:12+00:00"
-  },
-  {
-    "title": "amazon випустила відкриту ші модель ergo що вона вміє",
-    "article": "https://ain.media/fwAGz",
-    "date": "2026-12-02T15:03:47+00:00"
   },
   {
     "title": "анб також закликало терміново посилити шифрування даних через нові відкриття ші компаній",
@@ -120,16 +105,6 @@
     "date": "2026-12-04T08:24:12+00:00"
   },
   {
-    "title": "возможные бенчмарки gemini anthropic в ближайшее время",
-    "article": "",
-    "date": "2026-12-02T10:25:43+00:00"
-  },
-  {
-    "title": "anthropic випустила застосунок claude для apple watch із підтримкою голосового спілкування як він працює",
-    "article": "https://ain.media/UwAFN",
-    "date": "2026-12-02T11:45:13+00:00"
-  },
-  {
     "title": "amazon випустила свою першу ші модель із відкритими вагами ergo на 1 1 трлн параметрів для кодингу та ші агентів",
     "article": "https://channeltech.space/ai/amazon-releases-open-weight-ai-model-ergo",
     "date": "2026-12-03T14:15:29+00:00"
@@ -180,16 +155,6 @@
     "date": "2026-12-04T16:54:12+00:00"
   },
   {
-    "title": "многие знают про seo продвижение сайтов в поисковых системах но есть ещё geo по сути то же продвижение только в ответах нейросетей",
-    "article": "",
-    "date": "2026-12-02T08:04:57+00:00"
-  },
-  {
-    "title": "володимир автоматизував замовлення інтернет магазину та показує як власна crm перетворює переписку в instagram direct на ордер який він може перевірити та підтвердити в панелі",
-    "article": "https://dou.ua/goto/8Rct",
-    "date": "2026-12-02T17:01:04+00:00"
-  },
-  {
     "title": "творець laravel тейлор отвелл анонсував порт фреймворку на rust створений з використанням ші агентів за заявленими результатами тестування нова версія забезпечує у 18 разів більше запитів за секунду та споживає у 8 разів менше пам яті порівняно з php версією",
     "article": "https://dou.ua/goto/S6cs",
     "date": "2026-12-03T09:00:04+00:00"
@@ -238,16 +203,6 @@
     "title": "для marvel s wolverine вийшло велике оновлення з новими режимами костюмом та розширеними бойовими можливостями",
     "article": "https://mezha.ua/news/dlya-marvel-s-wolverine-viyshlo-nove-velike-onovlennya-317957",
     "date": "2026-12-04T23:09:12+00:00"
-  },
-  {
-    "title": "гіпотезу рімана довели в lean 61g термів кілька незалежних ядер компаратор до байта звучить як магія але як воно працює під капотом",
-    "article": "https://dou.ua/goto/PCB8",
-    "date": "2026-12-02T10:00:01+00:00"
-  },
-  {
-    "title": "до миколая розігруємо цілу торбу цукерок кара кум все просто донатите на нрк верблюд для азову отримуєте солодощі під подушку",
-    "article": "https://dou.ua/forums/topic/62088",
-    "date": "2026-12-02T13:00:02+00:00"
   },
   {
     "title": "xpeng оголосила ціни на електромобілі g6 p7 та g9 в україні від 1 95 млн грн",
@@ -818,5 +773,65 @@
     "title": "warner bros опублікувала офіційний трейлер нового фільму ґодзілла та конґ наднова",
     "article": "https://mezha.ua/news/viyshov-oficiyniy-treyler-filmu-godzilla-x-kong-supernova-318059",
     "date": "2026-12-08T22:49:12+00:00"
+  },
+  {
+    "title": "16 грудня ain назве лідерів українського deftech серед стартапів виробників та інвестфондів",
+    "article": "https://facebook.com/ainukraine?locale=uk_UA",
+    "date": "2026-12-09T11:08:25+00:00"
+  },
+  {
+    "title": "buntar aerospace об єднала три команди й придивляється до західних технологій",
+    "article": "https://ain.media/NwA7x",
+    "date": "2026-12-09T11:52:46+00:00"
+  },
+  {
+    "title": "будь булочкою заповни рейтинг it роботодавців",
+    "article": "https://dou.ua/goto/tzQf",
+    "date": "2026-12-09T13:00:14+00:00"
+  },
+  {
+    "title": "flutter розробниця еріка показує як працює над власним продуктом із claude code",
+    "article": "https://dou.ua/goto/8LSu",
+    "date": "2026-12-09T15:02:03+00:00"
+  },
+  {
+    "title": "похоже наконец таки нашли рабочее решение с верификацией claude",
+    "article": "",
+    "date": "2026-12-09T15:59:55+00:00"
+  },
+  {
+    "title": "anthropic випустила посібник по впровадженню ші агентів у бізнес",
+    "article": "https://highload.tech/uk/anthropic-vypustyla-posibnyk-iz-vprovadzhennya-shi-ahentiv-u-biznes",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "nintendo використовує власний алгоритм ші масштабування ndsr разом із dlss на консолі switch 2",
+    "article": "https://overclockers.ua/ua/news/nintendo-switch-2-custom-ndsr-ai-upscaling-algorithm-dlss",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "microsoft закликала уряди запровадити п ять кроків для регулювання безпеки штучного інтелекту та ухвалити відповідний закон у сша до середини 2027 року",
+    "article": "https://gagadget.com/uk/737601-chi-vikhodit-shtuchnii-intelekt-z-pid-kontroliu-microsoft-proponuie-piat-krokiv-dlia-zakhistu-suspilstva",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "у свіжому випуску azure net digest віктор карабедянц розповідає про аварійне відновлення для azure local кешування даних для ші навантажень в aks і маршрутизацію моделей в ai gateway",
+    "article": "https://dou.ua/goto/Gab5",
+    "date": "2026-12-09T17:02:06+00:00"
+  },
+  {
+    "title": "ші агенти gemini для роботи у google workspace та інших сервісах стають загальнодоступними",
+    "article": "https://mezha.ua/news/google-ai-gemini-agents-for-work-are-now-globally-available-318090",
+    "date": "2026-12-09T17:34:13+00:00"
+  },
+  {
+    "title": "перший трейлер нового фільму про їжака соніка показав подорожі в часі метал соніка та дебют емі роуз",
+    "article": "https://mezha.ua/news/paramount-pictures-predstavila-treyler-sonic-the-hedgehog-4-318093",
+    "date": "2026-12-09T20:19:13+00:00"
+  },
+  {
+    "title": "youtube додав підтримку 3d відео знятих на iphone та apple vision pro",
+    "article": "https://mezha.ua/news/youtube-dodav-pidtrimku-3d-video-znyatih-na-iphone-ta-apple-vision-pro-318095",
+    "date": "2026-12-09T21:29:13+00:00"
   }
 ]
