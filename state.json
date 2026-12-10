@@ -155,11 +155,6 @@
     "date": "2026-12-04T16:54:12+00:00"
   },
   {
-    "title": "творець laravel тейлор отвелл анонсував порт фреймворку на rust створений з використанням ші агентів за заявленими результатами тестування нова версія забезпечує у 18 разів більше запитів за секунду та споживає у 8 разів менше пам яті порівняно з php версією",
-    "article": "https://dou.ua/goto/S6cs",
-    "date": "2026-12-03T09:00:04+00:00"
-  },
-  {
     "title": "openai google apple microsoft та інші техгіганти виступили зі спільним закликом якомога швидше переходити на постквантову криптографію і все це на тлі повідомлень nsa про нові дослідження ші компаній",
     "article": "https://dou.ua/goto/kJka",
     "date": "2026-12-03T11:00:01+00:00"
@@ -353,11 +348,6 @@
     "title": "openai та anthropic прискорять перехід на постквантову криптографію до середини 2027 року",
     "article": "https://mezha.ua/news/anthropic-ta-openai-pereydut-na-postkvantove-shifruvannya-do-chervnya-2027-roku-317970",
     "date": "2026-12-05T19:24:12+00:00"
-  },
-  {
-    "title": "pillsbury is rethinking access to its collective legal knowledge",
-    "article": "https://openai.com/business/customer-stories/pillsbury",
-    "date": "2026-12-03T08:00:00+00:00"
   },
   {
     "title": "how we measure alignment",
@@ -833,5 +823,65 @@
     "title": "youtube додав підтримку 3d відео знятих на iphone та apple vision pro",
     "article": "https://mezha.ua/news/youtube-dodav-pidtrimku-3d-video-znyatih-na-iphone-ta-apple-vision-pro-318095",
     "date": "2026-12-09T21:29:13+00:00"
+  },
+  {
+    "title": "claude знайшов потенційну карликову планету в архіві nasa повз яку пройшли астрономи",
+    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-new-dwarf-planet-hidden-in-public-data",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "anthropic заборонила використовувати claude для зламу шифрування",
+    "article": "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "платформа suno представить спеціальну позначку human authored для композицій із підтвердженим творчим внеском людини",
+    "article": "https://channeltech.space/ai/suno-human-authored-badge-liner-notes",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "openai закриє користувацькі custom gpt у chatgpt 11 грудня 2026 року замінивши їх плагінами",
+    "article": "https://channeltech.space/articles/how-to-migrate-custom-gpts-to-plugins-chatgpt",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "приём платежей по сбп картам и криптовалюте без самозанятости ип и ооо с выводом в usdt",
+    "article": "https://linkis.cc/pZjlLT",
+    "date": "2026-12-10T08:22:38+00:00"
+  },
+  {
+    "title": "ші замінить інженерів агенти openai змоделювали як покращити аеродинаміку та безпеку mazda cx 5",
+    "article": "https://mezha.ua/news/eksperimenti-shi-openai-na-mazda-cx-5-318103",
+    "date": "2026-12-10T08:24:13+00:00"
+  },
+  {
+    "title": "chatgpt другий рік поспіль став найпопулярнішим безплатним застосунком для iphone у сша",
+    "article": "https://mezha.ua/news/chatgpt-apple-top-1-318105",
+    "date": "2026-12-10T09:04:13+00:00"
+  },
+  {
+    "title": "китай показав броньованого робота солдата але до застосування у війні йому ще далеко",
+    "article": "https://mezha.ua/news/kitay-pokazav-bronovanogo-robota-soldata-318108",
+    "date": "2026-12-10T09:39:13+00:00"
+  },
+  {
+    "title": "сергій моренець протестував 38 конфігурацій бібліотек серіалізації в java",
+    "article": "https://dou.ua/goto/X6TQ",
+    "date": "2026-12-10T10:02:01+00:00"
+  },
+  {
+    "title": "nvidia нарешті випустила reflex 2 першою грою з підтримкою стала the finals",
+    "article": "https://mezha.ua/news/nvidia-nareshti-vipustila-reflex-2-pershoyu-groyu-z-pidtrimkoyu-stala-the-finals-318111",
+    "date": "2026-12-10T10:09:13+00:00"
+  },
+  {
+    "title": "чоловік звернувся до chatgpt по допомогу з комп ютером а чатбот помітив у нього ознаки інсульту",
+    "article": "https://mezha.ua/news/chatgpt-noticed-a-stroke-318113",
+    "date": "2026-12-10T10:19:13+00:00"
+  },
+  {
+    "title": "як захистити бізнес і контролювати ai агентів безкоштовний курс із кібербезпеки",
+    "article": "https://ain.ua/2026/12/10/iaki-dani-ne-mozna-peredavati-si-ta-iak-kontroliuvati-ai-agentiv-bezkostovnii-kurs-kiberbezpeki-dlia-msb",
+    "date": "2026-12-10T10:30:35+00:00"
   }
 ]
