@@ -1,85 +1,5 @@
 [
   {
-    "title": "максим караша solution architect у banza розробив власний інструмент для моніторингу сесій claude code та проаналізував роботу своїх ai агентів за два тижні за цей час вони використали 18 млрд токенів із яких 97 6 припало на читання кешу автор розповідає куди витрачаються токени скільки коштує запуск субагентів і як оптимізувати роботу з claude code",
-    "article": "https://dou.ua/goto/92aK",
-    "date": "2026-12-03T13:00:05+00:00"
-  },
-  {
-    "title": "у macpaw викрали код і частину даних користувачів через заражену ші бібліотеку",
-    "article": "https://ain.media/5wAZP",
-    "date": "2026-12-03T13:10:26+00:00"
-  },
-  {
-    "title": "компанія superhuman придбала ші таск менеджер hoop від колишніх керівників trello для створення нового продукту superhuman tasks та інтеграції у свої сервіси",
-    "article": "https://dou.ua/lenta/news/superhuman-grammarly-bought-hoop",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "ші система circumvolve від американських дослідників знайшла 47 способів обходу державних інтернет фільтрів зокрема 34 методи для великого китайського фаєрвола",
-    "article": "https://itc.ua/ua/novini/velykyj-diryavyj-kytajskyj-fayervol-shi-mensh-yak-za-1-znajshov-34-sposoby-obhodu",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "openai google та інші технокомпанії закликали оновити шифрування через розвиток ші",
-    "article": "https://ain.ua/2026/12/03/openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "в іт як і в стрибках з трампліна інвестор не може стрибнути замість фаундера але може дати йому трасу та спорядження",
-    "article": "https://ain.ua/2026/12/03/tramplin-dlia-zrostannia-cogo-investiciyi-v-sport-navcili-mene-pro-it-biznes",
-    "date": "2026-12-03T14:34:47+00:00"
-  },
-  {
-    "title": "ai зберігає 89 98 зі 100 інформаційних одиниць а люди лише 73 76 витрачаючи решту на стиль та звучання",
-    "article": "https://dou.ua/goto/l1W1",
-    "date": "2026-12-03T15:01:03+00:00"
-  },
-  {
-    "title": "amd розширила лінійку процесорів ryzen 8000 ще сімома моделями",
-    "article": "https://mezha.ua/news/amd-ryzen-8000-7-more-cpus-317837",
-    "date": "2026-12-03T15:04:12+00:00"
-  },
-  {
-    "title": "carplay не потрібен bmw і mini отримали окремий застосунок apple music",
-    "article": "https://mezha.ua/news/bmw-i-mini-otrimali-apple-music-317839",
-    "date": "2026-12-03T15:14:12+00:00"
-  },
-  {
-    "title": "microsoft спрощує розробку ігор для xbox менше бюрократії швидше тестування та нові інструменти",
-    "article": "https://mezha.ua/news/xbox-makes-releasing-games-easier-317826",
-    "date": "2026-12-03T15:29:12+00:00"
-  },
-  {
-    "title": "анб також закликало терміново посилити шифрування даних через нові відкриття ші компаній",
-    "article": "https://mezha.ua/news/anb-zaklikalo-terminovo-posiliti-shifruvannya-317818",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "openai надала передплатникам chatgpt plus бізнес і преміумтарифів доступ до ші агента dots зокрема в європі та великій британії",
-    "article": "https://channeltech.space/ai/openai-rolls-out-dots-agent-chatgpt-plus",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "88 опитаних компаній уже використовують ai щонайменше в одному бізнес процесі за даними mckinsey",
-    "article": "https://i.goit.global/Oa1x8",
-    "date": "2026-12-03T16:15:02+00:00"
-  },
-  {
-    "title": "документація api може оновлюватися автоматично та усе одно вводити в оману у прикладі з php фреймворком semitexa за документацією назву нотатки можна пропустити а сервіс відхиляє такий запит",
-    "article": "https://dou.ua/goto/c9IB",
-    "date": "2026-12-03T17:01:04+00:00"
-  },
-  {
-    "title": "minimax сегодня выкатили свою новую флагманскую модель m4",
-    "article": "",
-    "date": "2026-12-03T17:35:19+00:00"
-  },
-  {
-    "title": "ну и прогноз ближайших ai релизов",
-    "article": "",
-    "date": "2026-12-03T17:49:38+00:00"
-  },
-  {
     "title": "життя таксі нелегке життя маск розповів про несподівані труднощі з безпілотними таксі tesla cybercab",
     "article": "https://mezha.ua/news/mask-rozpoviv-pro-trudnoshchi-z-cybercab-317914",
     "date": "2026-12-04T07:04:13+00:00"
@@ -103,21 +23,6 @@
     "title": "у магазині sony закінчилися нові ps5 тепер вона приймає передзамовлення на відновлені",
     "article": "https://mezha.ua/news/sony-sell-ps5-refurbished-317915",
     "date": "2026-12-04T08:24:12+00:00"
-  },
-  {
-    "title": "amazon випустила свою першу ші модель із відкритими вагами ergo на 1 1 трлн параметрів для кодингу та ші агентів",
-    "article": "https://channeltech.space/ai/amazon-releases-open-weight-ai-model-ergo",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "компанія anthropic випустила офіційний застосунок ші асистента claude для apple watch раніше за openai",
-    "article": "https://channeltech.space/gadgets/anthropic-releases-first-claude-app-apple-watch",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "google об єднала бажані джерела у пошуку та підписки discover у єдину функцію вибране для пріоритетного показу сайтів",
-    "article": "https://channeltech.space/internet/google-adds-favorites-ai-search-analytics-publishers",
-    "date": "2026-12-03T14:15:29+00:00"
   },
   {
     "title": "100млн токенов от zcode на этот раз на glm 5.4",
@@ -153,31 +58,6 @@
     "title": "chrome з березня 2027 року позначатиме деякі сайти як ненадійні ось чому",
     "article": "https://mezha.ua/news/chrome-popup-for-websites-with-old-ca-keys-317948",
     "date": "2026-12-04T16:54:12+00:00"
-  },
-  {
-    "title": "openai google apple microsoft та інші техгіганти виступили зі спільним закликом якомога швидше переходити на постквантову криптографію і все це на тлі повідомлень nsa про нові дослідження ші компаній",
-    "article": "https://dou.ua/goto/kJka",
-    "date": "2026-12-03T11:00:01+00:00"
-  },
-  {
-    "title": "платформа steam у листопаді 2026 року встановила місячний рекорд із 5253 нових ігор понад половина з яких використовує генеративний ші",
-    "article": "https://itc.ua/ua/novini/steam-rekord-reliziv-lystopad-2026-shi",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "китай уперше показав на авіасалоні людиноподібного робота солдата здатного повзати проводити розвідку та знешкоджувати вибухівку в парі з роботом вовком",
-    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-china-unveils-a-combat-robot",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "українська cody solutions вийшла на європейський ринок з власним ai продуктом для фінансових директорів",
-    "article": "https://dev.ua/news/cody-solutions-1796298527",
-    "date": "2026-12-03T14:15:29+00:00"
-  },
-  {
-    "title": "композиція з вокалом створеним ші посіла перше місце в українському чарті apple music 2026 року",
-    "article": "https://channeltech.space/media/ai-voice-song-tops-apple-music-ukraine-2026",
-    "date": "2026-12-03T14:15:29+00:00"
   },
   {
     "title": "lucasfilm шукає молодих акторів для десятого епізоду зоряних війн він започаткує нову трилогію",
@@ -348,21 +228,6 @@
     "title": "openai та anthropic прискорять перехід на постквантову криптографію до середини 2027 року",
     "article": "https://mezha.ua/news/anthropic-ta-openai-pereydut-na-postkvantove-shifruvannya-do-chervnya-2027-roku-317970",
     "date": "2026-12-05T19:24:12+00:00"
-  },
-  {
-    "title": "how we measure alignment",
-    "article": "https://openai.com/index/how-we-measure-alignment",
-    "date": "2026-12-03T12:00:00+00:00"
-  },
-  {
-    "title": "intuit and openai build nightfalcon to secure complex workflows",
-    "article": "https://openai.com/business/customer-stories/intuit",
-    "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
-    "title": "sierra completes 3 months of work in 2 days with codex",
-    "article": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "date": "2026-12-04T00:00:00+00:00"
   },
   {
     "title": "наступний етап еволюції інженерів хто такі forward deployed engineers і чим вони займаються",
@@ -883,5 +748,65 @@
     "title": "як захистити бізнес і контролювати ai агентів безкоштовний курс із кібербезпеки",
     "article": "https://ain.ua/2026/12/10/iaki-dani-ne-mozna-peredavati-si-ta-iak-kontroliuvati-ai-agentiv-bezkostovnii-kurs-kiberbezpeki-dlia-msb",
     "date": "2026-12-10T10:30:35+00:00"
+  },
+  {
+    "title": "google представила модель генерації зображень nano banana 3 для професійного багатоетапного редагування графіки",
+    "article": "https://channeltech.space/ai/google-nano-banana-3-layers-image-editing",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "nvidia microsoft openai та notion заснували консорціум для забезпечення обміну даними й контекстом між різними ші агентами",
+    "article": "https://channeltech.space/ai/nvidia-microsoft-openai-notion-ai-agent-consortium",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "microsoft запустила попередню версію copilot code у застосунку copilot для windows для генерації програм за текстовими запитами",
+    "article": "https://channeltech.space/os/microsoft-copilot-code-no-code-apps-windows",
+    "date": "2026-12-09T16:15:33+00:00"
+  },
+  {
+    "title": "у asp net на net framework знайшли вразливість із оцінкою 9 8 із 10 патч уже є як і повідомлення про реальні атаки",
+    "article": "https://dou.ua/goto/bJzn",
+    "date": "2026-12-10T11:30:03+00:00"
+  },
+  {
+    "title": "aws представила безплатний емулятор який дозволяє розробляти й тестувати застосунки локально без хмарної інфраструктури та навіть акаунта aws як не дивно інструмент написаний на rust і працює зі звичними aws cli та sdk підходить для інтеграційних тестів пет проєктів і експериментів із ші агентами",
+    "article": "https://dou.ua/goto/Uf52",
+    "date": "2026-12-10T12:30:02+00:00"
+  },
+  {
+    "title": "модели qwen uncensored бесплатно",
+    "article": "",
+    "date": "2026-12-10T13:13:13+00:00"
+  },
+  {
+    "title": "kimi deepseek uncensored бесплатно",
+    "article": "",
+    "date": "2026-12-10T13:25:36+00:00"
+  },
+  {
+    "title": "кінець року час освіжити свій інфопростір",
+    "article": "",
+    "date": "2026-12-10T18:15:35+00:00"
+  },
+  {
+    "title": "представлено базовий флагман xiaomi 18 майже як 18 pro але з більшою батареєю",
+    "article": "https://mezha.ua/news/v-kitaji-predstavleniy-bazoviy-flagman-xiaomi-18-318139",
+    "date": "2026-12-10T19:44:13+00:00"
+  },
+  {
+    "title": "claude duet вийшов із режиму попереднього тестування та став доступним у понад 150 країнах",
+    "article": "https://mezha.ua/news/anthropic-zapuskaye-claude-duet-u-bilsh-nizh-150-krajinah-318142",
+    "date": "2026-12-10T20:54:13+00:00"
+  },
+  {
+    "title": "електростанція дата центру spacexsi викинула в атмосферу у 19 разів більше оксидів азоту ніж передбачав дозвіл",
+    "article": "https://mezha.ua/news/elektrostanciya-spacexsi-vikidala-v-19-raziv-bilshe-nox-nizh-dozvoleno-318145",
+    "date": "2026-12-10T21:39:13+00:00"
+  },
+  {
+    "title": "samsung розробляє 500 шарову nand пам ять і планує її комерційний запуск у 2027 році змі",
+    "article": "https://mezha.ua/news/samsung-gotuyetsya-do-zapusku-500-sharovoji-nand-pam-yati-318146",
+    "date": "2026-12-10T23:09:13+00:00"
   }
 ]
