@@ -1,30 +1,5 @@
 [
   {
-    "title": "єс готує офіційні перевірки openai та anthropic через інциденти з ші агентами",
-    "article": "https://mezha.ua/news/yes-gotuye-perevirki-openai-ta-anthropic-cherez-incidenti-z-shi-agentami-317955",
-    "date": "2026-12-04T21:09:12+00:00"
-  },
-  {
-    "title": "для marvel s wolverine вийшло велике оновлення з новими режимами костюмом та розширеними бойовими можливостями",
-    "article": "https://mezha.ua/news/dlya-marvel-s-wolverine-viyshlo-nove-velike-onovlennya-317957",
-    "date": "2026-12-04T23:09:12+00:00"
-  },
-  {
-    "title": "богдан данилов розповідає як створив ios застосунок для відстеження авіарейсів без власного бекенду як організувати опитування api не перевищувати ліміти запитів обробляти зміни статусів рейсів та працювати з обмеженнями фонових процесів ios автор ділиться технічними рішеннями помилками та досвідом розробки власного продукту",
-    "article": "https://dou.ua/goto/B6gG",
-    "date": "2026-12-05T07:01:01+00:00"
-  },
-  {
-    "title": "легенда розказана наново огляд гри rayman legends retold",
-    "article": "https://mezha.ua/reviews/oglyad-gri-rayman-legends-retold-317784",
-    "date": "2026-12-05T07:34:13+00:00"
-  },
-  {
-    "title": "як зібрати універсальний meshtastic вузол усього за 3 юзер з ніком flyman ділиться досвідом створення бюджетного пристрою на rp2040 zero та dx lr30",
-    "article": "https://dou.ua/goto/Xuh4",
-    "date": "2026-12-05T09:00:06+00:00"
-  },
-  {
     "title": "google несподівано випустила android 18 beta 1 для смартфонів pixel",
     "article": "https://mezha.ua/news/google-vipustila-android-18-beta-1-317958",
     "date": "2026-12-05T11:49:13+00:00"
@@ -118,11 +93,6 @@
     "title": "openai та anthropic прискорять перехід на постквантову криптографію до середини 2027 року",
     "article": "https://mezha.ua/news/anthropic-ta-openai-pereydut-na-postkvantove-shifruvannya-do-chervnya-2027-roku-317970",
     "date": "2026-12-05T19:24:12+00:00"
-  },
-  {
-    "title": "joint statement from openai and anthropic on recent advances in cryptography",
-    "article": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-    "date": "2026-12-05T09:00:00+00:00"
   },
   {
     "title": "військовим планують збільшити виплати з 2027 року що відомо",
@@ -713,5 +683,65 @@
     "title": "а що як ваш досвід роботи в it уже дозволяє претендувати на міжнародний диплом магістра",
     "article": "https://cutt.ly/UyJlhPVU",
     "date": "2026-12-11T16:15:05+00:00"
+  },
+  {
+    "title": "що вплинуло на ваш дохід нова робота підвищення додатковий проєкт чи навпаки втратили частину доходу уперше питаємо не лише скільки ви заробляєте а й чому зп змінилася",
+    "article": "https://dou.ua/goto/5WGA",
+    "date": "2026-12-11T11:32:26+00:00"
+  },
+  {
+    "title": "компанія openai опублікувала дослідження впливу chatgpt на довкілля де вказала що 30 мільйонів запитів витрачають стільки ж води скільки один прийом душу",
+    "article": "https://mezha.ua/news/chatgpt-s-water-use-318124",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "45 американців вважають що ші шкодить суспільству опитування pew",
+    "article": "https://vctr.media/ua/kremniyeva-dolina-perekonala-investoriv-u-shi-ale-ne-zvichajnih-lyudej-361661",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "журнал time присвоїв гендиректору anthropic даріо амодеї звання людини року 2026",
+    "article": "https://channeltech.space/news/time-person-of-the-year-dario-amodei-anthropic",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "у другій частині серії олександр показує як python агент працює з кількома інструментами",
+    "article": "https://dou.ua/goto/u7NW",
+    "date": "2026-12-11T17:02:01+00:00"
+  },
+  {
+    "title": "gpt 6.3 astra вышла пока только в апи",
+    "article": "",
+    "date": "2026-12-11T18:58:46+00:00"
+  },
+  {
+    "title": "quick share отримує функцію автоматичного резервного копіювання файлів з android на windows",
+    "article": "https://mezha.ua/news/quick-share-dozvolyaye-robiti-rezervni-kopiji-fayliv-na-windows-318184",
+    "date": "2026-12-11T21:49:13+00:00"
+  },
+  {
+    "title": "ну и завтра всем накинут по сбросу лимитов в chatgpt",
+    "article": "",
+    "date": "2026-12-11T21:50:41+00:00"
+  },
+  {
+    "title": "за прикладом маска співзасновник anthropic заявив що роздасть акції мільйонам дітей у сша",
+    "article": "https://mezha.ua/news/anthropic-shares-gifted-to-us-children-318185",
+    "date": "2026-12-11T23:04:13+00:00"
+  },
+  {
+    "title": "це не спроба залякати білл гейтс закликав готуватись до щотижневих кібератак із ші",
+    "article": "https://mezha.ua/news/gates-warns-of-weekly-cyberattacks-318186",
+    "date": "2026-12-11T23:39:13+00:00"
+  },
+  {
+    "title": "у jetbrains вирішили з ясувати що ші думає про мови програмування для цього 12 моделям поставили по 100 запитань і проаналізували 1200 відповідей і на диво найбільше критики дісталося python rust і typescript тоді як php та java навпаки моделі захищали а от щодо go думки розділилися майже порівну причому деякі моделі навіть суперечили самі собі",
+    "article": "https://dou.ua/goto/Eyjs",
+    "date": "2026-12-12T07:06:04+00:00"
+  },
+  {
+    "title": "у розшуку скандальна історія grand theft auto девід кушнер від бунтарів до корпоратів",
+    "article": "https://mezha.ua/reviews/oglyad-knigi-u-rozshuku-skandalna-istoriya-grand-theft-auto-318169",
+    "date": "2026-12-12T07:34:13+00:00"
   }
 ]
