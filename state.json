@@ -1,105 +1,5 @@
 [
   {
-    "title": "google несподівано випустила android 18 beta 1 для смартфонів pixel",
-    "article": "https://mezha.ua/news/google-vipustila-android-18-beta-1-317958",
-    "date": "2026-12-05T11:49:13+00:00"
-  },
-  {
-    "title": "як планувати 2027 й коли поки що хочеться тільки виспатися",
-    "article": "https://linkedin.com/in/abykovets?locale=uk",
-    "date": "2026-12-05T13:00:05+00:00"
-  },
-  {
-    "title": "помер фотограф чарльз о рір автор легендарного знімка безтурботність для робочого столу windows xp",
-    "article": "https://mezha.ua/news/pomer-avtor-legendarnoji-zastavki-bliss-dlya-windows-xp-317959",
-    "date": "2026-12-05T13:19:13+00:00"
-  },
-  {
-    "title": "техноновини роботи samsung apple повернула колекцію red uklon запускає сервіс esim та інше",
-    "article": "https://mezha.ua/video/tehnonovini-317961",
-    "date": "2026-12-05T13:54:13+00:00"
-  },
-  {
-    "title": "зак снайдер спільно з netflix випустить серіал приквел 300 спартанців",
-    "article": "https://mezha.ua/news/zak-snayder-znime-dlya-netflix-serial-prikvel-300-spartanciv-317963",
-    "date": "2026-12-05T14:54:13+00:00"
-  },
-  {
-    "title": "google представила medgemma 2 відкриту ші модель для розробки медичних застосунків",
-    "article": "https://vctr.media/ua/google-predstavila-medgemma-2-vidkritu-shi-model-dlya-rozrobki-medichnih-zastosunkiv-360397",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "в австралії створили шрифт який захищає тексти від зчитування ші",
-    "article": "https://ain.ua/2026/12/04/v-avstraliyi-stvorili-srift-iakii-zaxishhaje-teksti-vid-zcituvannia-si",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "ші агент зібрав досьє на 140 добровольців і викрив зраду чоловіка завдяки фотографіям зубів",
-    "article": "https://dev.ua/news/shi-zbyraie-dosie-na-liudei-1796389851",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "японський розробник створив навмисно вразливий сайт із 600 млн фейкових записів від ші щоб отруїти ринок крадених даних",
-    "article": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "google представила експериментальний вебінструмент pillowfort на базі моделей gemini 4 для створення 2d та 3d ігор",
-    "article": "https://channeltech.space/ai/google-launches-pillowfort-ai-game-creation-tool",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "модель gpt 6.2 astra від openai з першої спроби пройшла найскладніший кібербезпековий тест британського інституту aisi",
-    "article": "https://channeltech.space/ai/openai-gpt-6-2-astra-passes-uk-cyber-test",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "google представила аудіомоделі gemini 4 live та gemini 4 live translate для голосового спілкування й перекладу в реальному часі",
-    "article": "https://channeltech.space/ai/google-releases-gemini-4-live-voice-models",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "генеральний директор microsoft ai розповів про випадок коли ші таємно спілкувались за допомогою азбуки морзе але він все одно позитивно ставиться до цієї технології",
-    "article": "https://overclockers.ua/ua/news/microsoft-ai-ceo-reveals-ai-agents-secretly-communicated-using-morse-code-remains-optimistic-about-ai",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "instagram змінює правила для ші контенту немарковані фото та відео не потраплятимуть у рекомендації",
-    "article": "https://vctr.media/ua/instagram-zminyuye-pravila-dlya-shi-kontentu-nemarkovani-foto-ta-video-ne-potraplyatimut-u-rekomendacziyi-360425",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "meta може створити власний смартфон для екосистеми muse",
-    "article": "https://vctr.media/ua/meta-mozhe-stvoriti-vlasnij-smartfon-dlya-ekosistemi-muse-360496",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "ютубер мухаммад зулалі інтегрував ші та контролер esp 32 у 32 річний jeep cherokee 1994 року для автоматичного запуску й керування електронікою",
-    "article": "https://itc.ua/ua/novini/32-richnyj-jeep-cherokee-otrymuye-keruvannya-na-bazi-shi-yak-stare-avto-staye-rozumnym",
-    "date": "2026-12-05T16:15:38+00:00"
-  },
-  {
-    "title": "розробники випустили утиліту яка дозволяє запускати програми для macos на windows",
-    "article": "https://mezha.ua/news/utilita-wsm-dozvolyaye-zapuskati-programi-dlya-macos-na-windows-317966",
-    "date": "2026-12-05T16:49:12+00:00"
-  },
-  {
-    "title": "youtube припинить виплачувати частку доходів від підписок за повністю згенеровану ші музику",
-    "article": "https://mezha.ua/news/youtube-obmezhit-monetizaciyu-povnistyu-zgenerovanih-shi-kompoziciy-317969",
-    "date": "2026-12-05T17:54:13+00:00"
-  },
-  {
-    "title": "openai та anthropic прискорять перехід на постквантову криптографію до середини 2027 року",
-    "article": "https://mezha.ua/news/anthropic-ta-openai-pereydut-na-postkvantove-shifruvannya-do-chervnya-2027-roku-317970",
-    "date": "2026-12-05T19:24:12+00:00"
-  },
-  {
-    "title": "військовим планують збільшити виплати з 2027 року що відомо",
-    "article": "https://dou.ua/lenta/news/military-pay-increase-2027",
-    "date": "2026-12-05T16:04:07+02:00"
-  },
-  {
     "title": "noblok shop магазин открывающий доступ людям к подпискам на нейросети",
     "article": "",
     "date": "2026-12-06T07:10:46+00:00"
@@ -743,5 +643,65 @@
     "title": "у розшуку скандальна історія grand theft auto девід кушнер від бунтарів до корпоратів",
     "article": "https://mezha.ua/reviews/oglyad-knigi-u-rozshuku-skandalna-istoriya-grand-theft-auto-318169",
     "date": "2026-12-12T07:34:13+00:00"
+  },
+  {
+    "title": "google випустила моделі розпізнавання мовлення gemini transcribe live 1 та gemini transcribe 1",
+    "article": "https://channeltech.space/ai/google-gemini-transcribe-1-audio-models",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "компанія anthropic додала у claude сторінку explore для пошуку та адаптації артефактів колег",
+    "article": "https://channeltech.space/ai/anthropic-claude-explore-page-artifacts",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "компанія openai запустила в chatgpt багаторівневу систему захисту від розмов із тривалим і тривожним інтересом до насильства",
+    "article": "https://channeltech.space/ai/openai-chatgpt-24-hour-account-freeze-violence",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "компанія google випустила субагентів gemini minis у вигляді анімованих персонажів для корпоративних користувачів google workspace",
+    "article": "https://channeltech.space/ai/google-launches-gemini-minis-workspace-assistants",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "youtube зробив функцію виявлення діпфейків доступною для всіх авторизованих користувачів навіть без власного каналу",
+    "article": "https://channeltech.space/services/youtube-deepfake-detection-all-accounts-mobile-app",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "tsmc і terafab переманюють інженерів samsung у техасі через дефіцит кадрів",
+    "article": "https://mezha.ua/news/tsmc-i-terafab-peremanyuyut-do-sebe-inzheneriv-samsung-u-tehasi-318191",
+    "date": "2026-12-12T13:39:13+00:00"
+  },
+  {
+    "title": "ну и порадуем тех у кого нет возможности приобрести подписку",
+    "article": "",
+    "date": "2026-12-12T14:43:01+00:00"
+  },
+  {
+    "title": "bkwat випустила смарткільце на базі ші з функцією запису розмов і розшифровкою без передплати",
+    "article": "https://mezha.ua/news/bkwat-vipustila-smartkilce-z-funkciyeyu-zapisu-rozmov-i-rozshifrovki-318195",
+    "date": "2026-12-12T15:09:13+00:00"
+  },
+  {
+    "title": "нашел для вас магазин где gpt plus c dots продают за 120руб aethel",
+    "article": "",
+    "date": "2026-12-12T15:42:24+00:00"
+  },
+  {
+    "title": "гендиректор anthropic розповів що говорить зі своїм конем перед ухваленням важливих рішень",
+    "article": "https://mezha.ua/news/ceo-anthropic-govorit-zi-svojim-konem-pered-uhvalennyam-vazhlivih-rishen-318196",
+    "date": "2026-12-12T18:24:13+00:00"
+  },
+  {
+    "title": "розробники tomb raider legacy of atlantis підтвердили що в грі не буде моральних виборів та наслідків від яких залежить фінал",
+    "article": "https://mezha.ua/news/v-tomb-raider-legacy-of-atlantis-ne-bude-moralnih-viboriv-ta-naslidkiv-318198",
+    "date": "2026-12-12T19:29:13+00:00"
+  },
+  {
+    "title": "google відкрила бета програму android auto для всіх користувачів на тлі розгортання редизайну",
+    "article": "https://mezha.ua/news/google-vidkrila-beta-programu-android-auto-dlya-vsih-bazhayuchih-318199",
+    "date": "2026-12-12T20:39:13+00:00"
   }
 ]
