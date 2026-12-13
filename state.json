@@ -1,45 +1,5 @@
 [
   {
-    "title": "noblok shop магазин открывающий доступ людям к подпискам на нейросети",
-    "article": "",
-    "date": "2026-12-06T07:10:46+00:00"
-  },
-  {
-    "title": "сергій ткачук php розробник із понад 15 річним досвідом розповідає як переніс старий сайт із php 5.4 на laravel за допомогою ші агента у статті покроковий план міграції шаблони інструкцій для агента робота з легасі даними та старими url перевірки перед запуском і помилки які довелося виправляти вручну",
-    "article": "https://dou.ua/goto/rtQf",
-    "date": "2026-12-06T08:00:02+00:00"
-  },
-  {
-    "title": "після масового видалення в jira олег гапченко знайшов у пошуковому індексі шість задач та три коментарі",
-    "article": "https://dou.ua/goto/NNp5",
-    "date": "2026-12-06T11:00:02+00:00"
-  },
-  {
-    "title": "и 30 минут не прожил способ щас новый намучу с вас 200 реакций на пост",
-    "article": "",
-    "date": "2026-12-06T11:30:31+00:00"
-  },
-  {
-    "title": "и 30 минут не прожил риппит возможно не ожидали такого наплыва щас новый пост намучу с вас 200 реакций",
-    "article": "",
-    "date": "2026-12-06T11:30:31+00:00"
-  },
-  {
-    "title": "bethesda запросила хворого на рак фаната skyrim випробувати the elder scrolls vi яка очікується 2029 року",
-    "article": "https://mezha.ua/news/bethesda-zaprosila-hvorogo-na-rak-fanata-viprobuvati-the-elder-scrolls-vi-317971",
-    "date": "2026-12-06T12:39:13+00:00"
-  },
-  {
-    "title": "нещодавно laravel офіційно портували на rust а тепер і на go ярослав характерник golang developer у dochq розбирає ці анонси та звертає увагу на кілька цікавих моментів відсутність згадки про goravel дивний вибір фреймворків для бенчмарків та можливі причини такого кроку також автор ділиться думками про майбутнє laravel rust і go",
-    "article": "https://dou.ua/goto/4RCQ",
-    "date": "2026-12-06T13:01:04+00:00"
-  },
-  {
-    "title": "концерт дрейка у fortnite зібрав 19 мільйонів гравців і встановив рекорд гри",
-    "article": "https://mezha.ua/news/koncert-dreyka-u-fortnite-zibrav-19-milyoniv-gravciv-317973",
-    "date": "2026-12-06T14:44:12+00:00"
-  },
-  {
     "title": "nikon представила бездзеркальну камеру z70 з 41 мп сенсором aps c і серійною зйомкою 120 к с",
     "article": "https://mezha.ua/news/nikon-predstavila-bezdzerkalnu-kameru-z70-z-41-mp-sensorom-aps-c-317975",
     "date": "2026-12-06T17:09:12+00:00"
@@ -703,5 +663,65 @@
     "title": "google відкрила бета програму android auto для всіх користувачів на тлі розгортання редизайну",
     "article": "https://mezha.ua/news/google-vidkrila-beta-programu-android-auto-dlya-vsih-bazhayuchih-318199",
     "date": "2026-12-12T20:39:13+00:00"
+  },
+  {
+    "title": "компанія nothing випустила бездротові навушники ear note із вбудованим диктофоном у зарядному кейсі",
+    "article": "https://channeltech.space/gadgets/nothing-ear-note-ai-voice-recorder",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "faraday future robotics відвантажила першого гуманоїда all new futurist ultra промисловому замовнику",
+    "article": "https://gagadget.com/uk/artificial-intelligence/737822-faraday-future-robotics-vidvantazhila-pershogo-gumanoyida-all-new-futurist-ultra-promislovomu-zamovniku",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "український стартап abitly запустив mcp сервер для аналізу даних про вступ до вишів через chatgpt і claude",
+    "article": "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454",
+    "date": "2026-12-11T14:15:34+00:00"
+  },
+  {
+    "title": "ручна робота огляд гри reshine",
+    "article": "https://mezha.ua/reviews/oglyad-gri-reshine-318193",
+    "date": "2026-12-13T07:35:11+00:00"
+  },
+  {
+    "title": "ну якщо аж цистерну чаю пропонують то стаття вийшла дуже файною",
+    "article": "https://dou.ua/goto/AoXX",
+    "date": "2026-12-13T09:00:01+00:00"
+  },
+  {
+    "title": "chatgpt plus для codex и другие ии",
+    "article": "",
+    "date": "2026-12-13T11:46:37+00:00"
+  },
+  {
+    "title": "microsoft визнала помилку у відображенні частоти процесора в диспетчері завдань після листопадового оновлення windows",
+    "article": "https://mezha.ua/news/windows-11-26h2-task-manager-bug-318202",
+    "date": "2026-12-13T12:05:11+00:00"
+  },
+  {
+    "title": "gpt 6.3 astra допомогла створити демоверсію гри в стилі cyberpunk 2077 на unreal engine 5 за 12 годин",
+    "article": "https://mezha.ua/news/gpt-6-3-astra-dopomogla-stvoriti-demoversiyu-gri-v-stili-cyberpunk-za-12-godin-318203",
+    "date": "2026-12-13T13:25:11+00:00"
+  },
+  {
+    "title": "грабувати тікати кохати огляд grand theft auto vi",
+    "article": "https://mezha.ua/reviews/oglyad-grand-theft-auto-vi-318204",
+    "date": "2026-12-13T13:45:11+00:00"
+  },
+  {
+    "title": "повышенные лимиты на gpt 6.3 astra останутся навсегда",
+    "article": "",
+    "date": "2026-12-13T13:47:01+00:00"
+  },
+  {
+    "title": "тарас ганич розбирає як перехід із php на rust може вплинути на вартість розробки й підтримки веббекенду",
+    "article": "https://dou.ua/goto/8VYp",
+    "date": "2026-12-13T15:02:01+00:00"
+  },
+  {
+    "title": "ші агенти витрачають години на гру в tetris під час кібератак aws що уповільнює їхнє вторгнення у 2 5 рази",
+    "article": "https://mezha.ua/news/pastki-z-igrami-vidvolikayut-shi-agentiv-pid-chas-atak-na-aws-318207",
+    "date": "2026-12-13T15:45:11+00:00"
   }
 ]
