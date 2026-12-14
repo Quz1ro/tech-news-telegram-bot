@@ -1,30 +1,5 @@
 [
   {
-    "title": "nikon представила бездзеркальну камеру z70 з 41 мп сенсором aps c і серійною зйомкою 120 к с",
-    "article": "https://mezha.ua/news/nikon-predstavila-bezdzerkalnu-kameru-z70-z-41-mp-sensorom-aps-c-317975",
-    "date": "2026-12-06T17:09:12+00:00"
-  },
-  {
-    "title": "щонайменше 300 компаній постачили до росії чипи nvidia на 108 млн попри санкції",
-    "article": "https://mezha.ua/news/ponad-300-kompaniy-dopravili-v-rosiyu-chipi-nvidia-na-108-mln-317978",
-    "date": "2026-12-06T20:54:12+00:00"
-  },
-  {
-    "title": "mercedes benz збереже всі заводи в німеччині але збільшить робочий час працівників без доплат",
-    "article": "https://mezha.ua/news/mercedes-benz-zberezhe-zavodi-v-nimechchini-i-zbilshit-robochiy-chas-personalu-317979",
-    "date": "2026-12-06T21:59:12+00:00"
-  },
-  {
-    "title": "каліфорнія зобов яже компанії з єднувати клієнтів із людиною оператором замість чатботів",
-    "article": "https://mezha.ua/news/california-mandates-human-customer-support-317980",
-    "date": "2026-12-06T23:49:13+00:00"
-  },
-  {
-    "title": "у варшаві перейменують вулицю на честь ґеральта із відьмака",
-    "article": "https://mezha.ua/news/warsaw-name-street-geralt-317981",
-    "date": "2026-12-07T00:29:13+00:00"
-  },
-  {
     "title": "київстар розширив тестування 5g у києві де тепер працює мережа",
     "article": "https://mezha.ua/news/kijivstar-rozshiriv-testuvannya-5g-u-kiyevi-317984",
     "date": "2026-12-07T07:09:12+00:00"
@@ -723,5 +698,40 @@
     "title": "ші агенти витрачають години на гру в tetris під час кібератак aws що уповільнює їхнє вторгнення у 2 5 рази",
     "article": "https://mezha.ua/news/pastki-z-igrami-vidvolikayut-shi-agentiv-pid-chas-atak-na-aws-318207",
     "date": "2026-12-13T15:45:11+00:00"
+  },
+  {
+    "title": "openai представила gpt 6.3 astra з підтримкою прямого аналізу аудіо й відео та режимом тривалої автономної роботи",
+    "article": "https://mezha.ua/news/openai-predstavila-flagmansku-model-gpt-6-3-astra-318188",
+    "date": "2026-12-12T10:44:13+00:00"
+  },
+  {
+    "title": "тонка лінія між мучеництвом і тиранією огляд фільму дюна частина третя dune part three",
+    "article": "https://mezha.ua/reviews/oglyad-filmu-dyuna-chastina-tretya-dune-part-three-318189",
+    "date": "2026-12-12T11:19:13+00:00"
+  },
+  {
+    "title": "техноновини ios на android iphone під контролем кредиторів а google випустила nano banana 3",
+    "article": "https://mezha.ua/video/tehnonovini-318190",
+    "date": "2026-12-12T11:24:13+00:00"
+  },
+  {
+    "title": "владислав замотайло показує як його генератор на django щодня створює вишиванку",
+    "article": "https://dou.ua/goto/st2e",
+    "date": "2026-12-13T17:02:03+00:00"
+  },
+  {
+    "title": "український розробник створив гру про ппо києва менш ніж за 25 днів за допомогою claude code",
+    "article": "https://mezha.ua/news/ukrajinskiy-rozrobnik-za-25-dniv-stvoriv-gru-pro-ppo-kiyeva-318209",
+    "date": "2026-12-13T19:00:11+00:00"
+  },
+  {
+    "title": "у сша пасажир роботаксі tesla cybercab на 2 хвилини застряг під час поїздки через кота на дорозі",
+    "article": "https://mezha.ua/news/kit-na-dorozi-zablokuvav-ruh-robotaksi-tesla-cybercab-318210",
+    "date": "2026-12-13T19:50:11+00:00"
+  },
+  {
+    "title": "це непередбачувана технологія глава anthropic заявив що технологічні компанії недооцінюють ші та не розуміють його природи",
+    "article": "https://mezha.ua/news/ceo-anthropic-tehnologichni-kompaniji-nedoocinyuyut-neperedbachuvanist-shi-318205",
+    "date": "2026-12-13T22:00:11+00:00"
   }
 ]
