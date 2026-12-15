@@ -1,145 +1,5 @@
 [
   {
-    "title": "київстар розширив тестування 5g у києві де тепер працює мережа",
-    "article": "https://mezha.ua/news/kijivstar-rozshiriv-testuvannya-5g-u-kiyevi-317984",
-    "date": "2026-12-07T07:09:12+00:00"
-  },
-  {
-    "title": "приквел хлопаків із солдатиком серіал vought rising отримав перший трейлер і дату виходу",
-    "article": "https://mezha.ua/news/the-boys-prequel-gets-trailer-317982",
-    "date": "2026-12-07T07:44:13+00:00"
-  },
-  {
-    "title": "сша можуть засекретити дослідження ші які шукають слабкі місця шифрування",
-    "article": "https://mezha.ua/news/us-ai-cryptography-restrictions-317985",
-    "date": "2026-12-07T08:24:12+00:00"
-  },
-  {
-    "title": "toyota rav4 прийшов новий король",
-    "article": "https://mezha.ua/reviews/test-drayv-toyota-rav4-priyshov-noviy-korol-317931",
-    "date": "2026-12-07T08:54:13+00:00"
-  },
-  {
-    "title": "apple може створити app store для ші агентів bloomberg",
-    "article": "https://mezha.ua/news/apple-ai-agents-store-317983",
-    "date": "2026-12-07T09:04:13+00:00"
-  },
-  {
-    "title": "ugreen випустила конкурента airtag з екраном на якому можна залишити свої контакти",
-    "article": "https://mezha.ua/news/ugreen-vipustila-konkurenta-airtag-z-ekranom-317987",
-    "date": "2026-12-07T09:44:13+00:00"
-  },
-  {
-    "title": "ексопераційний директор яндекса ймовірно інвестує в український defense tech через британський фонд grenadyr дізнався ain",
-    "article": "https://ain.media/XwA0f",
-    "date": "2026-12-07T09:52:28+00:00"
-  },
-  {
-    "title": "олексій зубченко full stack developer під час пошуку роботи отримав тестове завдання у коді якого помітив підозрілий механізм завантаження та виконання javascript із зовнішнього джерела",
-    "article": "https://dou.ua/goto/iGx9",
-    "date": "2026-12-07T10:00:03+00:00"
-  },
-  {
-    "title": "samsung призначила нового керівника українського підрозділу",
-    "article": "https://mezha.ua/news/hansu-kim-stav-novim-prezidentom-samsung-ukrajina-317992",
-    "date": "2026-12-07T10:14:12+00:00"
-  },
-  {
-    "title": "фінальна битва майлза моралеса вийшов перший трейлер людина павук за межами всесвіту spider man beyond the spider verse",
-    "article": "https://mezha.ua/news/spider-man-beyond-the-spider-verse-317994",
-    "date": "2026-12-07T10:49:13+00:00"
-  },
-  {
-    "title": "помер джеймс рассел автор технології що стала основою cd і dvd",
-    "article": "https://mezha.ua/news/james-russell-passed-away-317991",
-    "date": "2026-12-07T11:04:13+00:00"
-  },
-  {
-    "title": "intel може показати одразу дві лінійки настільних процесорів у лютому 2027 року",
-    "article": "https://mezha.ua/news/intel-new-cpus-317988",
-    "date": "2026-12-07T11:24:13+00:00"
-  },
-  {
-    "title": "claude визначив несправність підшипника заднього колеса автомобіля за двохвилинним аудіозаписом руху що згодом підтвердив механік на сто",
-    "article": "https://itc.ua/ua/novini/spektrograma-i-18-hvylyn-claude-vyznachyv-polomku-avto-za-zvukom",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "дослідники andon labs виділили трьом ші моделям по 5000 доларів на запуск бізнесу проте жоден із 15 проєктів за три дні не вийшов у прибуток",
-    "article": "https://highload.tech/uk/shi-modelyam-daly-po-5000-na-biznes-peremogla-ta-shho-majzhe-nichogo-ne-robyla",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "ші glownet від netflix перетворює низькоякісні 8 бітні відео на високоякісні 16 бітні відео з hdr",
-    "article": "https://overclockers.ua/ua/news/netflix-glownet-ai-upscales-8-bit-videos-to-high-quality-16-bit-hdr-video",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "apple може запустити app store для ai агентів компанія не хоче відставати від конкурентів",
-    "article": "https://gagadget.com/uk/737278-bloomberg-apple-mozhe-zapustiti-app-store-dlia-ai-agentiv-kompaniia-ne-khoche-vidstavati-vid-konkurentiv",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "тарас ганич php розробник із понад 15 річним досвідом та автор фреймворку semitexa створив 42 команди щоб ші агент краще розумів проєкт але під час тестів головною з них агент так і не скористався",
-    "article": "https://dou.ua/goto/d78d",
-    "date": "2026-12-07T15:00:08+00:00"
-  },
-  {
-    "title": "шукаєте офіційне підтвердження своїх навичок роботи зі штучним інтелектом",
-    "article": "",
-    "date": "2026-12-07T16:15:03+00:00"
-  },
-  {
-    "title": "в україні пропонують повністю заборонити ші пісні на музичних стримінгах",
-    "article": "https://mezha.ua/news/ukraine-proposes-ai-song-ban-318011",
-    "date": "2026-12-07T17:59:12+00:00"
-  },
-  {
-    "title": "nvidia openai та microsoft створюють консорціум для сумісності ші агентів",
-    "article": "https://mezha.ua/news/nvidia-openai-i-microsoft-stvoryuyut-konsorcium-dlya-sumisnosti-agentiv-shi-318016",
-    "date": "2026-12-07T20:14:12+00:00"
-  },
-  {
-    "title": "samsung патентує технологію перетворення звичайних фото на редаговані 3d сцени",
-    "article": "https://mezha.ua/news/noviy-patent-samsung-opisuye-stvorennya-3d-scen-zi-zvichaynih-znimkiv-318019",
-    "date": "2026-12-07T21:59:12+00:00"
-  },
-  {
-    "title": "бальна зала та арка 300 млн які tiktok сплатив за порушення приватності дітей підуть на будівельні проєкти трампа",
-    "article": "https://mezha.ua/news/tiktok-funds-trump-s-projects-318017",
-    "date": "2026-12-07T22:09:12+00:00"
-  },
-  {
-    "title": "reddit почала глобально застосовувати автоматичне визначення віку для підліткових облікових записів",
-    "article": "https://mezha.ua/news/reddit-pochala-avtomatichno-viznachati-pidlitkovi-akaunti-po-vsomu-svitu-318020",
-    "date": "2026-12-07T22:39:13+00:00"
-  },
-  {
-    "title": "автор книги багатий тато бідний тато продав усі біткоїни через побоювання що ші зламає криптовалюту",
-    "article": "https://mezha.ua/news/kiyosaki-sells-all-crypto-over-ai-fears-318018",
-    "date": "2026-12-07T22:44:12+00:00"
-  },
-  {
-    "title": "дослідники anthropic та openai виявили математичні вразливості у традиційній криптографії під час тестування неанонсованих ші моделей",
-    "article": "https://channeltech.space/ai/anthropic-openai-post-quantum-cryptography-migration-2027",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "nasa створила ші модель для медичних досліджень bridgerna навчали на даних майже 1 млн зразків",
-    "article": "https://vctr.media/ua/nasa-stvorila-shi-model-dlya-medichnih-doslidzhen-bridgerna-navchali-na-danih-majzhe-miljona-zrazkiv-360354",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "ші допоміг відстежити тисячі ракових клітин у мозку дослідники створили метод gliotrace",
-    "article": "https://vctr.media/ua/shi-dopomig-vidstezhiti-tisyachi-rakovih-klitin-u-mozku-doslidniki-stvorili-metod-gliotrace-360351",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "інструмент claude code від anthropic автоматично витрачає токени користувачів на створення чернеток звітів про власні помилки які надсилаються лише після підтвердження",
-    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-claude-code-is-spending-your-tokens",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
     "title": "керівник виробництва акумуляторів tesla залишив компанію на тлі планів наростити випуск",
     "article": "https://mezha.ua/news/viceprezident-tesla-vidpovidalniy-za-akumulyatori-zalishiv-kompaniyu-318023",
     "date": "2026-12-08T08:29:12+00:00"
@@ -178,21 +38,6 @@
     "title": "nyt розкрило подробиці відкриття openai та anthropic ші знайшов слабкість у сучасному шифруванні",
     "article": "https://mezha.ua/news/openai-anthropic-digital-security-318024",
     "date": "2026-12-08T10:54:12+00:00"
-  },
-  {
-    "title": "чипи nvidia навчили ші іранського супутника який стежив за базами сша",
-    "article": "https://itc.ua/ua/novini/chypy-nvidia-navchyly-shi-iranskogo-suputnyka-yakyj-stezhyv-za-bazamy-ssha",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "стрімке зростання ші програмування змусило anthropic відмовитися від git",
-    "article": "https://dev.ua/news/strimke-zrostannia-shi-prohramuvannia-zmusylo-anthropic-vidmovytysia-vid-git-1796637690",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "youtube виключив повністю створені штучним інтелектом треки з розподілу доходів від музичних підписок",
-    "article": "https://channeltech.space/services/youtube-cuts-fully-ai-tracks-subscription-payouts",
-    "date": "2026-12-07T14:15:29+00:00"
   },
   {
     "title": "віктор толстолуцький методолог проєкту в укрзалізниці розповідає як налаштував роботу ші агента у великій legacy erp системі у статті він ділиться власним підходом до керування контекстом від поділу проєкту на модулі та створення бази знань до пам яті сесій і автоматичних перевірок також автор наводить результати експериментів і практичні приклади",
@@ -238,16 +83,6 @@
     "title": "google представила графічну модель nano banana 3 яка підтримує роботу з шарами та професійне редагування зображень",
     "article": "https://mezha.ua/news/google-predstavila-novu-grafichnu-model-nano-banana-3-318058",
     "date": "2026-12-08T21:19:12+00:00"
-  },
-  {
-    "title": "компанія tcl випустила ігровий 4k монітор ffalcon 32u8b із вбудованим нейронним процесором для апаратного ші масштабування зображення в режимі full hd",
-    "article": "https://overclockers.ua/ua/news/tcl-monitors-npu-ai-upscaling-feature-ffalcon-32u8b-launches",
-    "date": "2026-12-07T14:15:29+00:00"
-  },
-  {
-    "title": "на сайті верховної ради з явилася петиція із закликом заборонити на стримінгах музику повністю згенеровану ші",
-    "article": "https://dev.ua/news/zaboronyty-shi-pisni-petytsiia-1796640556",
-    "date": "2026-12-07T14:15:29+00:00"
   },
   {
     "title": "схоже список гучних зламів цього року ще не закінчився",
@@ -733,5 +568,65 @@
     "title": "це непередбачувана технологія глава anthropic заявив що технологічні компанії недооцінюють ші та не розуміють його природи",
     "article": "https://mezha.ua/news/ceo-anthropic-tehnologichni-kompaniji-nedoocinyuyut-neperedbachuvanist-shi-318205",
     "date": "2026-12-13T22:00:11+00:00"
+  },
+  {
+    "title": "p l shop разыграет 25 подписок gemini среди новых подписчиков",
+    "article": "",
+    "date": "2026-12-14T10:50:42+00:00"
+  },
+  {
+    "title": "артем дмитрук на прикладах із playwright показує як згенеровані автотести можуть проходити в ci й пропускати регресії",
+    "article": "https://dou.ua/goto/bvs9",
+    "date": "2026-12-14T12:02:04+00:00"
+  },
+  {
+    "title": "вышла deepseek v4.1 flash 1214",
+    "article": "",
+    "date": "2026-12-14T13:17:32+00:00"
+  },
+  {
+    "title": "у новій статті на форумі сергій сідлецький розповідає як створив скіл ukrainian type для добору шрифтів на прикладі лендінгу пекарні він показує як ші агент обирає гарнітури перевіряє підтримку українських літер і підключає шрифти до сайту",
+    "article": "https://dou.ua/goto/Mslp",
+    "date": "2026-12-14T14:02:05+00:00"
+  },
+  {
+    "title": "як любов до рейвів 90 х і вихід iphone duo зійшлися в одному застосунку",
+    "article": "https://dou.ua/goto/kl4G",
+    "date": "2026-12-14T16:02:03+00:00"
+  },
+  {
+    "title": "google відкрила власникам сайтів статистику кліків із ai overviews де аналітики фіксують загальне падіння пошукового трафіку на 14 6",
+    "article": "https://vctr.media/ua/google-vidkriv-dani-pro-kliki-z-ai-poshuku-seo-fahivczi-fiksuyut-padinnya-trafiku-361791",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "ші здатний проходити великі aaa ігри агент lumine 2 повністю завершив сюжет cyberpunk 2077 та marvel s spider man 2",
+    "article": "https://overclockers.ua/ua/news/lumine-2-ai-agent-completes-cyberpunk-2077-spider-man-2",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "австралія вже понад тиждень потерпає від масштабних кібератак влада пов язує це з розвитком ші",
+    "article": "https://dou.ua/forums/topic/64144",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "openai выпустили skydive ии агента который рулит компом со скоростью мысли",
+    "article": "https://openai.com/index/meet-skydive",
+    "date": "2026-12-14T19:20:58+00:00"
+  },
+  {
+    "title": "google запускає ші агента gemini для виконання повсякденних завдань користувачів",
+    "article": "https://mezha.ua/news/google-predstavila-bezkoshtovnogo-pomichnika-gemini-agent-318248",
+    "date": "2026-12-14T20:50:11+00:00"
+  },
+  {
+    "title": "microsoft розслідує новий збій у microsoft 365 який торкнувся teams office та інших сервісів",
+    "article": "https://mezha.ua/news/u-servisi-microsoft-365-vidbuvsya-noviy-zbiy-318250",
+    "date": "2026-12-14T22:10:11+00:00"
+  },
+  {
+    "title": "моддер запустив gta vice city stories через емулятор ps2 на віртуальній консолі головного героя gta 6",
+    "article": "https://mezha.ua/news/modder-zapustiv-emulyator-playstation-2-vseredini-gta-6-318251",
+    "date": "2026-12-14T23:00:11+00:00"
   }
 ]
