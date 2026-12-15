@@ -1,135 +1,5 @@
 [
   {
-    "title": "керівник виробництва акумуляторів tesla залишив компанію на тлі планів наростити випуск",
-    "article": "https://mezha.ua/news/viceprezident-tesla-vidpovidalniy-za-akumulyatori-zalishiv-kompaniyu-318023",
-    "date": "2026-12-08T08:29:12+00:00"
-  },
-  {
-    "title": "12 000 завантажень і 5 000 активних користувачів як азов розвиває мобільний застосунок для військових і чи можна на ньому заробляти",
-    "article": "https://ain.media/hwA9H",
-    "date": "2026-12-08T08:48:26+00:00"
-  },
-  {
-    "title": "в україні запустили портал як вдома через нього можна повідомити про відсутність світла води та тепла",
-    "article": "https://mezha.ua/news/v-ukrajini-zapustili-portal-yak-vdoma-318029",
-    "date": "2026-12-08T09:04:14+00:00"
-  },
-  {
-    "title": "lego почала масово друкувати на 3d принтері деталі з робочими механізмами",
-    "article": "https://mezha.ua/news/lego-vivela-3d-druk-na-noviy-riven-teper-jiji-detali-spravdi-pracyuyut-318025",
-    "date": "2026-12-08T09:44:12+00:00"
-  },
-  {
-    "title": "в ячеслав кацуба засновник scalicon представляє openai erlang sdk неофіційну open source бібліотеку для інтеграції openai api безпосередньо в erlang otp проєкти",
-    "article": "https://dou.ua/goto/bOq0",
-    "date": "2026-12-08T10:00:07+00:00"
-  },
-  {
-    "title": "nvidia openai microsoft та notion обʼєднаються для розвитку ші агентів",
-    "article": "https://ain.media/xwA3t",
-    "date": "2026-12-08T10:05:47+00:00"
-  },
-  {
-    "title": "хакери зламали платіжну систему держдепартаменту сша її використовували посольства цру та фбр",
-    "article": "https://mezha.ua/news/hakeri-zlamali-platizhnu-sistemu-derzhdepartamentu-ssha-318033",
-    "date": "2026-12-08T10:24:12+00:00"
-  },
-  {
-    "title": "nyt розкрило подробиці відкриття openai та anthropic ші знайшов слабкість у сучасному шифруванні",
-    "article": "https://mezha.ua/news/openai-anthropic-digital-security-318024",
-    "date": "2026-12-08T10:54:12+00:00"
-  },
-  {
-    "title": "віктор толстолуцький методолог проєкту в укрзалізниці розповідає як налаштував роботу ші агента у великій legacy erp системі у статті він ділиться власним підходом до керування контекстом від поділу проєкту на модулі та створення бази знань до пам яті сесій і автоматичних перевірок також автор наводить результати експериментів і практичні приклади",
-    "article": "https://dou.ua/goto/7gcn",
-    "date": "2026-12-08T13:00:03+00:00"
-  },
-  {
-    "title": "за шість тижнів ai агенти в команді олексія жиліна підготували 909 тест кейсів і автоматизували 610 із них",
-    "article": "https://dou.ua/goto/9Apk",
-    "date": "2026-12-08T15:02:01+00:00"
-  },
-  {
-    "title": "google ai pro на 3 месяца за 3 все модели в antigravity",
-    "article": "",
-    "date": "2026-12-08T15:25:43+00:00"
-  },
-  {
-    "title": "у новому ruby дайджесті rubygems 4.1 із pubgrub безпекові оновлення ruby та завершення розвитку gemstash",
-    "article": "https://dou.ua/goto/eH20",
-    "date": "2026-12-08T17:02:05+00:00"
-  },
-  {
-    "title": "автовиробники скорочують плани щодо гуманоїдів роботи не витримують темпу конвеєрів",
-    "article": "https://mezha.ua/blogs/carmakers-scale-back-on-humanoid-robots-318049",
-    "date": "2026-12-08T17:34:13+00:00"
-  },
-  {
-    "title": "у постапокаліпсис заради 1 млн вийшов трейлер реаліті шоу fallout shelter від amazon",
-    "article": "https://mezha.ua/news/fallout-shelter-reality-first-trailer-318051",
-    "date": "2026-12-08T17:54:12+00:00"
-  },
-  {
-    "title": "meta выкатили muse ember 1.1",
-    "article": "https://research.meta.ai/blog/muse-ember-1-1",
-    "date": "2026-12-08T18:35:00+00:00"
-  },
-  {
-    "title": "легендарний автор коміксів темний лицар повертається та місто гріхів френк міллер помер у віці 69 років",
-    "article": "https://mezha.ua/news/avtor-komiksiv-frenk-miller-pomer-u-vici-69-rokiv-318055",
-    "date": "2026-12-08T19:54:12+00:00"
-  },
-  {
-    "title": "google представила графічну модель nano banana 3 яка підтримує роботу з шарами та професійне редагування зображень",
-    "article": "https://mezha.ua/news/google-predstavila-novu-grafichnu-model-nano-banana-3-318058",
-    "date": "2026-12-08T21:19:12+00:00"
-  },
-  {
-    "title": "схоже список гучних зламів цього року ще не закінчився",
-    "article": "https://dou.ua/goto/5DvJ",
-    "date": "2026-12-08T12:00:04+00:00"
-  },
-  {
-    "title": "neuralink маска показала як людина керує роботизованою рукою силою думки",
-    "article": "https://mezha.ua/news/neuralink-user-control-robotic-arm-with-his-mind-318047",
-    "date": "2026-12-08T14:34:13+00:00"
-  },
-  {
-    "title": "whatsapp запускає ші функцію яка попереджатиме про шахрайські повідомлення",
-    "article": "https://mezha.ua/news/whatsapp-adds-on-device-scam-detection-318038",
-    "date": "2026-12-08T14:59:12+00:00"
-  },
-  {
-    "title": "діяти потрібно до аварії microsoft хоче щоб уряди контролювали випуск ші моделей і обмежували найнебезпечніші",
-    "article": "https://mezha.ua/news/microsoft-hoche-shchob-uryadi-kontrolyuvali-shi-318045",
-    "date": "2026-12-08T15:24:13+00:00"
-  },
-  {
-    "title": "apple відкрила в берліні перший у європі центр для розробників",
-    "article": "https://mezha.ua/news/pershiy-u-yevropi-centr-dlya-rozrobnikiv-apple-318041",
-    "date": "2026-12-08T15:39:12+00:00"
-  },
-  {
-    "title": "журналісти bbc змусили grok і gemini пояснити як зробити бомбу а потім підірвали її",
-    "article": "https://mezha.ua/news/ai-gave-bbc-bomb-making-instructions-318050",
-    "date": "2026-12-08T15:54:12+00:00"
-  },
-  {
-    "title": "telegram запустив спецформу для відновлення зламаних і втрачених акаунтів",
-    "article": "https://mezha.ua/news/telegram-launches-account-recovery-form-318043",
-    "date": "2026-12-08T16:14:13+00:00"
-  },
-  {
-    "title": "galaxy fold9 стане головною складанкою samsung у 2027 році компанія планує випустити 3 млн пристроїв",
-    "article": "https://mezha.ua/news/samsung-bet-on-wide-foldable-galaxy-fold9-in-2027-318042",
-    "date": "2026-12-08T16:54:13+00:00"
-  },
-  {
-    "title": "hbo показав фінальний трейлер серіалу гаррі поттер там з явився волдеморт",
-    "article": "https://mezha.ua/news/harry-potter-trailer-318054",
-    "date": "2026-12-08T17:14:12+00:00"
-  },
-  {
     "title": "warner bros опублікувала офіційний трейлер нового фільму ґодзілла та конґ наднова",
     "article": "https://mezha.ua/news/viyshov-oficiyniy-treyler-filmu-godzilla-x-kong-supernova-318059",
     "date": "2026-12-08T22:49:12+00:00"
@@ -628,5 +498,65 @@
     "title": "моддер запустив gta vice city stories через емулятор ps2 на віртуальній консолі головного героя gta 6",
     "article": "https://mezha.ua/news/modder-zapustiv-emulyator-playstation-2-vseredini-gta-6-318251",
     "date": "2026-12-14T23:00:11+00:00"
+  },
+  {
+    "title": "ші виявив 500 наукових статей із випадково згенерованими числами серед них робота нобелівського лауреата",
+    "article": "https://mezha.ua/news/ai-flags-500-scientific-papers-with-fake-data-318212",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "google запустила verify ai api для перевірки зображень jpeg png і webp на ознаки генерації штучним інтелектом",
+    "article": "https://channeltech.space/ai/google-verify-ai-api-synthid-c2pa",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "openai випустила нову флагманську модель штучного інтелекту gpt 6.3 astra для chatgpt codex та api",
+    "article": "https://channeltech.space/ai/openai-gpt-6-3-astra-release",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "deepseek v4.1 flash 1214 доступен бесплатно в opencode",
+    "article": "https://opencode.ai/product",
+    "date": "2026-12-15T11:45:47+00:00"
+  },
+  {
+    "title": "сергій ріпчанський показує як розмістив онлайн бібліотеку з понад 200 книжками на github і cloudflare",
+    "article": "https://dou.ua/goto/swuL",
+    "date": "2026-12-15T15:02:02+00:00"
+  },
+  {
+    "title": "андрій караджа розповідає як команда перевіряла ші агентів на вже закритих задачах а згодом залучила їх до міграції понад 70 банківських сервісів на java 25",
+    "article": "https://dou.ua/goto/KMGJ",
+    "date": "2026-12-15T16:02:05+00:00"
+  },
+  {
+    "title": "chatgpt plus и gemini pro всего по 350",
+    "article": "",
+    "date": "2026-12-15T16:07:26+00:00"
+  },
+  {
+    "title": "під час блекауту мобільний зв язок майже зник а застосунок який відкрила світлана зав ялова крашнувся",
+    "article": "https://dou.ua/goto/cSDd",
+    "date": "2026-12-15T17:02:05+00:00"
+  },
+  {
+    "title": "на втором канале опубликовали способ получения подписки google ai ultra за 10 центов",
+    "article": "",
+    "date": "2026-12-15T18:27:13+00:00"
+  },
+  {
+    "title": "телевізори lg tcl samsung та hisense підлаштовуються під тести rtings знайшла згадку про себе в прошивках",
+    "article": "https://mezha.ua/news/televizori-lg-tcl-samsung-ta-hisense-znayut-pro-testi-rtings-318285",
+    "date": "2026-12-15T20:05:11+00:00"
+  },
+  {
+    "title": "кількість внутрішніх ші агентів anthropic вже перевищила число працівників у 8 разів",
+    "article": "https://mezha.ua/news/shi-agenti-v-anthropic-perevishchuyut-kilkist-pracivnikiv-u-8-raziv-318284",
+    "date": "2026-12-15T20:15:11+00:00"
+  },
+  {
+    "title": "google представила нову музичну ші модель lyria 4 з можливістю редагування окремих частин композиції",
+    "article": "https://mezha.ua/news/google-predstavila-novu-muzichnu-shi-model-lyria-4-318287",
+    "date": "2026-12-15T21:10:11+00:00"
   }
 ]
