@@ -1,55 +1,5 @@
 [
   {
-    "title": "16 грудня ain назве лідерів українського deftech серед стартапів виробників та інвестфондів",
-    "article": "https://facebook.com/ainukraine?locale=uk_UA",
-    "date": "2026-12-09T11:08:25+00:00"
-  },
-  {
-    "title": "buntar aerospace об єднала три команди й придивляється до західних технологій",
-    "article": "https://ain.media/NwA7x",
-    "date": "2026-12-09T11:52:46+00:00"
-  },
-  {
-    "title": "будь булочкою заповни рейтинг it роботодавців",
-    "article": "https://dou.ua/goto/tzQf",
-    "date": "2026-12-09T13:00:14+00:00"
-  },
-  {
-    "title": "flutter розробниця еріка показує як працює над власним продуктом із claude code",
-    "article": "https://dou.ua/goto/8LSu",
-    "date": "2026-12-09T15:02:03+00:00"
-  },
-  {
-    "title": "похоже наконец таки нашли рабочее решение с верификацией claude",
-    "article": "",
-    "date": "2026-12-09T15:59:55+00:00"
-  },
-  {
-    "title": "anthropic випустила посібник по впровадженню ші агентів у бізнес",
-    "article": "https://highload.tech/uk/anthropic-vypustyla-posibnyk-iz-vprovadzhennya-shi-ahentiv-u-biznes",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "nintendo використовує власний алгоритм ші масштабування ndsr разом із dlss на консолі switch 2",
-    "article": "https://overclockers.ua/ua/news/nintendo-switch-2-custom-ndsr-ai-upscaling-algorithm-dlss",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "microsoft закликала уряди запровадити п ять кроків для регулювання безпеки штучного інтелекту та ухвалити відповідний закон у сша до середини 2027 року",
-    "article": "https://gagadget.com/uk/737601-chi-vikhodit-shtuchnii-intelekt-z-pid-kontroliu-microsoft-proponuie-piat-krokiv-dlia-zakhistu-suspilstva",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "у свіжому випуску azure net digest віктор карабедянц розповідає про аварійне відновлення для azure local кешування даних для ші навантажень в aks і маршрутизацію моделей в ai gateway",
-    "article": "https://dou.ua/goto/Gab5",
-    "date": "2026-12-09T17:02:06+00:00"
-  },
-  {
-    "title": "ші агенти gemini для роботи у google workspace та інших сервісах стають загальнодоступними",
-    "article": "https://mezha.ua/news/google-ai-gemini-agents-for-work-are-now-globally-available-318090",
-    "date": "2026-12-09T17:34:13+00:00"
-  },
-  {
     "title": "перший трейлер нового фільму про їжака соніка показав подорожі в часі метал соніка та дебют емі роуз",
     "article": "https://mezha.ua/news/paramount-pictures-predstavila-treyler-sonic-the-hedgehog-4-318093",
     "date": "2026-12-09T20:19:13+00:00"
@@ -58,26 +8,6 @@
     "title": "youtube додав підтримку 3d відео знятих на iphone та apple vision pro",
     "article": "https://mezha.ua/news/youtube-dodav-pidtrimku-3d-video-znyatih-na-iphone-ta-apple-vision-pro-318095",
     "date": "2026-12-09T21:29:13+00:00"
-  },
-  {
-    "title": "claude знайшов потенційну карликову планету в архіві nasa повз яку пройшли астрономи",
-    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-new-dwarf-planet-hidden-in-public-data",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "anthropic заборонила використовувати claude для зламу шифрування",
-    "article": "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "платформа suno представить спеціальну позначку human authored для композицій із підтвердженим творчим внеском людини",
-    "article": "https://channeltech.space/ai/suno-human-authored-badge-liner-notes",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "openai закриє користувацькі custom gpt у chatgpt 11 грудня 2026 року замінивши їх плагінами",
-    "article": "https://channeltech.space/articles/how-to-migrate-custom-gpts-to-plugins-chatgpt",
-    "date": "2026-12-09T16:15:33+00:00"
   },
   {
     "title": "приём платежей по сбп картам и криптовалюте без самозанятости ип и ооо с выводом в usdt",
@@ -118,21 +48,6 @@
     "title": "як захистити бізнес і контролювати ai агентів безкоштовний курс із кібербезпеки",
     "article": "https://ain.ua/2026/12/10/iaki-dani-ne-mozna-peredavati-si-ta-iak-kontroliuvati-ai-agentiv-bezkostovnii-kurs-kiberbezpeki-dlia-msb",
     "date": "2026-12-10T10:30:35+00:00"
-  },
-  {
-    "title": "google представила модель генерації зображень nano banana 3 для професійного багатоетапного редагування графіки",
-    "article": "https://channeltech.space/ai/google-nano-banana-3-layers-image-editing",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "nvidia microsoft openai та notion заснували консорціум для забезпечення обміну даними й контекстом між різними ші агентами",
-    "article": "https://channeltech.space/ai/nvidia-microsoft-openai-notion-ai-agent-consortium",
-    "date": "2026-12-09T16:15:33+00:00"
-  },
-  {
-    "title": "microsoft запустила попередню версію copilot code у застосунку copilot для windows для генерації програм за текстовими запитами",
-    "article": "https://channeltech.space/os/microsoft-copilot-code-no-code-apps-windows",
-    "date": "2026-12-09T16:15:33+00:00"
   },
   {
     "title": "у asp net на net framework знайшли вразливість із оцінкою 9 8 із 10 патч уже є як і повідомлення про реальні атаки",
@@ -613,5 +528,65 @@
     "title": "gemini decision 2 перевіряє 100 договорів менш ніж за секунду",
     "article": "https://mezha.ua/news/gemini-decision-2-318297",
     "date": "2026-12-16T09:30:11+00:00"
+  },
+  {
+    "title": "антон рибалка розповідає як команда порівнювала технології 3d друку для пасивних нвч компонентів ai допоміг зібрати й систематизувати дані а інженери перевірили їх і зіставили варіанти за точністю якістю поверхні та вартістю",
+    "article": "https://dou.ua/goto/nHcN",
+    "date": "2026-12-14T10:05:03+00:00"
+  },
+  {
+    "title": "костянтин григорієв показує як його команда автоматизувала створення правил для перетворення xml у json",
+    "article": "https://dou.ua/goto/uhS7",
+    "date": "2026-12-16T13:02:05+00:00"
+  },
+  {
+    "title": "сергій ткачук на прикладі застосунку для сімейного бюджету показує як синхронізувати зашифрований журнал подій між пристроями",
+    "article": "https://dou.ua/goto/QPzj",
+    "date": "2026-12-16T14:02:05+00:00"
+  },
+  {
+    "title": "ярослав баєнко налаштував на samsung galaxy s26 ultra середовище arch linux arm та запустив термінальних ші агентів без root",
+    "article": "https://dou.ua/goto/SMV3",
+    "date": "2026-12-16T15:01:01+00:00"
+  },
+  {
+    "title": "почалося серверна пам ять ddr5 здешевшала на 40 від пікового рівня",
+    "article": "https://mezha.ua/news/serverna-ddr5-zdeshevshala-na-40-318322",
+    "date": "2026-12-16T16:15:11+00:00"
+  },
+  {
+    "title": "ші підвищить продуктивність більшості професій але створить ризик втрати навичок wef",
+    "article": "https://vctr.media/ua/shi-pidvishhit-produktivnist-bilshosti-profesij-ale-stvorit-rizik-vtrati-navichok-wef-362356",
+    "date": "2026-12-16T16:15:30+00:00"
+  },
+  {
+    "title": "ai агенти відкрили нову лазівку для хакерів вірус ai hulud поширюється без встановлення шкідливого пз",
+    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-ai-hulud-cyberattack-coding-agents",
+    "date": "2026-12-16T16:15:30+00:00"
+  },
+  {
+    "title": "gpt 6.3 astra вгадує пароль від телефона за відео на якому не видно екрана",
+    "article": "https://highload.tech/uk/gpt-6-3-astra-vgaduye-parol-vid-telefona-za-video-na-yakomu-ne-vydno-ekrana",
+    "date": "2026-12-16T16:15:30+00:00"
+  },
+  {
+    "title": "компанія anthropic залучила 43 тисячі ші агентів claude для написання коду та досліджень що у вісім разів перевищує штат працівників",
+    "article": "https://ain.ua/2026/12/16/v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut",
+    "date": "2026-12-16T16:15:30+00:00"
+  },
+  {
+    "title": "останнє оновлення bluetooth дозволило використати технологію для потокової трансляції відео",
+    "article": "https://mezha.ua/news/bluetooth-used-to-stream-video-318311",
+    "date": "2026-12-16T16:20:11+00:00"
+  },
+  {
+    "title": "конкурента iphone duo від motorola покажуть на ces 2027 відомі ціна й характеристики",
+    "article": "https://mezha.ua/news/motorola-razr-flex-presentation-on-ces-2027-318321",
+    "date": "2026-12-16T17:00:11+00:00"
+  },
+  {
+    "title": "adobe дозволить вимкнути генеративні функції ші у photoshop та lightroom",
+    "article": "https://mezha.ua/news/adobe-dozvolit-vimknuti-shi-u-photoshop-ta-lightroom-318326",
+    "date": "2026-12-16T18:50:11+00:00"
   }
 ]
