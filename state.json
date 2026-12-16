@@ -1,10 +1,5 @@
 [
   {
-    "title": "warner bros опублікувала офіційний трейлер нового фільму ґодзілла та конґ наднова",
-    "article": "https://mezha.ua/news/viyshov-oficiyniy-treyler-filmu-godzilla-x-kong-supernova-318059",
-    "date": "2026-12-08T22:49:12+00:00"
-  },
-  {
     "title": "16 грудня ain назве лідерів українського deftech серед стартапів виробників та інвестфондів",
     "article": "https://facebook.com/ainukraine?locale=uk_UA",
     "date": "2026-12-09T11:08:25+00:00"
@@ -558,5 +553,65 @@
     "title": "google представила нову музичну ші модель lyria 4 з можливістю редагування окремих частин композиції",
     "article": "https://mezha.ua/news/google-predstavila-novu-muzichnu-shi-model-lyria-4-318287",
     "date": "2026-12-15T21:10:11+00:00"
+  },
+  {
+    "title": "anthropic завершила тестування ші агента claude duet та зробила його доступним у понад 150 країнах",
+    "article": "https://channeltech.space/ai/anthropic-launches-claude-duet-150-countries",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "gpt 6.3 astra дає змогу просто й швидко створювати ігри зокрема на unreal engine 5",
+    "article": "https://overclockers.ua/ua/news/openai-gpt-6-3-astra-game-creation",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "дослідник алан томпсон заявив про досягнення штучного загального інтелекту за власною шкалою прогресу після оцінки моделей gpt 6.2 та gpt 6.3",
+    "article": "https://gagadget.com/uk/artificial-intelligence/738192-100-na-vlasnii-shkali-progresu-do-agi-zafiksuvav-doslidnik-alan-tompson",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "користувач reddit створив за допомогою claude code безкоштовний аудіоплеєр soranix у стилі класичного winamp",
+    "article": "https://channeltech.space/services/claude-code-winamp-clone-soranix-spotify",
+    "date": "2026-12-14T16:15:32+00:00"
+  },
+  {
+    "title": "андрій воронов python software engineer розповідає як створював власний сайт з агентами codex",
+    "article": "https://dou.ua/goto/etud",
+    "date": "2026-12-15T10:02:04+00:00"
+  },
+  {
+    "title": "максим кірієнко розповідає як команда оцифрувала 89 узорів буковинської вишивки з альбому 1912 року",
+    "article": "https://dou.ua/goto/bDp3",
+    "date": "2026-12-15T13:02:05+00:00"
+  },
+  {
+    "title": "apple п ять місяців не виправляє небезпечну вразливість ios дослідник оприлюднив експлойт",
+    "article": "https://mezha.ua/news/doslidnik-oprilyudniv-eksployt-ios-318295",
+    "date": "2026-12-16T08:10:11+00:00"
+  },
+  {
+    "title": "deepseek v4.1 flash 1214 бесплатный до 31 декабря в workbuddy",
+    "article": "",
+    "date": "2026-12-16T08:49:00+00:00"
+  },
+  {
+    "title": "нова ші модель openai вгадала pin коди смартфонів у 4 із 5 відео за рухами пальців",
+    "article": "https://mezha.ua/news/gpt-6-3-astra-pin-guess-318300",
+    "date": "2026-12-16T08:50:11+00:00"
+  },
+  {
+    "title": "максим пелипенко backend engineer розповів як створив open source утиліту serverscout для перевірки безпеки linux серверів через ssh вона не потребує встановлення на сервер перевіряє відкриті порти налаштування ssh фаєрвол та ознаки шкідливого пз",
+    "article": "https://dou.ua/goto/KJE3",
+    "date": "2026-12-16T09:00:07+00:00"
+  },
+  {
+    "title": "топ ігор для пк у 2026 році трасування шляху стало новим стандартом сучасної графіки а nvidia цьогоріч оновила свій арсенал технологіями dlss 4.5 та dlss 5 із динамічною мультигенерацією кадрів зазвичай подібні інновації демонструють на дорогих флагманських моделях проте основу ігрових систем більшості користувачів складають рішення середнього рівня ми перевірили як geforce rtx 5070 справляється з актуальними викликами у восьми головних ааа релізах року в роздільності 1440p на високих та максимальних налаштуваннях дізнайтеся з нашого матеріалу на яку частоту кадрів можна розраховувати у найвимогливіших проєктах",
+    "article": "https://mezha.ua/special-project/top-igor-dlya-pk-u-2026-roci-318122",
+    "date": "2026-12-16T09:02:27+00:00"
+  },
+  {
+    "title": "gemini decision 2 перевіряє 100 договорів менш ніж за секунду",
+    "article": "https://mezha.ua/news/gemini-decision-2-318297",
+    "date": "2026-12-16T09:30:11+00:00"
   }
 ]
