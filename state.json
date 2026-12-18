@@ -1,50 +1,5 @@
 [
   {
-    "title": "google дозволила бізнесу працювати з моделями anthropic і openai всередині свого ші агента",
-    "article": "https://vctr.media/ua/google-dozvolila-biznesu-praczyuvati-z-modelyami-anthropic-i-openai-vseredini-svogo-shi-agenta-361651",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "adobe інтегрувала свої інструменти в ші агент meta muse та розширила можливості для copilot і claude",
-    "article": "https://dev.ua/news/adobe-intehruvala-svoi-instrumenty-v-shi-ahent-meta-muse-ta-rozshyryla-mozhlyvosti-dlia-copilot-i-claude-1796933213",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "пам ятаєте ми запитували вас чи потрібна на dou окрема security спільнота багато хто відповів що так тому ми власне беремо і робимо",
-    "article": "https://dou.ua/goto/x8FA",
-    "date": "2026-12-11T14:30:04+00:00"
-  },
-  {
-    "title": "iphone duo витримав мільйон складань і досі працює",
-    "article": "https://mezha.ua/news/iphone-duo-vitrimav-milyon-skladan-318151",
-    "date": "2026-12-11T16:04:13+00:00"
-  },
-  {
-    "title": "а що як ваш досвід роботи в it уже дозволяє претендувати на міжнародний диплом магістра",
-    "article": "https://cutt.ly/UyJlhPVU",
-    "date": "2026-12-11T16:15:05+00:00"
-  },
-  {
-    "title": "компанія openai опублікувала дослідження впливу chatgpt на довкілля де вказала що 30 мільйонів запитів витрачають стільки ж води скільки один прийом душу",
-    "article": "https://mezha.ua/news/chatgpt-s-water-use-318124",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "45 американців вважають що ші шкодить суспільству опитування pew",
-    "article": "https://vctr.media/ua/kremniyeva-dolina-perekonala-investoriv-u-shi-ale-ne-zvichajnih-lyudej-361661",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "журнал time присвоїв гендиректору anthropic даріо амодеї звання людини року 2026",
-    "article": "https://channeltech.space/news/time-person-of-the-year-dario-amodei-anthropic",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "у другій частині серії олександр показує як python агент працює з кількома інструментами",
-    "article": "https://dou.ua/goto/u7NW",
-    "date": "2026-12-11T17:02:01+00:00"
-  },
-  {
     "title": "gpt 6.3 astra вышла пока только в апи",
     "article": "",
     "date": "2026-12-11T18:58:46+00:00"
@@ -80,31 +35,6 @@
     "date": "2026-12-12T07:34:13+00:00"
   },
   {
-    "title": "google випустила моделі розпізнавання мовлення gemini transcribe live 1 та gemini transcribe 1",
-    "article": "https://channeltech.space/ai/google-gemini-transcribe-1-audio-models",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "компанія anthropic додала у claude сторінку explore для пошуку та адаптації артефактів колег",
-    "article": "https://channeltech.space/ai/anthropic-claude-explore-page-artifacts",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "компанія openai запустила в chatgpt багаторівневу систему захисту від розмов із тривалим і тривожним інтересом до насильства",
-    "article": "https://channeltech.space/ai/openai-chatgpt-24-hour-account-freeze-violence",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "компанія google випустила субагентів gemini minis у вигляді анімованих персонажів для корпоративних користувачів google workspace",
-    "article": "https://channeltech.space/ai/google-launches-gemini-minis-workspace-assistants",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "youtube зробив функцію виявлення діпфейків доступною для всіх авторизованих користувачів навіть без власного каналу",
-    "article": "https://channeltech.space/services/youtube-deepfake-detection-all-accounts-mobile-app",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
     "title": "tsmc і terafab переманюють інженерів samsung у техасі через дефіцит кадрів",
     "article": "https://mezha.ua/news/tsmc-i-terafab-peremanyuyut-do-sebe-inzheneriv-samsung-u-tehasi-318191",
     "date": "2026-12-12T13:39:13+00:00"
@@ -138,21 +68,6 @@
     "title": "google відкрила бета програму android auto для всіх користувачів на тлі розгортання редизайну",
     "article": "https://mezha.ua/news/google-vidkrila-beta-programu-android-auto-dlya-vsih-bazhayuchih-318199",
     "date": "2026-12-12T20:39:13+00:00"
-  },
-  {
-    "title": "компанія nothing випустила бездротові навушники ear note із вбудованим диктофоном у зарядному кейсі",
-    "article": "https://channeltech.space/gadgets/nothing-ear-note-ai-voice-recorder",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "faraday future robotics відвантажила першого гуманоїда all new futurist ultra промисловому замовнику",
-    "article": "https://gagadget.com/uk/artificial-intelligence/737822-faraday-future-robotics-vidvantazhila-pershogo-gumanoyida-all-new-futurist-ultra-promislovomu-zamovniku",
-    "date": "2026-12-11T14:15:34+00:00"
-  },
-  {
-    "title": "український стартап abitly запустив mcp сервер для аналізу даних про вступ до вишів через chatgpt і claude",
-    "article": "https://dev.ua/news/ukrainskyi-startap-abitly-zapustyv-mcp-server-dlia-analizu-danykh-pro-vstup-do-vyshiv-cherez-chatgpt-i-claude-1796972454",
-    "date": "2026-12-11T14:15:34+00:00"
   },
   {
     "title": "ручна робота огляд гри reshine",
@@ -833,5 +748,65 @@
     "title": "цукерберг тоже решил снять своё кино",
     "article": "https://luckycards.io/r/NEUROBATYA",
     "date": "2026-12-18T07:27:31+00:00"
+  },
+  {
+    "title": "чи гарантує останнє оновлення ios що сторонні застосунки не отримають доступу до ваших даних андрій єрмолаєв дослідив уже публічно відому вразливість на двох власних iphone з різними версіями системи",
+    "article": "https://dou.ua/goto/Q6zZ",
+    "date": "2026-12-18T13:01:01+00:00"
+  },
+  {
+    "title": "ai агент може повернути ідеально структурований json та водночас зробити хибний висновок",
+    "article": "https://dou.ua/goto/4Ag4",
+    "date": "2026-12-18T14:01:04+00:00"
+  },
+  {
+    "title": "gemini 4 helium вышел",
+    "article": "",
+    "date": "2026-12-18T15:28:23+00:00"
+  },
+  {
+    "title": "пока что под капотом 100 hydrogen ну по крайней мере у меня аквариум на высоком эффорте сделал за 30 секунд в комменты скину",
+    "article": "",
+    "date": "2026-12-18T15:34:06+00:00"
+  },
+  {
+    "title": "компанія google випустила спеціалізовану ші модель gemini titanium для пошуку вразливостей тестування на проникнення та створення патчів",
+    "article": "https://channeltech.space/ai/google-gemini-titanium-cyber-defense",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "meta опублікувала повноцінний застосунок персонального ші агента muse ai у магазині microsoft store",
+    "article": "https://channeltech.space/ai/meta-muse-ai-windows-app",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "google зробила функцію використання комп ютера на віртуальному дисплеї безкоштовною в додатку gemini для mac у низці країн",
+    "article": "https://channeltech.space/ai/google-gemini-mac-windows-desktop-update",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "официально gemini helium релизнут",
+    "article": "",
+    "date": "2026-12-18T16:50:34+00:00"
+  },
+  {
+    "title": "ші колонка openai дебютує навесні 2027 року й коштуватиме понад 300 змі",
+    "article": "https://mezha.ua/news/openai-delayed-its-first-ai-device-318405",
+    "date": "2026-12-18T17:25:11+00:00"
+  },
+  {
+    "title": "українська мапа повітряних тривог розширилась на польщу та країни балтії",
+    "article": "https://mezha.ua/news/air-alert-map-adds-four-countries-318413",
+    "date": "2026-12-18T17:50:11+00:00"
+  },
+  {
+    "title": "юрій данюк ділиться як організувати моніторинг батареї deye без штатного інвертора",
+    "article": "https://dou.ua/goto/Z1fC",
+    "date": "2026-12-18T18:01:02+00:00"
+  },
+  {
+    "title": "користувачам windows 11 може знадобитися перевстановлення ос щоб позбутися проблем з оновленням microsoft",
+    "article": "https://mezha.ua/news/windows-11-mozhe-znadobitisya-perevstanovlennya-318414",
+    "date": "2026-12-18T18:05:11+00:00"
   }
 ]
