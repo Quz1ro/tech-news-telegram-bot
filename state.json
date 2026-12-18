@@ -1,20 +1,5 @@
 [
   {
-    "title": "gpt 6.3 astra вышла пока только в апи",
-    "article": "",
-    "date": "2026-12-11T18:58:46+00:00"
-  },
-  {
-    "title": "quick share отримує функцію автоматичного резервного копіювання файлів з android на windows",
-    "article": "https://mezha.ua/news/quick-share-dozvolyaye-robiti-rezervni-kopiji-fayliv-na-windows-318184",
-    "date": "2026-12-11T21:49:13+00:00"
-  },
-  {
-    "title": "ну и завтра всем накинут по сбросу лимитов в chatgpt",
-    "article": "",
-    "date": "2026-12-11T21:50:41+00:00"
-  },
-  {
     "title": "за прикладом маска співзасновник anthropic заявив що роздасть акції мільйонам дітей у сша",
     "article": "https://mezha.ua/news/anthropic-shares-gifted-to-us-children-318185",
     "date": "2026-12-11T23:04:13+00:00"
@@ -808,5 +793,65 @@
     "title": "користувачам windows 11 може знадобитися перевстановлення ос щоб позбутися проблем з оновленням microsoft",
     "article": "https://mezha.ua/news/windows-11-mozhe-znadobitisya-perevstanovlennya-318414",
     "date": "2026-12-18T18:05:11+00:00"
+  },
+  {
+    "title": "робочий прототип ще не означає що стартап готовий до інвестицій євгеній дацюк пояснює що перевіряють під час технічного due diligence від архітектури ізоляції даних і технічного боргу до реальної вартості llm запитів та залежності від ключових інженерів",
+    "article": "https://dou.ua/goto/9JQf",
+    "date": "2026-12-18T09:01:07+00:00"
+  },
+  {
+    "title": "илон маск рассказал когда ждать новые модели grok",
+    "article": "",
+    "date": "2026-12-18T09:45:03+00:00"
+  },
+  {
+    "title": "що відбувається на лініях can spi i2c lin та uart за межами документації микола федчик у своїй новій статті розповідає про фізику сигналів типові апаратні збої й практичні експерименти на zephyr rtos fpga та логічному аналізаторі logictracer",
+    "article": "https://dou.ua/goto/OKvm",
+    "date": "2026-12-18T10:00:07+00:00"
+  },
+  {
+    "title": "gemini helium выйдет сегодня",
+    "article": "",
+    "date": "2026-12-18T10:08:15+00:00"
+  },
+  {
+    "title": "чат бот grok звинувачують у заохоченні азартної залежності та наданні інструкцій для самогубства",
+    "article": "https://vctr.media/ua/chat-bot-grok-zvinuvachuyut-u-zaohochenni-azartnoyi-zalezhnosti-ta-nadanni-instrukczij-dlya-samogubstva-363012",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "студент стенфорда тейс сімоніан за допомогою ші моделі gpt 6.3 astra відновив 182 сторінки подрібнених документів епштейна з майже 10 тисяч фрагментів",
+    "article": "https://itc.ua/ua/novini/fbr-shi-dokumenty-epshtejna-z-10000-klaptykiv",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "meta відкрила доступ розробникам до голосової моделі muse realtime voice вона дешевша за gemini live від google",
+    "article": "https://dev.ua/news/muse-realtime-voice",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "ші знайшов найдавніший відомий судовий документ про шекспіра та його борги датований 1593 роком",
+    "article": "https://mezha.ua/news/ai-uncovers-shakespeare-debt-case-318391",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "warner bros зніме фільм атака титанів за відомою мангою та аніме з режисером другого світу юрського періоду",
+    "article": "https://mezha.ua/news/warner-bros-znime-film-ataka-titaniv-318417",
+    "date": "2026-12-18T19:00:11+00:00"
+  },
+  {
+    "title": "у китаї скасували попередні покази дюни 3 через суперечки навколо далай лами",
+    "article": "https://mezha.ua/news/u-kitaji-skasuvali-poperedni-pokazi-dune-part-three-318416",
+    "date": "2026-12-18T19:55:11+00:00"
+  },
+  {
+    "title": "гравці підозрюють що менді з gta 6 є серійною вбивцею через чисельні непрямі докази",
+    "article": "https://mezha.ua/news/gravci-pidozryuyut-shcho-mendi-z-gta-6-ye-seriynoyu-vbivceyu-318419",
+    "date": "2026-12-18T20:05:11+00:00"
+  },
+  {
+    "title": "samsung і nvidia додадуть підтримку hdr10 gaming та hdr10 adaptive до хмарного ігрового сервісу geforce now",
+    "article": "https://mezha.ua/news/samsung-ta-nvidia-dodadut-pidtrimku-hdr10-gaming-v-geforce-now-318420",
+    "date": "2026-12-18T21:40:11+00:00"
   }
 ]
