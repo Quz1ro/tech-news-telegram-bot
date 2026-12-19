@@ -1,15 +1,5 @@
 [
   {
-    "title": "за прикладом маска співзасновник anthropic заявив що роздасть акції мільйонам дітей у сша",
-    "article": "https://mezha.ua/news/anthropic-shares-gifted-to-us-children-318185",
-    "date": "2026-12-11T23:04:13+00:00"
-  },
-  {
-    "title": "це не спроба залякати білл гейтс закликав готуватись до щотижневих кібератак із ші",
-    "article": "https://mezha.ua/news/gates-warns-of-weekly-cyberattacks-318186",
-    "date": "2026-12-11T23:39:13+00:00"
-  },
-  {
     "title": "у jetbrains вирішили з ясувати що ші думає про мови програмування для цього 12 моделям поставили по 100 запитань і проаналізували 1200 відповідей і на диво найбільше критики дісталося python rust і typescript тоді як php та java навпаки моделі захищали а от щодо go думки розділилися майже порівну причому деякі моделі навіть суперечили самі собі",
     "article": "https://dou.ua/goto/Eyjs",
     "date": "2026-12-12T07:06:04+00:00"
@@ -853,5 +843,65 @@
     "title": "samsung і nvidia додадуть підтримку hdr10 gaming та hdr10 adaptive до хмарного ігрового сервісу geforce now",
     "article": "https://mezha.ua/news/samsung-ta-nvidia-dodadut-pidtrimku-hdr10-gaming-v-geforce-now-318420",
     "date": "2026-12-18T21:40:11+00:00"
+  },
+  {
+    "title": "на зимовому розпродажі steam випустили набір із 12 українських інді ігор 2026 року",
+    "article": "https://mezha.ua/news/ukrainian-indie-essentials-2026-on-steam-318397",
+    "date": "2026-12-18T14:50:11+00:00"
+  },
+  {
+    "title": "a серія нарешті отримає новий чип google випадково розкрила характеристики pixel 11a",
+    "article": "https://mezha.ua/news/google-pixel-11a-specs-revealed-in-electronic-store-318401",
+    "date": "2026-12-18T15:10:11+00:00"
+  },
+  {
+    "title": "історія юного джеймса бонда продовжиться io interactive анонсувала сиквел 007 first light",
+    "article": "https://mezha.ua/news/007-first-light-sequel-announced-318406",
+    "date": "2026-12-18T15:35:11+00:00"
+  },
+  {
+    "title": "витік захищеного смартфона samsung galaxy xcover8 pro scan розкриває офіційні зображення та характеристики",
+    "article": "https://mezha.ua/news/samsung-galaxy-xcover8-pro-scan-318410",
+    "date": "2026-12-18T16:05:11+00:00"
+  },
+  {
+    "title": "micron вже продала всю hbm на 2027 рік і попереджає про посилення дефіциту dram",
+    "article": "https://mezha.ua/news/micron-hbm-dram-318398",
+    "date": "2026-12-18T16:05:14+00:00"
+  },
+  {
+    "title": "anthropic запустила швидке голосове введення quick write керування завданнями та живий переклад у claude",
+    "article": "https://channeltech.space/ai/anthropic-claude-quick-write-translation",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "perplexity випустила інструмент perplexity for engineering у застосунку для mac і в cli для тарифів pro та max",
+    "article": "https://channeltech.space/ai/perplexity-for-engineering-coding-agent",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "suno додала функцію spin у застосунки для android та ios яка замінює текстові промпти візуальним налаштуванням музики",
+    "article": "https://channeltech.space/ai/suno-spin-ai-music-remix",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "anthropic опублікувала каталог claude conjectures із кількома сотнями потенційних біологічних відкриттів від ші",
+    "article": "https://channeltech.space/ai/anthropic-claude-conjectures-biology-grants",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "google додала бета версію імерсивних аудіооглядів у сервіс gemini notebook",
+    "article": "https://channeltech.space/ai/google-gemini-notebook-immersive-audio",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "meta випустила моделі muse video 2 та muse image 2 для генерації й редагування відео та зображень",
+    "article": "https://channeltech.space/ai/meta-muse-video-image-2-models",
+    "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "без lpddr6 та ufs 5.0 samsung не оновлюватиме пам ять у galaxy s27",
+    "article": "https://mezha.ua/news/galaxy-s27-will-miss-on-ufs-5-and-lpddr6-318400",
+    "date": "2026-12-18T16:50:11+00:00"
   }
 ]
