@@ -1,25 +1,5 @@
 [
   {
-    "title": "tsmc і terafab переманюють інженерів samsung у техасі через дефіцит кадрів",
-    "article": "https://mezha.ua/news/tsmc-i-terafab-peremanyuyut-do-sebe-inzheneriv-samsung-u-tehasi-318191",
-    "date": "2026-12-12T13:39:13+00:00"
-  },
-  {
-    "title": "ну и порадуем тех у кого нет возможности приобрести подписку",
-    "article": "",
-    "date": "2026-12-12T14:43:01+00:00"
-  },
-  {
-    "title": "bkwat випустила смарткільце на базі ші з функцією запису розмов і розшифровкою без передплати",
-    "article": "https://mezha.ua/news/bkwat-vipustila-smartkilce-z-funkciyeyu-zapisu-rozmov-i-rozshifrovki-318195",
-    "date": "2026-12-12T15:09:13+00:00"
-  },
-  {
-    "title": "нашел для вас магазин где gpt plus c dots продают за 120руб aethel",
-    "article": "",
-    "date": "2026-12-12T15:42:24+00:00"
-  },
-  {
     "title": "гендиректор anthropic розповів що говорить зі своїм конем перед ухваленням важливих рішень",
     "article": "https://mezha.ua/news/ceo-anthropic-govorit-zi-svojim-konem-pered-uhvalennyam-vazhlivih-rishen-318196",
     "date": "2026-12-12T18:24:13+00:00"
@@ -968,5 +948,10 @@
     "title": "українська diy консоль лілка отримала масштабне оновлення богдан свердлюк розповідає про браузерне середовище розробки lua застосунків нові api емулятор файловий менеджер та спрощений каталог застосунків",
     "article": "https://dou.ua/goto/apEj",
     "date": "2026-12-19T13:01:02+00:00"
+  },
+  {
+    "title": "gpt 6.3 astra допомогла відновити доступ до ноутбука заблокованого bitlocker після скидання bios",
+    "article": "https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423",
+    "date": "2026-12-19T13:05:11+00:00"
   }
 ]
