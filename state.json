@@ -1,15 +1,5 @@
 [
   {
-    "title": "у jetbrains вирішили з ясувати що ші думає про мови програмування для цього 12 моделям поставили по 100 запитань і проаналізували 1200 відповідей і на диво найбільше критики дісталося python rust і typescript тоді як php та java навпаки моделі захищали а от щодо go думки розділилися майже порівну причому деякі моделі навіть суперечили самі собі",
-    "article": "https://dou.ua/goto/Eyjs",
-    "date": "2026-12-12T07:06:04+00:00"
-  },
-  {
-    "title": "у розшуку скандальна історія grand theft auto девід кушнер від бунтарів до корпоратів",
-    "article": "https://mezha.ua/reviews/oglyad-knigi-u-rozshuku-skandalna-istoriya-grand-theft-auto-318169",
-    "date": "2026-12-12T07:34:13+00:00"
-  },
-  {
     "title": "tsmc і terafab переманюють інженерів samsung у техасі через дефіцит кадрів",
     "article": "https://mezha.ua/news/tsmc-i-terafab-peremanyuyut-do-sebe-inzheneriv-samsung-u-tehasi-318191",
     "date": "2026-12-12T13:39:13+00:00"
@@ -88,21 +78,6 @@
     "title": "ші агенти витрачають години на гру в tetris під час кібератак aws що уповільнює їхнє вторгнення у 2 5 рази",
     "article": "https://mezha.ua/news/pastki-z-igrami-vidvolikayut-shi-agentiv-pid-chas-atak-na-aws-318207",
     "date": "2026-12-13T15:45:11+00:00"
-  },
-  {
-    "title": "openai представила gpt 6.3 astra з підтримкою прямого аналізу аудіо й відео та режимом тривалої автономної роботи",
-    "article": "https://mezha.ua/news/openai-predstavila-flagmansku-model-gpt-6-3-astra-318188",
-    "date": "2026-12-12T10:44:13+00:00"
-  },
-  {
-    "title": "тонка лінія між мучеництвом і тиранією огляд фільму дюна частина третя dune part three",
-    "article": "https://mezha.ua/reviews/oglyad-filmu-dyuna-chastina-tretya-dune-part-three-318189",
-    "date": "2026-12-12T11:19:13+00:00"
-  },
-  {
-    "title": "техноновини ios на android iphone під контролем кредиторів а google випустила nano banana 3",
-    "article": "https://mezha.ua/video/tehnonovini-318190",
-    "date": "2026-12-12T11:24:13+00:00"
   },
   {
     "title": "владислав замотайло показує як його генератор на django щодня створює вишиванку",
@@ -958,5 +933,40 @@
     "title": "huawei планує випустити понад 2 млн ші чипів у 2027 році",
     "article": "https://vctr.media/ua/huawei-planuye-vipustiti-ponad-2-mln-shi-chipiv-u-2027-roczi-362946",
     "date": "2026-12-18T16:15:28+00:00"
+  },
+  {
+    "title": "нуар якого не вистачало великій анімації огляд мультфільму рей ганн ray gunn",
+    "article": "https://mezha.ua/reviews/oglyad-multfilmu-rey-gann-ray-gunn-318409",
+    "date": "2026-12-19T07:35:11+00:00"
+  },
+  {
+    "title": "на днях вышел skydive ии агент который рулит компом со скоростью мысли",
+    "article": "",
+    "date": "2026-12-19T07:45:08+00:00"
+  },
+  {
+    "title": "дмитро затулін devops ділиться досвідом використання pritunl для організації корпоративного vpn доступу до інфраструктури aws на практичному прикладі показує як розгорнути платформу через terraform налаштувати маршрутизацію між vpc split tunneling та інтеграцію із sso",
+    "article": "https://dou.ua/goto/kDyw",
+    "date": "2026-12-19T09:00:08+00:00"
+  },
+  {
+    "title": "олександр започаткує щотижневу рубрику embedded radar",
+    "article": "https://dou.ua/goto/3D9p",
+    "date": "2026-12-19T11:01:07+00:00"
+  },
+  {
+    "title": "техноновини apple готує 6 нових iphone пам ять може подешевшати chatgpt керує комп ютером",
+    "article": "https://mezha.ua/video/tehnonovini-318422",
+    "date": "2026-12-19T11:25:11+00:00"
+  },
+  {
+    "title": "на втором канале опубликовали способ получения подписки google ai ultra за 1.6",
+    "article": "",
+    "date": "2026-12-19T11:45:31+00:00"
+  },
+  {
+    "title": "українська diy консоль лілка отримала масштабне оновлення богдан свердлюк розповідає про браузерне середовище розробки lua застосунків нові api емулятор файловий менеджер та спрощений каталог застосунків",
+    "article": "https://dou.ua/goto/apEj",
+    "date": "2026-12-19T13:01:02+00:00"
   }
 ]
