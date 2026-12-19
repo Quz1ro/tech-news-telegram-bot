@@ -1,15 +1,5 @@
 [
   {
-    "title": "гендиректор anthropic розповів що говорить зі своїм конем перед ухваленням важливих рішень",
-    "article": "https://mezha.ua/news/ceo-anthropic-govorit-zi-svojim-konem-pered-uhvalennyam-vazhlivih-rishen-318196",
-    "date": "2026-12-12T18:24:13+00:00"
-  },
-  {
-    "title": "розробники tomb raider legacy of atlantis підтвердили що в грі не буде моральних виборів та наслідків від яких залежить фінал",
-    "article": "https://mezha.ua/news/v-tomb-raider-legacy-of-atlantis-ne-bude-moralnih-viboriv-ta-naslidkiv-318198",
-    "date": "2026-12-12T19:29:13+00:00"
-  },
-  {
     "title": "google відкрила бета програму android auto для всіх користувачів на тлі розгортання редизайну",
     "article": "https://mezha.ua/news/google-vidkrila-beta-programu-android-auto-dlya-vsih-bazhayuchih-318199",
     "date": "2026-12-12T20:39:13+00:00"
@@ -953,5 +943,35 @@
     "title": "gpt 6.3 astra допомогла відновити доступ до ноутбука заблокованого bitlocker після скидання bios",
     "article": "https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423",
     "date": "2026-12-19T13:05:11+00:00"
+  },
+  {
+    "title": "microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ші",
+    "article": "https://mezha.ua/news/microsoft-priskorit-perehid-na-postkvantove-shifruvannya-cherez-shi-ataki-318426",
+    "date": "2026-12-19T14:15:12+00:00"
+  },
+  {
+    "title": "openai сегодня ночью сбросят лимиты всем пользователям",
+    "article": "",
+    "date": "2026-12-19T14:42:00+00:00"
+  },
+  {
+    "title": "чи допоможуть п ять ші рев юерів писати якісніший код чи лише збільшать витрати токенів олег гапченко ділиться результатами двомісячних спостережень у двох робочих проєктах",
+    "article": "https://dou.ua/goto/lW3D",
+    "date": "2026-12-19T16:00:14+00:00"
+  },
+  {
+    "title": "військового сша засудили за шахрайство після виграшу понад 400 тисяч на ставках щодо усунення мадуро",
+    "article": "https://mezha.ua/news/viyskoviy-ssha-zarobiv-ponad-400-tisyach-na-stavkah-shchodo-usunennya-maduro-318428",
+    "date": "2026-12-19T17:25:11+00:00"
+  },
+  {
+    "title": "google представила ші модель gemini helium яка швидша та дешевша за gemini hydrogen",
+    "article": "https://mezha.ua/news/google-predstavila-novu-shi-model-gemini-helium-318429",
+    "date": "2026-12-19T18:50:11+00:00"
+  },
+  {
+    "title": "microsoft анонсувала серіал за всесвітом warcraft від творців fallout",
+    "article": "https://mezha.ua/news/microsoft-ta-skydance-anonsuvali-serial-po-warcraft-318430",
+    "date": "2026-12-19T20:00:11+00:00"
   }
 ]
