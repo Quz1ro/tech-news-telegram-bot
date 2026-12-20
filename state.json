@@ -1,15 +1,5 @@
 [
   {
-    "title": "український розробник створив гру про ппо києва менш ніж за 25 днів за допомогою claude code",
-    "article": "https://mezha.ua/news/ukrajinskiy-rozrobnik-za-25-dniv-stvoriv-gru-pro-ppo-kiyeva-318209",
-    "date": "2026-12-13T19:00:11+00:00"
-  },
-  {
-    "title": "у сша пасажир роботаксі tesla cybercab на 2 хвилини застряг під час поїздки через кота на дорозі",
-    "article": "https://mezha.ua/news/kit-na-dorozi-zablokuvav-ruh-robotaksi-tesla-cybercab-318210",
-    "date": "2026-12-13T19:50:11+00:00"
-  },
-  {
     "title": "це непередбачувана технологія глава anthropic заявив що технологічні компанії недооцінюють ші та не розуміють його природи",
     "article": "https://mezha.ua/news/ceo-anthropic-tehnologichni-kompaniji-nedoocinyuyut-neperedbachuvanist-shi-318205",
     "date": "2026-12-13T22:00:11+00:00"
@@ -1023,5 +1013,15 @@
     "title": "викиди 130 нових газових електростанцій для дата центрів ші у сша можуть зрівнятися з усіма викидами канади за 2024 рік",
     "article": "https://mezha.ua/news/u-ssha-pobuduyut-130-gazovih-elektrostanciy-dlya-ai-datacentriv-318440",
     "date": "2026-12-20T17:10:11+00:00"
+  },
+  {
+    "title": "keychron попередила про шкідливе пз у файлах завантажених за офіційними посиланнями компанії",
+    "article": "https://mezha.ua/news/oficiyni-posilannya-keychron-dlya-zavantazhennya-program-buli-zlamani-318442",
+    "date": "2026-12-20T18:55:11+00:00"
+  },
+  {
+    "title": "42 перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie дослідження",
+    "article": "https://mezha.ua/news/42-saytiv-zavantazhuyut-trekeri-navit-pislya-vidmovi-koristuvachiv-vid-cookie-318443",
+    "date": "2026-12-20T21:10:11+00:00"
   }
 ]
