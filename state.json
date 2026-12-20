@@ -1,35 +1,5 @@
 [
   {
-    "title": "ну якщо аж цистерну чаю пропонують то стаття вийшла дуже файною",
-    "article": "https://dou.ua/goto/AoXX",
-    "date": "2026-12-13T09:00:01+00:00"
-  },
-  {
-    "title": "chatgpt plus для codex и другие ии",
-    "article": "",
-    "date": "2026-12-13T11:46:37+00:00"
-  },
-  {
-    "title": "microsoft визнала помилку у відображенні частоти процесора в диспетчері завдань після листопадового оновлення windows",
-    "article": "https://mezha.ua/news/windows-11-26h2-task-manager-bug-318202",
-    "date": "2026-12-13T12:05:11+00:00"
-  },
-  {
-    "title": "gpt 6.3 astra допомогла створити демоверсію гри в стилі cyberpunk 2077 на unreal engine 5 за 12 годин",
-    "article": "https://mezha.ua/news/gpt-6-3-astra-dopomogla-stvoriti-demoversiyu-gri-v-stili-cyberpunk-za-12-godin-318203",
-    "date": "2026-12-13T13:25:11+00:00"
-  },
-  {
-    "title": "грабувати тікати кохати огляд grand theft auto vi",
-    "article": "https://mezha.ua/reviews/oglyad-grand-theft-auto-vi-318204",
-    "date": "2026-12-13T13:45:11+00:00"
-  },
-  {
-    "title": "повышенные лимиты на gpt 6.3 astra останутся навсегда",
-    "article": "",
-    "date": "2026-12-13T13:47:01+00:00"
-  },
-  {
     "title": "тарас ганич розбирає як перехід із php на rust може вплинути на вартість розробки й підтримки веббекенду",
     "article": "https://dou.ua/goto/8VYp",
     "date": "2026-12-13T15:02:01+00:00"
@@ -1038,5 +1008,20 @@
     "title": "openai сбросила всем лимиты проверяйте",
     "article": "",
     "date": "2026-12-20T07:35:25+00:00"
+  },
+  {
+    "title": "команда dragonfly скоротила витрати пам яті на зберігання 16 байтових ascii ключів на 45",
+    "article": "https://dou.ua/goto/bw3s",
+    "date": "2026-12-20T10:01:04+00:00"
+  },
+  {
+    "title": "китайські вчені створили їстівну батарею локшину яка працює завдяки шлунковому соку та може живити кардіостимулятори",
+    "article": "https://mezha.ua/news/shanhayski-vcheni-stvorili-jistivnu-batareyu-lokshinu-b-noodle-318434",
+    "date": "2026-12-20T12:05:11+00:00"
+  },
+  {
+    "title": "konami повідомила про витік даних 2 24 млн облікових записів які зберігалися з 2003 року",
+    "article": "https://mezha.ua/news/konami-povidomila-pro-masshtabniy-vitik-danih-318436",
+    "date": "2026-12-20T13:00:11+00:00"
   }
 ]
