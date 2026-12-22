@@ -1,30 +1,5 @@
 [
   {
-    "title": "deepseek v4.1 flash 1214 доступен бесплатно в opencode",
-    "article": "https://opencode.ai/product",
-    "date": "2026-12-15T11:45:47+00:00"
-  },
-  {
-    "title": "сергій ріпчанський показує як розмістив онлайн бібліотеку з понад 200 книжками на github і cloudflare",
-    "article": "https://dou.ua/goto/swuL",
-    "date": "2026-12-15T15:02:02+00:00"
-  },
-  {
-    "title": "андрій караджа розповідає як команда перевіряла ші агентів на вже закритих задачах а згодом залучила їх до міграції понад 70 банківських сервісів на java 25",
-    "article": "https://dou.ua/goto/KMGJ",
-    "date": "2026-12-15T16:02:05+00:00"
-  },
-  {
-    "title": "chatgpt plus и gemini pro всего по 350",
-    "article": "",
-    "date": "2026-12-15T16:07:26+00:00"
-  },
-  {
-    "title": "під час блекауту мобільний зв язок майже зник а застосунок який відкрила світлана зав ялова крашнувся",
-    "article": "https://dou.ua/goto/cSDd",
-    "date": "2026-12-15T17:02:05+00:00"
-  },
-  {
     "title": "на втором канале опубликовали способ получения подписки google ai ultra за 10 центов",
     "article": "",
     "date": "2026-12-15T18:27:13+00:00"
@@ -43,11 +18,6 @@
     "title": "google представила нову музичну ші модель lyria 4 з можливістю редагування окремих частин композиції",
     "article": "https://mezha.ua/news/google-predstavila-novu-muzichnu-shi-model-lyria-4-318287",
     "date": "2026-12-15T21:10:11+00:00"
-  },
-  {
-    "title": "максим кірієнко розповідає як команда оцифрувала 89 узорів буковинської вишивки з альбому 1912 року",
-    "article": "https://dou.ua/goto/bDp3",
-    "date": "2026-12-15T13:02:05+00:00"
   },
   {
     "title": "apple п ять місяців не виправляє небезпечну вразливість ios дослідник оприлюднив експлойт",
@@ -1138,5 +1108,65 @@
     "title": "україномовні гравці витратили у steam 94 млн у 2026 році які ігри купували найчастіше",
     "article": "https://mezha.ua/news/ukrainian-speakers-spent-94m-on-steam-games-in-2026-318492",
     "date": "2026-12-22T10:20:12+00:00"
+  },
+  {
+    "title": "розробники нам бракує ще 1 844 анкет дуже розраховуємо на вас",
+    "article": "https://dou.ua/goto/jX2A",
+    "date": "2026-12-22T12:00:08+00:00"
+  },
+  {
+    "title": "anthropic представила rattle дослідницьку мову програмування яка поєднує rust подібний синтаксис із формальною верифікацією",
+    "article": "https://dou.ua/goto/TLfx",
+    "date": "2026-12-22T13:01:04+00:00"
+  },
+  {
+    "title": "у xbox стався масштабний збій гравці не можуть увійти в акаунти та запускати ігри",
+    "article": "https://mezha.ua/news/xbox-another-major-outage-318509",
+    "date": "2026-12-22T13:50:12+00:00"
+  },
+  {
+    "title": "залужний подав до суду на дурова та три компанії пов язані із telegram",
+    "article": "https://mezha.ua/news/zaluzhnyi-sues-telegram-founder-318511",
+    "date": "2026-12-22T13:55:11+00:00"
+  },
+  {
+    "title": "nasa показало останні фото mars odyssey після завершення 25 річної місії",
+    "article": "https://mezha.ua/news/nasa-mars-odyssey-photos-318498",
+    "date": "2026-12-22T14:00:12+00:00"
+  },
+  {
+    "title": "windows 11 працює на playstation 5 без емуляції завдяки проєкту pswloader",
+    "article": "https://mezha.ua/news/windows-11-pracyuye-na-playstation-5-bez-emulyaciji-318483",
+    "date": "2026-12-22T14:25:11+00:00"
+  },
+  {
+    "title": "велике зло піднімається з глибини вийшов трейлер легенда про зельду the legend of zelda",
+    "article": "https://mezha.ua/news/first-official-trailer-of-the-legend-of-zelda-movie-318513",
+    "date": "2026-12-22T14:45:12+00:00"
+  },
+  {
+    "title": "spotify навчить плейлисти оновлюватися самостійно користувачі зможуть задавати власні правила",
+    "article": "https://mezha.ua/news/spotify-action-feature-to-organise-playlists-318507",
+    "date": "2026-12-22T15:25:11+00:00"
+  },
+  {
+    "title": "hulu показала перші кадри перезапуску втечі з в язниці prison break серіал вийде влітку 2027 року",
+    "article": "https://mezha.ua/news/first-look-at-new-prison-break-series-318504",
+    "date": "2026-12-22T16:00:11+00:00"
+  },
+  {
+    "title": "порт gta 6 на пк vodka 0.9.0 отримав стабільну версію з плавнішим геймплеєм та покращеною графікою",
+    "article": "https://mezha.ua/news/gta-6-na-pk-vodka-0-9-0-318517",
+    "date": "2026-12-22T16:10:12+00:00"
+  },
+  {
+    "title": "chatgpt за 20 хвилин відтворив гру над якою інді розробник працював 5 років тепер чоловік залишає геймдев",
+    "article": "https://mezha.ua/news/chatgpt-clones-indie-game-in-30-minutes-318515",
+    "date": "2026-12-22T16:40:11+00:00"
+  },
+  {
+    "title": "богдан написав на zig парсер mavlink програму яка розбирає повідомлення від дрона потім запустив її в браузері й додав візуалізацію щоб за обробкою даних можна було спостерігати наживо",
+    "article": "https://dou.ua/goto/FPew",
+    "date": "2026-12-22T17:00:08+00:00"
   }
 ]
