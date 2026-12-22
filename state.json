@@ -45,11 +45,6 @@
     "date": "2026-12-15T21:10:11+00:00"
   },
   {
-    "title": "андрій воронов python software engineer розповідає як створював власний сайт з агентами codex",
-    "article": "https://dou.ua/goto/etud",
-    "date": "2026-12-15T10:02:04+00:00"
-  },
-  {
     "title": "максим кірієнко розповідає як команда оцифрувала 89 узорів буковинської вишивки з альбому 1912 року",
     "article": "https://dou.ua/goto/bDp3",
     "date": "2026-12-15T13:02:05+00:00"
@@ -473,11 +468,6 @@
     "title": "у steam стартував зимовий розпродаж 2026 року знижки на тисячі ігор до 90",
     "article": "https://mezha.ua/news/steam-winter-sale-2026-318379",
     "date": "2026-12-18T07:10:11+00:00"
-  },
-  {
-    "title": "how meesho lets ai clear low risk pull requests",
-    "article": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-    "date": "2026-12-15T08:00:00+00:00"
   },
   {
     "title": "the judgement bubble",
@@ -1088,5 +1078,65 @@
     "title": "позов звинувачує meta у піратському розповсюдженні 82 тіб книг з anna s archive компанія роздавала торенти",
     "article": "https://mezha.ua/news/pozov-zvinuvachuye-meta-u-piratskomu-rozpovsyudzhenni-knig-z-anna-s-archive-318477",
     "date": "2026-12-21T17:10:11+00:00"
+  },
+  {
+    "title": "конструктор lovable додав створення й публікацію нативних застосунків для ios та android на всіх тарифах",
+    "article": "https://channeltech.space/ai/lovable-native-ios-android-apps",
+    "date": "2026-12-21T16:15:37+00:00"
+  },
+  {
+    "title": "у соцмережах поширюються відео де модель openai gpt 6.3 astra використовують для читання по губах і вгадування паролів експерти превіряють",
+    "article": "https://channeltech.space/ai/openai-gpt-astra-surveillance-tests",
+    "date": "2026-12-21T16:15:37+00:00"
+  },
+  {
+    "title": "функція dots у chatgpt отримала підтримку нового застосунку для apple watch із можливістю листування та дзвінків",
+    "article": "https://channeltech.space/ai/chatgpt-dots-apple-watch-iphone-mac",
+    "date": "2026-12-21T16:15:37+00:00"
+  },
+  {
+    "title": "nvidia запропонує постачальникам хмарних послуг оренду серверів із чипами для ші та отримуватиме від них свою частку",
+    "article": "https://overclockers.ua/ua/news/nvidia-cloud-ai-server-rental-revenue-share",
+    "date": "2026-12-21T16:15:37+00:00"
+  },
+  {
+    "title": "британія залучить ші стартап valarian до аналізу бойового досвіду україни",
+    "article": "https://ain.ua/2026/12/20/britaniia-zalucit-si-startap-valarian-do-analizu-boiovogo-dosvidu-ukrayini",
+    "date": "2026-12-21T16:15:37+00:00"
+  },
+  {
+    "title": "claude вже на колесах щоправда з розворотами поки не склалося замість стіни моделька поїхала на камеру",
+    "article": "https://dou.ua/goto/tnck",
+    "date": "2026-12-22T07:05:03+00:00"
+  },
+  {
+    "title": "ілон маск зробив дітей у сша акціонерами spacex кожен отримав по дві акції",
+    "article": "https://mezha.ua/news/mask-podaruvav-dityam-u-ssha-akciji-spacex-voni-otrimali-po-300-investiciy-318486",
+    "date": "2026-12-22T08:25:12+00:00"
+  },
+  {
+    "title": "samsung представила exynos 2700 новий 2 нм чип для майбутніх флагманів galaxy s27",
+    "article": "https://mezha.ua/news/samsung-exynos-2700-318487",
+    "date": "2026-12-22T09:00:11+00:00"
+  },
+  {
+    "title": "один котедж дві доби та до трьох друзів яких можна взяти із собою",
+    "article": "https://ulis.ua/vinyavy",
+    "date": "2026-12-22T09:01:03+00:00"
+  },
+  {
+    "title": "apple watch ultra 4 чи зникла головна проблема цього годинника",
+    "article": "https://mezha.ua/reviews/oglyad-apple-watch-ultra-4-nareshti-mozhna-ne-zaryadzhati-shchodnya-318489",
+    "date": "2026-12-22T09:35:11+00:00"
+  },
+  {
+    "title": "ші агенти muse зможуть домовлятися між собою про спільні справи",
+    "article": "https://mezha.ua/news/muse-cowork-318490",
+    "date": "2026-12-22T09:40:11+00:00"
+  },
+  {
+    "title": "україномовні гравці витратили у steam 94 млн у 2026 році які ігри купували найчастіше",
+    "article": "https://mezha.ua/news/ukrainian-speakers-spent-94m-on-steam-games-in-2026-318492",
+    "date": "2026-12-22T10:20:12+00:00"
   }
 ]
