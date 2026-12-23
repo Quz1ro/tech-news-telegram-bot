@@ -365,16 +365,6 @@
     "date": "2026-12-17T23:35:11+00:00"
   },
   {
-    "title": "how deutsche telekom turns conversation into connection",
-    "article": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
-    "title": "how brex is testing daybreak to speed up security reviews",
-    "article": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "date": "2026-12-16T00:00:00+00:00"
-  },
-  {
     "title": "perfectted is making ai everyone s advantage",
     "article": "https://openai.com/business/customer-stories/perfectted",
     "date": "2026-12-17T00:00:00+00:00"
@@ -1193,5 +1183,65 @@
     "title": "серія galaxy s27 може отримати можливість запису підводного відео у форматі 4k",
     "article": "https://mezha.ua/news/seriya-galaxy-s27-mozhe-otrimati-pidtrimku-pidvodnoji-videozyomki-u-4k-318524",
     "date": "2026-12-22T21:45:12+00:00"
+  },
+  {
+    "title": "святий грааль ракетобудування spacexsi впіймала starship та вперше в історії повернула всі ступені ракети",
+    "article": "https://mezha.ua/news/spacexsi-vpiymala-starship-ta-povernula-vsi-chastini-orbitalnoji-raketi-318525",
+    "date": "2026-12-22T22:30:12+00:00"
+  },
+  {
+    "title": "the next generation of game development",
+    "article": "https://openai.com/index/next-generation-game-development",
+    "date": "2026-12-21T05:44:00+00:00"
+  },
+  {
+    "title": "gpt ada helps physicists make progress on decades old problems",
+    "article": "https://openai.com/index/gpt-ada-physics",
+    "date": "2026-12-21T06:00:00+00:00"
+  },
+  {
+    "title": "introducing openai voyager",
+    "article": "https://openai.com/index/voyager",
+    "date": "2026-12-21T14:00:00+00:00"
+  },
+  {
+    "title": "ігор федірко залишає посаду виконавчого директора української ради зброярів",
+    "article": "https://dou.ua/lenta/news/fedirko-leaves-ucdi",
+    "date": "2026-12-21T16:11:15+02:00"
+  },
+  {
+    "title": "opening an openai office in canada",
+    "article": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "date": "2026-12-22T00:00:00+00:00"
+  },
+  {
+    "title": "у нас інженери дійсно перестали писати код cto preply дмитро волошин про найм вплив ші на розробку та плани компанії на 2027 рік",
+    "article": "https://dou.ua/lenta/interviews/dmytro-voloshyn-preply-interview",
+    "date": "2026-12-22T11:00:07+02:00"
+  },
+  {
+    "title": "українська балістична ракета fp 7 вперше успішно уразила російську військову ціль",
+    "article": "https://dou.ua/lenta/news/ukrainian-ballistics-took-off",
+    "date": "2026-12-22T13:48:16+02:00"
+  },
+  {
+    "title": "an update on openai s approach to safety cases",
+    "article": "https://openai.com/index/openai-safety-cases-update",
+    "date": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "title": "в українській команді nortal близько 30 айтівців втратили роботу у чому причина",
+    "article": "https://dou.ua/lenta/news/nortal-layoffs",
+    "date": "2026-12-22T14:30:06+02:00"
+  },
+  {
+    "title": "front end покинув чарт як змінився топ вакансій за 10 років динамічна інфографіка",
+    "article": "https://dou.ua/lenta/news/top-vacancies-2016-2026",
+    "date": "2026-12-22T16:51:44+02:00"
+  },
+  {
+    "title": "the new chatgpt for financial services gets smarter with gpt 6.3 astra",
+    "article": "https://openai.com/index/chatgpt-financial-services-updates",
+    "date": "2026-12-22T19:00:00+00:00"
   }
 ]
