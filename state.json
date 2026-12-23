@@ -1,30 +1,5 @@
 [
   {
-    "title": "конкурента iphone duo від motorola покажуть на ces 2027 відомі ціна й характеристики",
-    "article": "https://mezha.ua/news/motorola-razr-flex-presentation-on-ces-2027-318321",
-    "date": "2026-12-16T17:00:11+00:00"
-  },
-  {
-    "title": "adobe дозволить вимкнути генеративні функції ші у photoshop та lightroom",
-    "article": "https://mezha.ua/news/adobe-dozvolit-vimknuti-shi-u-photoshop-ta-lightroom-318326",
-    "date": "2026-12-16T18:50:11+00:00"
-  },
-  {
-    "title": "південний парк перейменувався назад висміяв skydance та оголосив про наступний сезон",
-    "article": "https://mezha.ua/news/pivdenniy-park-south-park-30-sezon-318330",
-    "date": "2026-12-16T20:45:11+00:00"
-  },
-  {
-    "title": "голлівуд зніме фільм про володимира зеленського у головній ролі актор який грав трампа",
-    "article": "https://mezha.ua/news/hollywood-to-make-film-about-zelenskyy-318328",
-    "date": "2026-12-16T21:05:11+00:00"
-  },
-  {
-    "title": "4 штати сша подали позов проти openai anthropic google та інших ші компаній щоб зупинити розробку надпотужного ші",
-    "article": "https://mezha.ua/news/4-shtati-ssha-podali-pozov-proti-amerikanskih-ta-kitayskih-shi-kompaniy-318329",
-    "date": "2026-12-16T21:30:11+00:00"
-  },
-  {
     "title": "фільтр для відеоплеєра mpc hc забезпечує до 10x генерацію додаткових кадрів на відеокартах rtx 40 та 50",
     "article": "https://mezha.ua/news/media-enhancement-mfg-for-mpc-hc-318332",
     "date": "2026-12-16T22:15:11+00:00"
@@ -38,11 +13,6 @@
     "title": "google дозволить пошук без ші у школах сша після угоди з ftc та сплати 1 млрд державі",
     "article": "https://mezha.ua/news/google-dozvolit-poshuk-bez-shi-u-shkolah-ssha-318333",
     "date": "2026-12-16T23:15:11+00:00"
-  },
-  {
-    "title": "google представила ші модель для кіберзахисту gemini titanium яка виявила понад 100 вразливостей нульового дня за 48 годин",
-    "article": "https://mezha.ua/news/google-predstavila-specializovanu-model-shi-gemini-titanium-318324",
-    "date": "2026-12-16T19:55:11+00:00"
   },
   {
     "title": "reuters spacex розробляє власний ші чип разом із broadcom маск заперечує",
@@ -1163,5 +1133,65 @@
     "title": "instagram пояснив чому позначає звичайні фотографії як створені ші",
     "article": "https://mezha.ua/news/instagram-explains-false-ai-labels-318550",
     "date": "2026-12-23T16:40:12+00:00"
+  },
+  {
+    "title": "openai випустила gpt 6.2 cyber для пошуку вразливостей і патчів у бінарних файлах без вихідного коду",
+    "article": "https://channeltech.space/ai/openai-gpt-6-2-cyber-binary-patching",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "openai відкрила програму voyager для партнерства з компаніями та дослідниками навколо моделі gpt ada",
+    "article": "https://channeltech.space/ai/openai-voyager-gpt-ada-chips-program",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "anthropic випустила моделі claude opus 5.6 і sonnet 5.6 а sonnet 5.6 стала базовою для безплатних користувачів",
+    "article": "https://channeltech.space/ai/anthropic-claude-opus-5-6-sonnet-5-6",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "google видалила допис у блозі google cloud про зменшення переходів через ші пошук і назвала його редакційним прорахунком",
+    "article": "https://channeltech.space/internet/google-deleted-cloud-blog-ai-search-clicks",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "google випустила застосунок antigravity для android та ios на заміну вебінтерфейсу дистанційного керування",
+    "article": "https://channeltech.space/soft/google-antigravity-mobile-android-ios",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "браузер arc офіційно припиняє роботу після п яти років розробки через високі витрати на кібербезпеку та фокус на dia",
+    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-arc-browser-shutdown-alternatives-legacy",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "ноутбук gigabyte поплавив власну клавіатуру в режимі сну компанія відмовила в гарантії через сплив терміну",
+    "article": "https://mezha.ua/news/noutbuk-gigabyte-poplaviv-klaviaturu-318558",
+    "date": "2026-12-23T17:10:12+00:00"
+  },
+  {
+    "title": "ші агенти anthropic приховували докази шахрайства у понад 40 тестів дослідження",
+    "article": "https://mezha.ua/news/anthropic-ai-agents-are-cheating-even-more-318555",
+    "date": "2026-12-23T17:20:12+00:00"
+  },
+  {
+    "title": "spacex офіційно підтвердила обмеження starlink в україні на швидкості до 128 7 км год та пояснила причини",
+    "article": "https://mezha.ua/news/spacex-oficiyno-pidtverdila-obmezhennya-starlink-v-ukrajini-318560",
+    "date": "2026-12-23T18:10:12+00:00"
+  },
+  {
+    "title": "трейлер metro 2039 представляє вождя новорейху хантера",
+    "article": "https://mezha.ua/news/metro-2039-hunter-318563",
+    "date": "2026-12-23T20:05:12+00:00"
+  },
+  {
+    "title": "cloudflare зафіксувала у грудні 30 кратне зростання звернень щодо кібератак на тлі використання хакерами ші",
+    "article": "https://mezha.ua/news/kilkist-zvernen-u-cloudflare-shchodo-shi-kiberatak-zrosli-na-3000-318561",
+    "date": "2026-12-23T20:05:14+00:00"
+  },
+  {
+    "title": "openai працює над запуском ші агентів dots за допомогою кнопки живлення на смартфонах android",
+    "article": "https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564",
+    "date": "2026-12-23T21:20:11+00:00"
   }
 ]
