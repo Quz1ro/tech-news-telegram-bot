@@ -1,55 +1,5 @@
 [
   {
-    "title": "gemini decision 2 перевіряє 100 договорів менш ніж за секунду",
-    "article": "https://mezha.ua/news/gemini-decision-2-318297",
-    "date": "2026-12-16T09:30:11+00:00"
-  },
-  {
-    "title": "костянтин григорієв показує як його команда автоматизувала створення правил для перетворення xml у json",
-    "article": "https://dou.ua/goto/uhS7",
-    "date": "2026-12-16T13:02:05+00:00"
-  },
-  {
-    "title": "сергій ткачук на прикладі застосунку для сімейного бюджету показує як синхронізувати зашифрований журнал подій між пристроями",
-    "article": "https://dou.ua/goto/QPzj",
-    "date": "2026-12-16T14:02:05+00:00"
-  },
-  {
-    "title": "ярослав баєнко налаштував на samsung galaxy s26 ultra середовище arch linux arm та запустив термінальних ші агентів без root",
-    "article": "https://dou.ua/goto/SMV3",
-    "date": "2026-12-16T15:01:01+00:00"
-  },
-  {
-    "title": "почалося серверна пам ять ddr5 здешевшала на 40 від пікового рівня",
-    "article": "https://mezha.ua/news/serverna-ddr5-zdeshevshala-na-40-318322",
-    "date": "2026-12-16T16:15:11+00:00"
-  },
-  {
-    "title": "ші підвищить продуктивність більшості професій але створить ризик втрати навичок wef",
-    "article": "https://vctr.media/ua/shi-pidvishhit-produktivnist-bilshosti-profesij-ale-stvorit-rizik-vtrati-navichok-wef-362356",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "ai агенти відкрили нову лазівку для хакерів вірус ai hulud поширюється без встановлення шкідливого пз",
-    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-ai-hulud-cyberattack-coding-agents",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "gpt 6.3 astra вгадує пароль від телефона за відео на якому не видно екрана",
-    "article": "https://highload.tech/uk/gpt-6-3-astra-vgaduye-parol-vid-telefona-za-video-na-yakomu-ne-vydno-ekrana",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "компанія anthropic залучила 43 тисячі ші агентів claude для написання коду та досліджень що у вісім разів перевищує штат працівників",
-    "article": "https://ain.ua/2026/12/16/v-anthropic-odnocasno-praciuvali-43-000-si-agentiv-za-statu-5-300-liudei-shho-yim-dorucaiut",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "останнє оновлення bluetooth дозволило використати технологію для потокової трансляції відео",
-    "article": "https://mezha.ua/news/bluetooth-used-to-stream-video-318311",
-    "date": "2026-12-16T16:20:11+00:00"
-  },
-  {
     "title": "конкурента iphone duo від motorola покажуть на ces 2027 відомі ціна й характеристики",
     "article": "https://mezha.ua/news/motorola-razr-flex-presentation-on-ces-2027-318321",
     "date": "2026-12-16T17:00:11+00:00"
@@ -58,31 +8,6 @@
     "title": "adobe дозволить вимкнути генеративні функції ші у photoshop та lightroom",
     "article": "https://mezha.ua/news/adobe-dozvolit-vimknuti-shi-u-photoshop-ta-lightroom-318326",
     "date": "2026-12-16T18:50:11+00:00"
-  },
-  {
-    "title": "gpt 6.3 astra відновила чотири документи після шредера за 20 хвилин",
-    "article": "https://mezha.ua/news/gpt-6-3-astra-unshredd-docs-318304",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "google випустила нову модель генерації музики lyria 4 яка перед створенням треку формує його структурований план",
-    "article": "https://channeltech.space/ai/google-lyria-4-ai-music-generation",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "anthropic запустила бета функцію створення персональних віджетів у мобільному застосунку claude",
-    "article": "https://channeltech.space/ai/anthropic-claude-custom-phone-widgets-ios-android",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "компанії anthropic openai та meta припинили роботу російської мережі яка використовувала ші для вербування іноземців на війну проти україни",
-    "article": "https://channeltech.space/war/anthropic-openai-meta-disrupt-russian-recruitment",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "openai додала до застосунку chatgpt для macos режим керування комп ютером skydive на базі gpt 6",
-    "article": "https://channeltech.space/ai/openai-skydive-chatgpt-computer-use-macos",
-    "date": "2026-12-16T16:15:30+00:00"
   },
   {
     "title": "південний парк перейменувався назад висміяв skydance та оголосив про наступний сезон",
@@ -115,56 +40,6 @@
     "date": "2026-12-16T23:15:11+00:00"
   },
   {
-    "title": "бойлер на rtx 4090 компанія superheat анонсує сервери ші з підігрівом води",
-    "article": "https://mezha.ua/news/boyler-2x-rtx-4090-superheat-i2c-318314",
-    "date": "2026-12-16T14:30:11+00:00"
-  },
-  {
-    "title": "setanta sports припиняє роботу в україні з 31 грудня 2026 року",
-    "article": "https://mezha.ua/news/setanta-sports-exits-ukraine-318319",
-    "date": "2026-12-16T15:00:11+00:00"
-  },
-  {
-    "title": "ea та savvy games group об єднають у нову компанію її очолить ендрю вілсон",
-    "article": "https://mezha.ua/news/ea-merges-with-savvy-games-group-318318",
-    "date": "2026-12-16T15:10:11+00:00"
-  },
-  {
-    "title": "windows 11 отримала оновлене вікно виконати ось як його увімкнути",
-    "article": "https://mezha.ua/news/windows-11-new-run-windows-is-already-here-318315",
-    "date": "2026-12-16T15:45:11+00:00"
-  },
-  {
-    "title": "компанія google представила безкоштовного проактивного помічника gemini agent у форматі єдиного безперервного чату",
-    "article": "https://channeltech.space/ai/google-launches-proactive-gemini-agent-live",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "anthropic опублікувала опитування 490 тисяч користувачів claude зі 180 країн які назвали безпеку головною вимогою до розробників ші",
-    "article": "https://channeltech.space/ai/anthropic-claude-users-survey-ai-safety",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "ші середовище розробки google antigravity створює надмірне навантаження на твердотілі накопичувачі в macos та windows 11",
-    "article": "https://channeltech.space/hardware/google-antigravity-overwrites-data-ssd-wear",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "apple випустила стабільну версію ios 27.3 для iphone з новими можливостями siri та apple intelligence",
-    "article": "https://channeltech.space/os/apple-releases-ios-27-3-siri-health",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "французька ші компанія gradium випустила три надлегкі моделі озвучення тексту phonon обсягом від 11 5 мб які працюють локально без відеокарти",
-    "article": "https://dev.ua/news/krykhitna-shi-model-pratsiuie-navit-na-slabkomu-zalizi-1797422613",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "новий програмний проєкт vramshare дозволяє різним відеокартам nvidia та amd спільно використовувати відеопам ять для ші",
-    "article": "https://overclockers.ua/ua/news/vramshare-nvidia-amd-shared-vram-ai",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
     "title": "google представила ші модель для кіберзахисту gemini titanium яка виявила понад 100 вразливостей нульового дня за 48 годин",
     "article": "https://mezha.ua/news/google-predstavila-specializovanu-model-shi-gemini-titanium-318324",
     "date": "2026-12-16T19:55:11+00:00"
@@ -173,16 +48,6 @@
     "title": "reuters spacex розробляє власний ші чип разом із broadcom маск заперечує",
     "article": "https://mezha.ua/news/spacex-broadcom-ai-chip-318334",
     "date": "2026-12-17T07:10:11+00:00"
-  },
-  {
-    "title": "роботи boston dynamics займатимуться доставкою посилок",
-    "article": "https://mezha.ua/news/boston-dynamics-spot-deliveries-318305",
-    "date": "2026-12-16T16:15:30+00:00"
-  },
-  {
-    "title": "компанія huawei представила в україні домашню систему зберігання енергії luterra s2 із ші керуванням і можливістю масштабування до 336 квт год",
-    "article": "https://dev.ua/news/maizhe-bez-vtrat-enerhii-ta-z-rozumnym-upravlinniam-huawei-prezentuvala-domashniu-ustanovku-zberihannia-enerhii-luterra-s2-1797418785",
-    "date": "2026-12-16T16:15:30+00:00"
   },
   {
     "title": "зловмисники поширюють шкідливі застосунки маскуючи їх під корисні сервіси навігатор сервіс моніторингу повітряних загроз тощо для цього розповсюджують рекламні оголошення у фейсбуці та інстаграмі або повідомлення в месенджерах",
@@ -1238,5 +1103,65 @@
     "title": "весілля та донька ші експерти попереджають про ризики олюднення агентів",
     "article": "https://mezha.ua/news/openai-wedding-concerns-318531",
     "date": "2026-12-23T09:00:12+00:00"
+  },
+  {
+    "title": "андрій фурманець senior full stack engineer у folioflux створив mcp сервер щоб користувачі могли запитувати claude й chatgpt про свої фінанси та перевіряти звідки взялася кожна сума виявилося що авторизація потребує більше коду ніж самі інструменти а однакове підключення по різному працює в різних клієнтах",
+    "article": "https://dou.ua/goto/7pUp",
+    "date": "2026-12-23T10:00:06+00:00"
+  },
+  {
+    "title": "нова бібліотека jitnn дає змогу навчати та запускати нейромережі безпосередньо в jvm",
+    "article": "https://dou.ua/goto/n1xy",
+    "date": "2026-12-23T11:00:09+00:00"
+  },
+  {
+    "title": "андрій сильчук head of betting and gaming practice та head of r d center у dataart попереджає про атаку на skills sh зловмисники накрутили рейтинг тисячами підроблених скілів для ші агентів а понад 8000 уже містили шкідливий код агент міг сам запропонувати таку підробку коли ви шукали популярний інструмент",
+    "article": "https://dou.ua/goto/Icpd",
+    "date": "2026-12-23T12:00:10+00:00"
+  },
+  {
+    "title": "ну що ще один рік в it пережили",
+    "article": "https://dou.ua/goto/TLbj",
+    "date": "2026-12-23T14:00:04+00:00"
+  },
+  {
+    "title": "lpddr5 у формфакторі sodimm longsys випустила модулі пам яті lpdimm",
+    "article": "https://mezha.ua/news/lpddr5-u-formi-sodimm-longsys-lpdimm-318553",
+    "date": "2026-12-23T15:05:12+00:00"
+  },
+  {
+    "title": "представлено violet phone смартфон за 99 який пропонує навайбкодити власну ос та застосунки",
+    "article": "https://mezha.ua/news/violet-phone-318549",
+    "date": "2026-12-23T15:25:12+00:00"
+  },
+  {
+    "title": "400 роботів навчатимуться один в одного figure ai відкрила дослідницький центр the loop",
+    "article": "https://mezha.ua/news/figure-ai-the-loop-facility-318551",
+    "date": "2026-12-23T16:05:12+00:00"
+  },
+  {
+    "title": "вчений з гарварду виявив критичні помилки в біологічних гіпотезах ші claude",
+    "article": "https://overclockers.ua/ua/news/harvard-scientist-claude-ai-biology-errors",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "компанія superhuman погодилася виплатити до 3 5 млн за позовом авторів чиї імена ші функція expert review використовувала без дозволу",
+    "article": "https://dou.ua/lenta/news/superhuman-expert-review-settlement",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "anthropic опублікувала гайд із роботи з claude opus 5.6 порадивши обмежувати перевірки та задавати чіткі критерії для економії токенів",
+    "article": "https://highload.tech/uk/yak-pratsyuvaty-z-claude-opus-5-6-porady-anthropic",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "науковці розкритикували openai за олюднення ші агентів eim1 застерігаючи що це може послабити контроль компаній над системами",
+    "article": "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "instagram пояснив чому позначає звичайні фотографії як створені ші",
+    "article": "https://mezha.ua/news/instagram-explains-false-ai-labels-318550",
+    "date": "2026-12-23T16:40:12+00:00"
   }
 ]
