@@ -1,75 +1,5 @@
 [
   {
-    "title": "зловмисники поширюють шкідливі застосунки маскуючи їх під корисні сервіси навігатор сервіс моніторингу повітряних загроз тощо для цього розповсюджують рекламні оголошення у фейсбуці та інстаграмі або повідомлення в месенджерах",
-    "article": "",
-    "date": "2026-12-17T08:08:33+00:00"
-  },
-  {
-    "title": "інженер заявив що отримав диплом доручивши навчання ші",
-    "article": "https://ain.media/OwSkc",
-    "date": "2026-12-17T08:56:54+00:00"
-  },
-  {
-    "title": "національна команда реагування на кіберінциденти кібератаки кіберзагрози cert ua інформує про активну експлуатацію критичної вразливості cve 2026 131524 максимальний рівень небезпеки 10.0 за шкалою cvss у програмному забезпеченні cisco secure firewall asa та ftd",
-    "article": "https://cip.gov.ua/ua/news/cert-ua-poperedzhaye-organizaciyi-ta-administratoriv-sistem-na-bazi-cisco-pro-aktivnu-ekspluataciyu-kritichnoyi-vrazlivosti",
-    "date": "2026-12-17T10:40:22+00:00"
-  },
-  {
-    "title": "у спецвипуску про microsoft ignite 2026 віктор карабедянц зібрав анонси azure для розробників та інфраструктурних команд серед них app service builder для розгортання з github ізоляція подів aks за допомогою kata v2 та зміни в api management а ще про віртуальні машини мережі бази даних та моніторинг",
-    "article": "https://dou.ua/goto/sVmT",
-    "date": "2026-12-17T11:01:04+00:00"
-  },
-  {
-    "title": "компактність і ші управління huawei представила домашню установку luterra s2",
-    "article": "https://ain.ua/2026/12/17/bezsumna-kompaktna-ta-z-si-huawei-pokazala-novu-domasniu-ustanovku-zberigannia-energiyi-luterra-s2",
-    "date": "2026-12-17T11:43:04+00:00"
-  },
-  {
-    "title": "месники сходження доктора дума став найгіршим фільмом marvel з оцінкою 44 режисер джо руссо зробив заяву",
-    "article": "https://mezha.ua/news/mesniki-shodzhennya-doktora-duma-stav-naygirshim-filmom-marvel-318357",
-    "date": "2026-12-17T13:35:11+00:00"
-  },
-  {
-    "title": "meta додала в muse нові ші моделі для генерації відео та зображень",
-    "article": "https://mezha.ua/news/meta-adds-new-ai-models-to-muse-318351",
-    "date": "2026-12-17T13:40:11+00:00"
-  },
-  {
-    "title": "сегодня google может представить новую флагманскую gemini",
-    "article": "",
-    "date": "2026-12-17T13:54:14+00:00"
-  },
-  {
-    "title": "anthropic запустила увійти через claude але підписка не працюватиме у сторонніх застосунках",
-    "article": "https://mezha.ua/news/anthropic-sign-with-claude-318349",
-    "date": "2026-12-17T14:15:11+00:00"
-  },
-  {
-    "title": "60 українців залучають ші до шопінгу дослідження показало наскільки точні його поради",
-    "article": "https://mezha.ua/news/chatbots-are-making-mistakes-during-online-shopping-318356",
-    "date": "2026-12-17T14:35:11+00:00"
-  },
-  {
-    "title": "українцям тимчасово закрили доступ до кабінету водія через кібератаку",
-    "article": "https://mezha.ua/news/driver-s-cabinet-hit-by-cyberattack-318361",
-    "date": "2026-12-17T14:40:11+00:00"
-  },
-  {
-    "title": "microsoft продовжує підтримку класичного outlook до 2035 року",
-    "article": "https://mezha.ua/news/microsoft-extends-classic-outlook-support-to-2035-318352",
-    "date": "2026-12-17T15:00:11+00:00"
-  },
-  {
-    "title": "модер переніс nvidia dlss 5 на snapdragon x2 нейронний рендеринг працює на npu замість gpu",
-    "article": "https://mezha.ua/news/hexen-nvidia-dlss-5-na-snapdragon-x2-npu-318363",
-    "date": "2026-12-17T15:20:11+00:00"
-  },
-  {
-    "title": "megogo проводить першу за 15 років реструктуризацію з чуток скоротять до 100 розробників",
-    "article": "https://mezha.ua/news/megogo-plans-major-restructuring-318364",
-    "date": "2026-12-17T15:35:11+00:00"
-  },
-  {
     "title": "bosch і microsoft розробляють ші для автомобілів який розумітиме контекст і керуватиме їхніми функціями",
     "article": "https://mezha.ua/news/bosch-and-microsoft-ally-cockpit-ai-assistant-318362",
     "date": "2026-12-17T16:15:11+00:00"
@@ -105,26 +35,6 @@
     "date": "2026-12-17T18:33:38+00:00"
   },
   {
-    "title": "google пошук почав вимагати входу в акаунт після перегляду трьох сторінок результатів",
-    "article": "https://mezha.ua/news/google-limits-anonymous-search-318347",
-    "date": "2026-12-17T12:20:11+00:00"
-  },
-  {
-    "title": "як слот машина для дітей єс оштрафував tiktok на рекордні 1 91 млрд",
-    "article": "https://mezha.ua/news/tiktok-1-9b-fine-from-eu-for-addictive-design-318355",
-    "date": "2026-12-17T12:25:11+00:00"
-  },
-  {
-    "title": "творці star citizen нарешті назвали точну дату виходу squadron 42",
-    "article": "https://mezha.ua/news/squadron-42-out-in-june-2027-318348",
-    "date": "2026-12-17T13:00:11+00:00"
-  },
-  {
-    "title": "google может представить новую флагманскую gemini уже на днях",
-    "article": "",
-    "date": "2026-12-17T13:54:14+00:00"
-  },
-  {
     "title": "енді серкіс пояснив відсутність расового різноманіття в акторському складі нового володаря перснів",
     "article": "https://mezha.ua/news/endi-serkis-poyasniv-chomu-u-novomu-filmi-lotr-ye-tilki-bili-aktori-318371",
     "date": "2026-12-17T20:15:11+00:00"
@@ -153,21 +63,6 @@
     "title": "позов до spacexsi grok заохочував чоловіка до азартних ігор та порадив самогубство коли той програвся вщент",
     "article": "https://mezha.ua/news/pozov-do-spacexsi-grok-zaohochuvav-cholovika-do-azartnih-igor-ta-samogubstva-318378",
     "date": "2026-12-17T23:35:11+00:00"
-  },
-  {
-    "title": "скорочення в nova digital торкнулися розробників і фахівців з кібербезпеки звільняли гіг контракторів",
-    "article": "https://dou.ua/lenta/news/nova-digital-layoffs-details",
-    "date": "2026-12-17T12:30:06+02:00"
-  },
-  {
-    "title": "megogo скорочує команду що кажуть у компанії",
-    "article": "https://dou.ua/lenta/news/megogo-layoffs",
-    "date": "2026-12-17T16:08:32+02:00"
-  },
-  {
-    "title": "українсько естонський стартап korven systems розробляє ракети для ппо",
-    "article": "https://dou.ua/lenta/news/air-defence-rockets",
-    "date": "2026-12-17T17:22:16+02:00"
   },
   {
     "title": "у конгресі сша пропонують обмежити фінансування spacex за відключення starlink в україні",
@@ -1243,5 +1138,65 @@
     "title": "цього разу claude нарешті отримала зір і одразу в їхала в коробку",
     "article": "https://dou.ua/goto/Bco7",
     "date": "2026-12-24T08:00:09+00:00"
+  },
+  {
+    "title": "адвент календарі бувають і для net розробників",
+    "article": "https://dou.ua/goto/s0R4",
+    "date": "2026-12-24T10:00:04+00:00"
+  },
+  {
+    "title": "удобная платёжка для telegram проектов",
+    "article": "https://platega.com/ru",
+    "date": "2026-12-24T10:58:44+00:00"
+  },
+  {
+    "title": "lg переробить головний екран webos фільми й серіали можна буде обирати без запуску окремих застосунків",
+    "article": "https://mezha.ua/news/lg-webos-update-318569",
+    "date": "2026-12-24T11:45:12+00:00"
+  },
+  {
+    "title": "як створити криптографічну бібліотеку що працюватиме на різних платформах dart віталій маліборський розповідає про її архітектуру вибір алгоритмів і тестування за офіційними векторами а ще пояснює чому вирішив писати бібліотеку з нуля та що планує зробити перед стабільним релізом",
+    "article": "https://dou.ua/goto/cnwq",
+    "date": "2026-12-24T12:00:06+00:00"
+  },
+  {
+    "title": "nvidia app близько 30 000 разів перезаписує каталог галереї після створення скриншоту 1 тб даних на тиждень",
+    "article": "https://mezha.ua/news/nvidia-app-30-000-raziv-perezapisuye-katalog-galereji-318578",
+    "date": "2026-12-24T12:25:12+00:00"
+  },
+  {
+    "title": "чому два розробники з одного монорепозиторію можуть отримувати різні результати від claude code",
+    "article": "https://dou.ua/goto/VTuB",
+    "date": "2026-12-24T13:01:05+00:00"
+  },
+  {
+    "title": "google додала у now playing на pixel огляд розпізнаних пісень",
+    "article": "https://mezha.ua/news/pixel-now-playing-adds-song-overviews-318568",
+    "date": "2026-12-24T13:05:12+00:00"
+  },
+  {
+    "title": "ігрова індустрія у 2026 році пк та консолі проти мобільних ігор тотальна перемога gta vi та інші тренди",
+    "article": "https://mezha.ua/blogs/igrova-industriya-u-2026-roci-u-cifrah-318589",
+    "date": "2026-12-24T13:15:12+00:00"
+  },
+  {
+    "title": "1password позбавиться робочих пк з linux після останнього зламу",
+    "article": "https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579",
+    "date": "2026-12-24T13:45:12+00:00"
+  },
+  {
+    "title": "відкриваємо святковий збір із розіграшем ігрового пк за донат",
+    "article": "https://send.monobank.ua/jar/6KgyzpWXmN",
+    "date": "2026-12-24T13:52:34+00:00"
+  },
+  {
+    "title": "друге покоління iphone duo отримає набір камер у стилі iphone 18 pro",
+    "article": "https://mezha.ua/news/iphone-duo-2-to-get-iphone-18-pro-style-cameras-318577",
+    "date": "2026-12-24T14:25:12+00:00"
+  },
+  {
+    "title": "aether дозволяє запускати android додатки на mac без емулятора",
+    "article": "https://mezha.ua/news/aether-let-you-run-android-apps-on-macos-318583",
+    "date": "2026-12-24T15:05:12+00:00"
   }
 ]
