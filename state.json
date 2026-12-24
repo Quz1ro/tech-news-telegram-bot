@@ -1,20 +1,5 @@
 [
   {
-    "title": "фільтр для відеоплеєра mpc hc забезпечує до 10x генерацію додаткових кадрів на відеокартах rtx 40 та 50",
-    "article": "https://mezha.ua/news/media-enhancement-mfg-for-mpc-hc-318332",
-    "date": "2026-12-16T22:15:11+00:00"
-  },
-  {
-    "title": "apple уклала угоду з micron на 8 5 млрд для виробництва пам яті у сша",
-    "article": "https://mezha.ua/news/apple-ta-micron-uklali-ugodu-pro-spilne-virobnictvo-pam-yati-318331",
-    "date": "2026-12-16T22:25:11+00:00"
-  },
-  {
-    "title": "google дозволить пошук без ші у школах сша після угоди з ftc та сплати 1 млрд державі",
-    "article": "https://mezha.ua/news/google-dozvolit-poshuk-bez-shi-u-shkolah-ssha-318333",
-    "date": "2026-12-16T23:15:11+00:00"
-  },
-  {
     "title": "reuters spacex розробляє власний ші чип разом із broadcom маск заперечує",
     "article": "https://mezha.ua/news/spacex-broadcom-ai-chip-318334",
     "date": "2026-12-17T07:10:11+00:00"
@@ -173,11 +158,6 @@
     "title": "позов до spacexsi grok заохочував чоловіка до азартних ігор та порадив самогубство коли той програвся вщент",
     "article": "https://mezha.ua/news/pozov-do-spacexsi-grok-zaohochuvav-cholovika-do-azartnih-igor-ta-samogubstva-318378",
     "date": "2026-12-17T23:35:11+00:00"
-  },
-  {
-    "title": "perfectted is making ai everyone s advantage",
-    "article": "https://openai.com/business/customer-stories/perfectted",
-    "date": "2026-12-17T00:00:00+00:00"
   },
   {
     "title": "скорочення в nova digital торкнулися розробників і фахівців з кібербезпеки звільняли гіг контракторів",
@@ -1193,5 +1173,65 @@
     "title": "openai працює над запуском ші агентів dots за допомогою кнопки живлення на смартфонах android",
     "article": "https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564",
     "date": "2026-12-23T21:20:11+00:00"
+  },
+  {
+    "title": "nasa терміново ремонтуватиме систему охолодження мкс астронавтам доведеться вийти у відкритий космос",
+    "article": "https://mezha.ua/news/nasa-iss-emergency-spacewalks-318537",
+    "date": "2026-12-23T11:40:12+00:00"
+  },
+  {
+    "title": "aurora silicon дозволяє запускати linux на macbook neo та інших комп ютерах apple",
+    "article": "https://mezha.ua/news/aurora-silicon-brings-linux-to-macs-318538",
+    "date": "2026-12-23T12:15:12+00:00"
+  },
+  {
+    "title": "whatsapp додає постквантове шифрування до особистих чатів",
+    "article": "https://mezha.ua/news/whatsapp-rolls-out-post-quantum-encryption-318541",
+    "date": "2026-12-23T12:50:12+00:00"
+  },
+  {
+    "title": "gta 6 запустили на steam deck та відтворили на тесті вагітності",
+    "article": "https://mezha.ua/news/gta-6-na-steam-deck-ta-na-testi-vagitnosti-318548",
+    "date": "2026-12-23T13:35:12+00:00"
+  },
+  {
+    "title": "anthropic дозволила claude використовувати паролі користувачів для входу на сайти",
+    "article": "https://mezha.ua/news/claude-can-now-save-and-use-passwords-318543",
+    "date": "2026-12-23T14:10:12+00:00"
+  },
+  {
+    "title": "google видалила блог у якому визнала що ші пошук зменшує кількість переходів на вебсайти",
+    "article": "https://mezha.ua/news/google-admitted-that-ai-cuts-traffic-and-deleted-the-blog-318545",
+    "date": "2026-12-23T14:45:12+00:00"
+  },
+  {
+    "title": "дослідження студії kriatiz показало що 11 9 українських сайтів блокують ші ботів причому майже половина через керований robots txt cloudflare",
+    "article": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "гендиректор epic games тім свіні заявив що ігрові студії без ші зіткнуться зі звільненнями у 2027 році",
+    "article": "https://mezha.ua/news/tim-sweeney-ai-lay-offs-318536",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "ентузіаст запустив на калькуляторі casio fx 9750giii мовну модель ustm 1 обсягом 98 кб із характером цундере та локальним чатом",
+    "article": "https://itc.ua/ua/novini/kalkulyator-casio-otrymav-shi-j-odrazu-pochav-ogryzatysya",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "figure запустила проєкт the loop об єднавши 400 гуманоїдних роботів для спільного навчання миттю посуду",
+    "article": "https://gagadget.com/uk/artificial-intelligence/739374-figure-obiednala-400-gumanoyidnikh-robotiv-u-merezhu-dlia-kolektivnogo-navchannia-mittiu-posudu",
+    "date": "2026-12-23T16:15:33+00:00"
+  },
+  {
+    "title": "війна за землю почалась вийшов трейлер другого сезону проблеми 3 тіл",
+    "article": "https://mezha.ua/news/3-body-problem-season-2-trailer-318557",
+    "date": "2026-12-23T17:00:12+00:00"
+  },
+  {
+    "title": "apple попередила що захисні плівки можуть пошкодити внутрішній екран iphone duo",
+    "article": "https://mezha.ua/news/apple-zahisni-plivki-mozhut-poshkoditi-vnutrishniy-ekran-iphone-duo-318565",
+    "date": "2026-12-23T21:55:12+00:00"
   }
 ]
