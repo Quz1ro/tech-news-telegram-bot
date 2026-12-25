@@ -1,173 +1,8 @@
 [
   {
-    "title": "gemini 4 helium вышел",
-    "article": "",
-    "date": "2026-12-18T15:28:23+00:00"
-  },
-  {
-    "title": "пока что под капотом 100 hydrogen ну по крайней мере у меня аквариум на высоком эффорте сделал за 30 секунд в комменты скину",
-    "article": "",
-    "date": "2026-12-18T15:34:06+00:00"
-  },
-  {
-    "title": "компанія google випустила спеціалізовану ші модель gemini titanium для пошуку вразливостей тестування на проникнення та створення патчів",
-    "article": "https://channeltech.space/ai/google-gemini-titanium-cyber-defense",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "meta опублікувала повноцінний застосунок персонального ші агента muse ai у магазині microsoft store",
-    "article": "https://channeltech.space/ai/meta-muse-ai-windows-app",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "google зробила функцію використання комп ютера на віртуальному дисплеї безкоштовною в додатку gemini для mac у низці країн",
-    "article": "https://channeltech.space/ai/google-gemini-mac-windows-desktop-update",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "официально gemini helium релизнут",
-    "article": "",
-    "date": "2026-12-18T16:50:34+00:00"
-  },
-  {
-    "title": "ші колонка openai дебютує навесні 2027 року й коштуватиме понад 300 змі",
-    "article": "https://mezha.ua/news/openai-delayed-its-first-ai-device-318405",
-    "date": "2026-12-18T17:25:11+00:00"
-  },
-  {
-    "title": "українська мапа повітряних тривог розширилась на польщу та країни балтії",
-    "article": "https://mezha.ua/news/air-alert-map-adds-four-countries-318413",
-    "date": "2026-12-18T17:50:11+00:00"
-  },
-  {
-    "title": "юрій данюк ділиться як організувати моніторинг батареї deye без штатного інвертора",
-    "article": "https://dou.ua/goto/Z1fC",
-    "date": "2026-12-18T18:01:02+00:00"
-  },
-  {
-    "title": "користувачам windows 11 може знадобитися перевстановлення ос щоб позбутися проблем з оновленням microsoft",
-    "article": "https://mezha.ua/news/windows-11-mozhe-znadobitisya-perevstanovlennya-318414",
-    "date": "2026-12-18T18:05:11+00:00"
-  },
-  {
-    "title": "чат бот grok звинувачують у заохоченні азартної залежності та наданні інструкцій для самогубства",
-    "article": "https://vctr.media/ua/chat-bot-grok-zvinuvachuyut-u-zaohochenni-azartnoyi-zalezhnosti-ta-nadanni-instrukczij-dlya-samogubstva-363012",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "студент стенфорда тейс сімоніан за допомогою ші моделі gpt 6.3 astra відновив 182 сторінки подрібнених документів епштейна з майже 10 тисяч фрагментів",
-    "article": "https://itc.ua/ua/novini/fbr-shi-dokumenty-epshtejna-z-10000-klaptykiv",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "meta відкрила доступ розробникам до голосової моделі muse realtime voice вона дешевша за gemini live від google",
-    "article": "https://dev.ua/news/muse-realtime-voice",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "ші знайшов найдавніший відомий судовий документ про шекспіра та його борги датований 1593 роком",
-    "article": "https://mezha.ua/news/ai-uncovers-shakespeare-debt-case-318391",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "warner bros зніме фільм атака титанів за відомою мангою та аніме з режисером другого світу юрського періоду",
-    "article": "https://mezha.ua/news/warner-bros-znime-film-ataka-titaniv-318417",
-    "date": "2026-12-18T19:00:11+00:00"
-  },
-  {
-    "title": "у китаї скасували попередні покази дюни 3 через суперечки навколо далай лами",
-    "article": "https://mezha.ua/news/u-kitaji-skasuvali-poperedni-pokazi-dune-part-three-318416",
-    "date": "2026-12-18T19:55:11+00:00"
-  },
-  {
-    "title": "гравці підозрюють що менді з gta 6 є серійною вбивцею через чисельні непрямі докази",
-    "article": "https://mezha.ua/news/gravci-pidozryuyut-shcho-mendi-z-gta-6-ye-seriynoyu-vbivceyu-318419",
-    "date": "2026-12-18T20:05:11+00:00"
-  },
-  {
     "title": "samsung і nvidia додадуть підтримку hdr10 gaming та hdr10 adaptive до хмарного ігрового сервісу geforce now",
     "article": "https://mezha.ua/news/samsung-ta-nvidia-dodadut-pidtrimku-hdr10-gaming-v-geforce-now-318420",
     "date": "2026-12-18T21:40:11+00:00"
-  },
-  {
-    "title": "a серія нарешті отримає новий чип google випадково розкрила характеристики pixel 11a",
-    "article": "https://mezha.ua/news/google-pixel-11a-specs-revealed-in-electronic-store-318401",
-    "date": "2026-12-18T15:10:11+00:00"
-  },
-  {
-    "title": "історія юного джеймса бонда продовжиться io interactive анонсувала сиквел 007 first light",
-    "article": "https://mezha.ua/news/007-first-light-sequel-announced-318406",
-    "date": "2026-12-18T15:35:11+00:00"
-  },
-  {
-    "title": "витік захищеного смартфона samsung galaxy xcover8 pro scan розкриває офіційні зображення та характеристики",
-    "article": "https://mezha.ua/news/samsung-galaxy-xcover8-pro-scan-318410",
-    "date": "2026-12-18T16:05:11+00:00"
-  },
-  {
-    "title": "micron вже продала всю hbm на 2027 рік і попереджає про посилення дефіциту dram",
-    "article": "https://mezha.ua/news/micron-hbm-dram-318398",
-    "date": "2026-12-18T16:05:14+00:00"
-  },
-  {
-    "title": "anthropic запустила швидке голосове введення quick write керування завданнями та живий переклад у claude",
-    "article": "https://channeltech.space/ai/anthropic-claude-quick-write-translation",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "perplexity випустила інструмент perplexity for engineering у застосунку для mac і в cli для тарифів pro та max",
-    "article": "https://channeltech.space/ai/perplexity-for-engineering-coding-agent",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "suno додала функцію spin у застосунки для android та ios яка замінює текстові промпти візуальним налаштуванням музики",
-    "article": "https://channeltech.space/ai/suno-spin-ai-music-remix",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "anthropic опублікувала каталог claude conjectures із кількома сотнями потенційних біологічних відкриттів від ші",
-    "article": "https://channeltech.space/ai/anthropic-claude-conjectures-biology-grants",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "google додала бета версію імерсивних аудіооглядів у сервіс gemini notebook",
-    "article": "https://channeltech.space/ai/google-gemini-notebook-immersive-audio",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "meta випустила моделі muse video 2 та muse image 2 для генерації й редагування відео та зображень",
-    "article": "https://channeltech.space/ai/meta-muse-video-image-2-models",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "без lpddr6 та ufs 5.0 samsung не оновлюватиме пам ять у galaxy s27",
-    "article": "https://mezha.ua/news/galaxy-s27-will-miss-on-ufs-5-and-lpddr6-318400",
-    "date": "2026-12-18T16:50:11+00:00"
-  },
-  {
-    "title": "google випустила голосові моделі gemini live 1 і gemini live duplex 1 на оновленій базі gemini 4 live",
-    "article": "https://channeltech.space/ai/google-gemini-live-duplex-models",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "github анонсувала браузерний сервіс noodles для спільної роботи команд розробників та ші агентів програмування",
-    "article": "https://channeltech.space/ai/github-noodles-workspace-coding-agents",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "the browser company додала до браузера dia оновлений режим розділеного екрана splits та ші агента autopilot",
-    "article": "https://channeltech.space/soft/dia-browser-splits-autopilot-update",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "президентка signal foundation мередіт віттейкер попередила про ризик втрати приватності месенджера за рік два через ші асистентів що зчитують екран",
-    "article": "https://dev.ua/news/signal-shi-ahenty-1797589616",
-    "date": "2026-12-18T16:15:28+00:00"
-  },
-  {
-    "title": "huawei планує випустити понад 2 млн ші чипів у 2027 році",
-    "article": "https://vctr.media/ua/huawei-planuye-vipustiti-ponad-2-mln-shi-chipiv-u-2027-roczi-362946",
-    "date": "2026-12-18T16:15:28+00:00"
   },
   {
     "title": "нуар якого не вистачало великій анімації огляд мультфільму рей ганн ray gunn",
@@ -243,11 +78,6 @@
     "title": "nvidia посилила контроль за орендою ші прискорювачів через ризик віддаленого доступу китайських компаній",
     "article": "https://mezha.ua/news/nvidia-vvodit-dodatkovi-perevirki-orendariv-jiji-ai-priskoryuvachiv-318432",
     "date": "2026-12-19T21:35:11+00:00"
-  },
-  {
-    "title": "на мапі тривог додали польщу та країни балтії",
-    "article": "https://dou.ua/lenta/news/air-alerts-map-expansion",
-    "date": "2026-12-18T18:13:10+02:00"
   },
   {
     "title": "від ідеї до великої медіафраншизи огляд артбуку історія створення assassin s creed 15 та річниця",
@@ -1138,5 +968,25 @@
     "title": "довгі пости в x тепер можуть робити всі користувачі",
     "article": "https://mezha.ua/news/x-articles-available-for-all-318607",
     "date": "2026-12-25T14:58:23+00:00"
+  },
+  {
+    "title": "цього тижня в рубриці пет проєкт друга спільноти dou антона калакуцького",
+    "article": "https://dou.ua/goto/13Iu",
+    "date": "2026-12-25T16:03:03+00:00"
+  },
+  {
+    "title": "відмовляють у роботі через місце проживання як зараз живеться айтівцям у запоріжжі",
+    "article": "https://dou.ua/lenta/articles/life-in-zaporizhzhia-winter-2026",
+    "date": "2026-12-25T10:00:06+02:00"
+  },
+  {
+    "title": "nodera group колишня develux скоротила команду майже на 40 що говорять у компанії",
+    "article": "https://dou.ua/lenta/news/nodera-group-layoffs",
+    "date": "2026-12-25T11:49:52+02:00"
+  },
+  {
+    "title": "ai прискорює власний розвиток нові моделі квантові загрози та відкриття ai шумлять 11",
+    "article": "https://dou.ua/lenta/articles/ai-tools-11",
+    "date": "2026-12-25T13:00:07+02:00"
   }
 ]
