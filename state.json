@@ -1,25 +1,5 @@
 [
   {
-    "title": "meta обмежить витрати співробітників на ші через різке зростання використання токенів the information",
-    "article": "https://mezha.ua/news/meta-zaprovadit-limiti-na-vikoristannya-shi-dlya-spivrobitnikiv-318375",
-    "date": "2026-12-17T21:55:11+00:00"
-  },
-  {
-    "title": "творці the witcher 4 надихалися rdr 2 у грі будуть цікаві зустрічі у світі та натяки на продовження саги",
-    "article": "https://mezha.ua/news/the-witcher-4-nadihalasya-rdr-2-318377",
-    "date": "2026-12-17T22:35:11+00:00"
-  },
-  {
-    "title": "suno представила функцію spin для створення реміксів ші музики без текстових запитів",
-    "article": "https://mezha.ua/news/suno-predstavila-spin-dlya-stvorennya-remiksiv-muziki-bez-tekstovih-zapitiv-318376",
-    "date": "2026-12-17T23:15:11+00:00"
-  },
-  {
-    "title": "позов до spacexsi grok заохочував чоловіка до азартних ігор та порадив самогубство коли той програвся вщент",
-    "article": "https://mezha.ua/news/pozov-do-spacexsi-grok-zaohochuvav-cholovika-do-azartnih-igor-ta-samogubstva-318378",
-    "date": "2026-12-17T23:35:11+00:00"
-  },
-  {
     "title": "у steam стартував зимовий розпродаж 2026 року знижки на тисячі ігор до 90",
     "article": "https://mezha.ua/news/steam-winter-sale-2026-318379",
     "date": "2026-12-18T07:10:11+00:00"
@@ -340,21 +320,6 @@
     "date": "2026-12-19T21:35:11+00:00"
   },
   {
-    "title": "how a small wealth firm puts chatgpt codex and dots to work",
-    "article": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-    "title": "qodo reviews code 1.5 x as fast with 50 fewer tokens",
-    "article": "https://openai.com/business/customer-stories/qodo",
-    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-    "title": "market beyond your means",
-    "article": "https://openai.com/index/market-beyond-your-means",
-    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
     "title": "how we built intelligent ui in chatgpt",
     "article": "https://openai.com/index/how-we-built-intelligent-ui",
     "date": "2026-12-18T08:00:00+00:00"
@@ -393,11 +358,6 @@
     "title": "на мапі тривог додали польщу та країни балтії",
     "article": "https://dou.ua/lenta/news/air-alerts-map-expansion",
     "date": "2026-12-18T18:13:10+02:00"
-  },
-  {
-    "title": "from better models to faster inference with etched",
-    "article": "https://openai.com/index/faster-inference-with-etched",
-    "date": "2026-12-18T00:00:00+00:00"
   },
   {
     "title": "від ідеї до великої медіафраншизи огляд артбуку історія створення assassin s creed 15 та річниця",
@@ -1198,5 +1158,50 @@
     "title": "акції xerox злетіли на 110 оскільки інвестори вбачають у паперових документах захист від ші кібератак",
     "article": "https://mezha.ua/news/akciji-xerox-zrosli-na-110-cherez-zrostannya-kilkosti-ai-kiberatak-318594",
     "date": "2026-12-24T20:35:12+00:00"
+  },
+  {
+    "title": "roblox виплатить 75 млн для врегулювання позову щодо безпеки дітей",
+    "article": "https://mezha.ua/news/roblox-viplatit-75-mln-dlya-vregulyuvannya-pozovu-shchodo-bezpeki-ditey-318595",
+    "date": "2026-12-24T21:25:12+00:00"
+  },
+  {
+    "title": "openai додала генерацію звуків у chatgpt і codex для користувачів платних тарифів",
+    "article": "https://mezha.ua/news/openai-dodala-u-chatgpt-ta-codex-funkciyu-generaciji-zvukiv-318597",
+    "date": "2026-12-24T22:10:12+00:00"
+  },
+  {
+    "title": "animating worlds",
+    "article": "https://openai.com/index/animating-worlds",
+    "date": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "title": "a sonnet for another machine",
+    "article": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "date": "2026-12-23T00:00:00+00:00"
+  },
+  {
+    "title": "майже 3000 джуніорів в іт та оборонці хто найбільше наймав у 2026 і які ролі найпопулярніші",
+    "article": "https://dou.ua/lenta/articles/junior-analytics-2026",
+    "date": "2026-12-24T10:00:07+02:00"
+  },
+  {
+    "title": "федоров назвав третього співвласника mission defense partners це його колишній радник з міноборони",
+    "article": "https://dou.ua/lenta/news/fedorov-named-the-third-co-owner-of-mdp",
+    "date": "2026-12-24T10:39:29+02:00"
+  },
+  {
+    "title": "openai шукає директора для роботи з україною які умови та вимоги до кандидатів",
+    "article": "https://dou.ua/lenta/news/open-ai-hiring-an-account-director",
+    "date": "2026-12-24T11:50:53+02:00"
+  },
+  {
+    "title": "spacex підтвердила що навмисно обмежила starlink в україні що зроблять натомість",
+    "article": "https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions",
+    "date": "2026-12-24T12:58:25+02:00"
+  },
+  {
+    "title": "компанія spd technology скорочує 26 інженерів і продакт менеджерів у чому причина",
+    "article": "https://dou.ua/lenta/news/spd-technology-layoffs",
+    "date": "2026-12-24T15:31:09+02:00"
   }
 ]
