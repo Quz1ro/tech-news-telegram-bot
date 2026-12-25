@@ -1,25 +1,5 @@
 [
   {
-    "title": "у steam стартував зимовий розпродаж 2026 року знижки на тисячі ігор до 90",
-    "article": "https://mezha.ua/news/steam-winter-sale-2026-318379",
-    "date": "2026-12-18T07:10:11+00:00"
-  },
-  {
-    "title": "цукерберг тоже решил снять своё кино",
-    "article": "https://luckycards.io/r/NEUROBATYA",
-    "date": "2026-12-18T07:27:31+00:00"
-  },
-  {
-    "title": "чи гарантує останнє оновлення ios що сторонні застосунки не отримають доступу до ваших даних андрій єрмолаєв дослідив уже публічно відому вразливість на двох власних iphone з різними версіями системи",
-    "article": "https://dou.ua/goto/Q6zZ",
-    "date": "2026-12-18T13:01:01+00:00"
-  },
-  {
-    "title": "ai агент може повернути ідеально структурований json та водночас зробити хибний висновок",
-    "article": "https://dou.ua/goto/4Ag4",
-    "date": "2026-12-18T14:01:04+00:00"
-  },
-  {
     "title": "gemini 4 helium вышел",
     "article": "",
     "date": "2026-12-18T15:28:23+00:00"
@@ -70,26 +50,6 @@
     "date": "2026-12-18T18:05:11+00:00"
   },
   {
-    "title": "робочий прототип ще не означає що стартап готовий до інвестицій євгеній дацюк пояснює що перевіряють під час технічного due diligence від архітектури ізоляції даних і технічного боргу до реальної вартості llm запитів та залежності від ключових інженерів",
-    "article": "https://dou.ua/goto/9JQf",
-    "date": "2026-12-18T09:01:07+00:00"
-  },
-  {
-    "title": "илон маск рассказал когда ждать новые модели grok",
-    "article": "",
-    "date": "2026-12-18T09:45:03+00:00"
-  },
-  {
-    "title": "що відбувається на лініях can spi i2c lin та uart за межами документації микола федчик у своїй новій статті розповідає про фізику сигналів типові апаратні збої й практичні експерименти на zephyr rtos fpga та логічному аналізаторі logictracer",
-    "article": "https://dou.ua/goto/OKvm",
-    "date": "2026-12-18T10:00:07+00:00"
-  },
-  {
-    "title": "gemini helium выйдет сегодня",
-    "article": "",
-    "date": "2026-12-18T10:08:15+00:00"
-  },
-  {
     "title": "чат бот grok звинувачують у заохоченні азартної залежності та наданні інструкцій для самогубства",
     "article": "https://vctr.media/ua/chat-bot-grok-zvinuvachuyut-u-zaohochenni-azartnoyi-zalezhnosti-ta-nadanni-instrukczij-dlya-samogubstva-363012",
     "date": "2026-12-18T16:15:28+00:00"
@@ -128,11 +88,6 @@
     "title": "samsung і nvidia додадуть підтримку hdr10 gaming та hdr10 adaptive до хмарного ігрового сервісу geforce now",
     "article": "https://mezha.ua/news/samsung-ta-nvidia-dodadut-pidtrimku-hdr10-gaming-v-geforce-now-318420",
     "date": "2026-12-18T21:40:11+00:00"
-  },
-  {
-    "title": "на зимовому розпродажі steam випустили набір із 12 українських інді ігор 2026 року",
-    "article": "https://mezha.ua/news/ukrainian-indie-essentials-2026-on-steam-318397",
-    "date": "2026-12-18T14:50:11+00:00"
   },
   {
     "title": "a серія нарешті отримає новий чип google випадково розкрила характеристики pixel 11a",
@@ -188,36 +143,6 @@
     "title": "без lpddr6 та ufs 5.0 samsung не оновлюватиме пам ять у galaxy s27",
     "article": "https://mezha.ua/news/galaxy-s27-will-miss-on-ufs-5-and-lpddr6-318400",
     "date": "2026-12-18T16:50:11+00:00"
-  },
-  {
-    "title": "spotify спростив імпорт власних аудіофайлів для прослуховування на різних пристроях",
-    "article": "https://mezha.ua/news/spotify-local-file-318386",
-    "date": "2026-12-18T12:55:11+00:00"
-  },
-  {
-    "title": "gigabyte aorus elite fo27q24g стильний ігровий woled монітор з частотою оновлення 240 гц",
-    "article": "https://mezha.ua/reviews/gigabyte-fo27q24g-318359",
-    "date": "2026-12-18T13:05:11+00:00"
-  },
-  {
-    "title": "samsung працює над смартокулярами з екраном вони вийдуть у 2027 році",
-    "article": "https://mezha.ua/news/samsung-smart-glasses-with-screen-to-launch-in-2027-318394",
-    "date": "2026-12-18T13:35:11+00:00"
-  },
-  {
-    "title": "мод реалізує багатопотокову роботу nvidia physx на процесорах швидше ніж на відеокартах у деяких випадках",
-    "article": "https://mezha.ua/news/unhobblex-nvidia-physx-up-to-32-cores-318402",
-    "date": "2026-12-18T14:05:11+00:00"
-  },
-  {
-    "title": "ноутбуки та пк під ялинку з geforce rtx 50 для ігор творчості та локального ші",
-    "article": "https://mezha.ua/special-project/noutbuki-ta-pk-pid-yalinku-z-geforce-rtx-50-318404",
-    "date": "2026-12-18T14:10:11+00:00"
-  },
-  {
-    "title": "використовуй ші або матимеш наслідки paradox запровадила обов язкову політику для працівників",
-    "article": "https://mezha.ua/news/paradox-lean-into-ai-318393",
-    "date": "2026-12-18T14:15:11+00:00"
   },
   {
     "title": "google випустила голосові моделі gemini live 1 і gemini live duplex 1 на оновленій базі gemini 4 live",
@@ -318,41 +243,6 @@
     "title": "nvidia посилила контроль за орендою ші прискорювачів через ризик віддаленого доступу китайських компаній",
     "article": "https://mezha.ua/news/nvidia-vvodit-dodatkovi-perevirki-orendariv-jiji-ai-priskoryuvachiv-318432",
     "date": "2026-12-19T21:35:11+00:00"
-  },
-  {
-    "title": "how we built intelligent ui in chatgpt",
-    "article": "https://openai.com/index/how-we-built-intelligent-ui",
-    "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-    "title": "introducing gpt live 1.2 with full duplex video",
-    "article": "https://openai.com/index/introducing-gpt-live-1-2",
-    "date": "2026-12-18T08:00:00+00:00"
-  },
-  {
-    "title": "українська команда superhuman ex grammarly за рік зросла до понад 170 фахівців що пропонують для працівників",
-    "article": "https://dou.ua/lenta/news/superhuman-ukrainian-team-growth",
-    "date": "2026-12-18T10:33:01+02:00"
-  },
-  {
-    "title": "внаслідок російської атаки на дніпро пошкоджено офіс work ua",
-    "article": "https://dou.ua/lenta/news/work-ua-office-damaged",
-    "date": "2026-12-18T11:52:14+02:00"
-  },
-  {
-    "title": "проблема не в інженерах програмний директор eu4innovation east про сильні і слабкі сторони українських стартапів",
-    "article": "https://dou.ua/lenta/interviews/eu4innovation-east-startups-interview",
-    "date": "2026-12-18T13:00:05+02:00"
-  },
-  {
-    "title": "нмт не скасовуватимуть але математику можуть зробити необов язковою",
-    "article": "https://dou.ua/lenta/news/nmt-math-optional-2027",
-    "date": "2026-12-18T13:27:19+02:00"
-  },
-  {
-    "title": "staying in the loop measuring human oversight of agent mediated ai research",
-    "article": "https://openai.com/index/human-oversight-of-ai-research",
-    "date": "2026-12-18T11:30:00+00:00"
   },
   {
     "title": "на мапі тривог додали польщу та країни балтії",
@@ -1203,5 +1093,50 @@
     "title": "компанія spd technology скорочує 26 інженерів і продакт менеджерів у чому причина",
     "article": "https://dou.ua/lenta/news/spd-technology-layoffs",
     "date": "2026-12-24T15:31:09+02:00"
+  },
+  {
+    "title": "apple tv закрила одразу 8 серіалів деякі залишилися без фіналу",
+    "article": "https://mezha.ua/news/apple-tv-drops-eight-shows-318599",
+    "date": "2026-12-25T07:38:23+00:00"
+  },
+  {
+    "title": "xiaomi 18 pro компактний флагман із додатковим дисплеєм та камерами leica",
+    "article": "https://mezha.ua/reviews/oglyad-xiaomi-18-pro-318309",
+    "date": "2026-12-25T08:03:23+00:00"
+  },
+  {
+    "title": "возможно следующим флагманом google станет gemini 4 neon 2 вместо ожидаемого krypton",
+    "article": "",
+    "date": "2026-12-25T08:51:26+00:00"
+  },
+  {
+    "title": "google сделала рождественский подарок пользователям antigravity",
+    "article": "https://funpay.com/go/NeurobatyaTGgemini",
+    "date": "2026-12-25T08:59:06+00:00"
+  },
+  {
+    "title": "openai шукає фахівця для співпраці з урядом україни які вимоги",
+    "article": "https://mezha.ua/news/openai-regional-director-ukraine-318598",
+    "date": "2026-12-25T09:23:23+00:00"
+  },
+  {
+    "title": "у нідерландах заборонили продаж розумних окулярів meta",
+    "article": "https://mezha.ua/news/meta-glasses-sales-halted-in-netherlands-318596",
+    "date": "2026-12-25T12:13:22+00:00"
+  },
+  {
+    "title": "windows 11 у 2027 році ще менше споживання пам яті нативний nvme та інші покращення",
+    "article": "https://mezha.ua/news/windows-11-u-2027-roci-pam-yat-ta-nvme-318605",
+    "date": "2026-12-25T14:03:23+00:00"
+  },
+  {
+    "title": "макети iphone 18 iphone 18e та iphone air 2 у фінальному дизайні з явились на фото",
+    "article": "https://mezha.ua/news/maketi-iphone-18-iphone-18e-ta-iphone-air-2-z-yavilis-v-interneti-318604",
+    "date": "2026-12-25T14:28:23+00:00"
+  },
+  {
+    "title": "довгі пости в x тепер можуть робити всі користувачі",
+    "article": "https://mezha.ua/news/x-articles-available-for-all-318607",
+    "date": "2026-12-25T14:58:23+00:00"
   }
 ]
