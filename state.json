@@ -1,20 +1,5 @@
 [
   {
-    "title": "google представила ші модель gemini helium яка швидша та дешевша за gemini hydrogen",
-    "article": "https://mezha.ua/news/google-predstavila-novu-shi-model-gemini-helium-318429",
-    "date": "2026-12-19T18:50:11+00:00"
-  },
-  {
-    "title": "microsoft анонсувала серіал за всесвітом warcraft від творців fallout",
-    "article": "https://mezha.ua/news/microsoft-ta-skydance-anonsuvali-serial-po-warcraft-318430",
-    "date": "2026-12-19T20:00:11+00:00"
-  },
-  {
-    "title": "nvidia посилила контроль за орендою ші прискорювачів через ризик віддаленого доступу китайських компаній",
-    "article": "https://mezha.ua/news/nvidia-vvodit-dodatkovi-perevirki-orendariv-jiji-ai-priskoryuvachiv-318432",
-    "date": "2026-12-19T21:35:11+00:00"
-  },
-  {
     "title": "від ідеї до великої медіафраншизи огляд артбуку історія створення assassin s creed 15 та річниця",
     "article": "https://mezha.ua/reviews/oglyad-artbuku-istoriya-stvorennya-assassin-s-creed-15-ta-richnicya-318425",
     "date": "2026-12-20T07:35:11+00:00"
@@ -968,5 +953,15 @@
     "title": "майбутні ігри the legend of zelda максимально розкриють потенціал nintendo switch 2 заявив продюсер франшизи",
     "article": "https://mezha.ua/news/maybutni-igri-the-legend-of-zelda-rozkriyut-potencial-nintendo-switch-2-318615",
     "date": "2026-12-26T16:56:51+00:00"
+  },
+  {
+    "title": "джоан роулінг відповіла на критику акторського складу нового серіалу hbo про гаррі поттера",
+    "article": "https://mezha.ua/news/dzhoan-rouling-vidpovila-na-kritiku-kastingu-serialu-pro-garri-pottera-318616",
+    "date": "2026-12-26T18:51:51+00:00"
+  },
+  {
+    "title": "в японії представили безкоштовну локальну ші модель з 8 6 млрд параметрів яка займає лише 5 5 гб",
+    "article": "https://mezha.ua/news/u-yaponiji-anonsuvali-kompaktnu-ai-model-llm-jp-4-2-8b-rozmirom-5-5-gb-318618",
+    "date": "2026-12-26T21:36:51+00:00"
   }
 ]
