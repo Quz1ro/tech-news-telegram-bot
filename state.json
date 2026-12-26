@@ -1,50 +1,5 @@
 [
   {
-    "title": "samsung і nvidia додадуть підтримку hdr10 gaming та hdr10 adaptive до хмарного ігрового сервісу geforce now",
-    "article": "https://mezha.ua/news/samsung-ta-nvidia-dodadut-pidtrimku-hdr10-gaming-v-geforce-now-318420",
-    "date": "2026-12-18T21:40:11+00:00"
-  },
-  {
-    "title": "нуар якого не вистачало великій анімації огляд мультфільму рей ганн ray gunn",
-    "article": "https://mezha.ua/reviews/oglyad-multfilmu-rey-gann-ray-gunn-318409",
-    "date": "2026-12-19T07:35:11+00:00"
-  },
-  {
-    "title": "на днях вышел skydive ии агент который рулит компом со скоростью мысли",
-    "article": "",
-    "date": "2026-12-19T07:45:08+00:00"
-  },
-  {
-    "title": "дмитро затулін devops ділиться досвідом використання pritunl для організації корпоративного vpn доступу до інфраструктури aws на практичному прикладі показує як розгорнути платформу через terraform налаштувати маршрутизацію між vpc split tunneling та інтеграцію із sso",
-    "article": "https://dou.ua/goto/kDyw",
-    "date": "2026-12-19T09:00:08+00:00"
-  },
-  {
-    "title": "олександр започаткує щотижневу рубрику embedded radar",
-    "article": "https://dou.ua/goto/3D9p",
-    "date": "2026-12-19T11:01:07+00:00"
-  },
-  {
-    "title": "техноновини apple готує 6 нових iphone пам ять може подешевшати chatgpt керує комп ютером",
-    "article": "https://mezha.ua/video/tehnonovini-318422",
-    "date": "2026-12-19T11:25:11+00:00"
-  },
-  {
-    "title": "на втором канале опубликовали способ получения подписки google ai ultra за 1.6",
-    "article": "",
-    "date": "2026-12-19T11:45:31+00:00"
-  },
-  {
-    "title": "українська diy консоль лілка отримала масштабне оновлення богдан свердлюк розповідає про браузерне середовище розробки lua застосунків нові api емулятор файловий менеджер та спрощений каталог застосунків",
-    "article": "https://dou.ua/goto/apEj",
-    "date": "2026-12-19T13:01:02+00:00"
-  },
-  {
-    "title": "gpt 6.3 astra допомогла відновити доступ до ноутбука заблокованого bitlocker після скидання bios",
-    "article": "https://mezha.ua/news/gpt-6-3-astra-vidnovila-dostup-do-noutbuka-zablokovanogo-bitlocker-318423",
-    "date": "2026-12-19T13:05:11+00:00"
-  },
-  {
     "title": "microsoft прискорює перехід на постквантове шифрування через загрозу атак за допомогою ші",
     "article": "https://mezha.ua/news/microsoft-priskorit-perehid-na-postkvantove-shifruvannya-cherez-shi-ataki-318426",
     "date": "2026-12-19T14:15:12+00:00"
@@ -988,5 +943,35 @@
     "title": "ai прискорює власний розвиток нові моделі квантові загрози та відкриття ai шумлять 11",
     "article": "https://dou.ua/lenta/articles/ai-tools-11",
     "date": "2026-12-25T13:00:07+02:00"
+  },
+  {
+    "title": "менше люті більше буденності огляд мультфільму angry birds у кіно 3 the angry birds movie 3",
+    "article": "https://mezha.ua/reviews/oglyad-multfilmu-angry-birds-u-kino-3-the-angry-birds-movie-3-318608",
+    "date": "2026-12-26T07:31:51+00:00"
+  },
+  {
+    "title": "openai дважды восстановит лимиты codex в честь рождества",
+    "article": "https://x.com/thsottiaux/status/2136595292728484104",
+    "date": "2026-12-26T07:59:30+00:00"
+  },
+  {
+    "title": "за медіаною в 2600 ховаються зарплати фахівців із різним досвідом і на різних посадах станіслав клевцов вирішив розібрав відкриті дані зарплатного опитування dou скільки отримують security інженери пентестери та керівники чому soc аналітики не потрапили до загальної статистики й наскільки впевнено можна говорити про зростання зарплат за пів року",
+    "article": "https://dou.ua/goto/ZNiL",
+    "date": "2026-12-26T08:00:05+00:00"
+  },
+  {
+    "title": "платные нейросети теперь бесплатно",
+    "article": "",
+    "date": "2026-12-26T10:26:19+00:00"
+  },
+  {
+    "title": "для android створили застосунок який запускає програми windows 11 arm без емуляції",
+    "article": "https://mezha.ua/news/dodatok-pocketnt-zabezpechuye-zapusk-program-windows-11-na-android-318611",
+    "date": "2026-12-26T12:46:51+00:00"
+  },
+  {
+    "title": "техноновини tesla без керма за 30 000 представлено violet phone та redmi note 18 pro max",
+    "article": "https://mezha.ua/video/tehnonovini-318613",
+    "date": "2026-12-26T13:11:51+00:00"
   }
 ]
