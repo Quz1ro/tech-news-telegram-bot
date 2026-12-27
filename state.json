@@ -1,25 +1,5 @@
 [
   {
-    "title": "як запустити нову сесію claude code у потрібному проєкті коли під рукою лише телефон",
-    "article": "https://dou.ua/goto/VZov",
-    "date": "2026-12-20T15:01:04+00:00"
-  },
-  {
-    "title": "openai заявила про розв язання ще однієї математичної задачі тисячоліття за допомогою ші",
-    "article": "https://mezha.ua/news/shi-openai-rozv-yazav-gipotezu-bercha-i-svinnerton-dayyera-318439",
-    "date": "2026-12-20T15:25:11+00:00"
-  },
-  {
-    "title": "викиди 130 нових газових електростанцій для дата центрів ші у сша можуть зрівнятися з усіма викидами канади за 2024 рік",
-    "article": "https://mezha.ua/news/u-ssha-pobuduyut-130-gazovih-elektrostanciy-dlya-ai-datacentriv-318440",
-    "date": "2026-12-20T17:10:11+00:00"
-  },
-  {
-    "title": "keychron попередила про шкідливе пз у файлах завантажених за офіційними посиланнями компанії",
-    "article": "https://mezha.ua/news/oficiyni-posilannya-keychron-dlya-zavantazhennya-program-buli-zlamani-318442",
-    "date": "2026-12-20T18:55:11+00:00"
-  },
-  {
     "title": "42 перевірених сайтів завантажують засоби відстеження навіть після відмови користувачів від cookie дослідження",
     "article": "https://mezha.ua/news/42-saytiv-zavantazhuyut-trekeri-navit-pislya-vidmovi-koristuvachiv-vid-cookie-318443",
     "date": "2026-12-20T21:10:11+00:00"
@@ -968,5 +948,20 @@
     "title": "нова політика playstation дозволяє sony використовувати особисті дані гравців для навчання ші без можливості відмови",
     "article": "https://mezha.ua/news/sony-vikoristovuvatime-dani-gravciv-playstation-dlya-navchannya-shi-318623",
     "date": "2026-12-27T14:14:48+00:00"
+  },
+  {
+    "title": "кібератаки ширяться азією в китаї постраждали платіжні системи а в японії державні ресурси",
+    "article": "https://mezha.ua/news/kiberataki-v-aziji-vrazili-platizhni-ustanovi-ta-derzhavni-bazi-danih-318624",
+    "date": "2026-12-27T15:39:48+00:00"
+  },
+  {
+    "title": "вслед за anthropic ограничивать возможности своих моделей начала и google",
+    "article": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+    "date": "2026-12-27T16:08:49+00:00"
+  },
+  {
+    "title": "sk hynix достроково розпочала масове виробництво пам яті hbm4e на тлі конкуренції із samsung",
+    "article": "https://mezha.ua/news/sk-hynix-dostrokovo-rozpochala-masove-virobnictvo-pam-yati-hbm4e-318625",
+    "date": "2026-12-27T16:59:48+00:00"
   }
 ]
