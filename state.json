@@ -1,20 +1,5 @@
 [
   {
-    "title": "команда dragonfly скоротила витрати пам яті на зберігання 16 байтових ascii ключів на 45",
-    "article": "https://dou.ua/goto/bw3s",
-    "date": "2026-12-20T10:01:04+00:00"
-  },
-  {
-    "title": "китайські вчені створили їстівну батарею локшину яка працює завдяки шлунковому соку та може живити кардіостимулятори",
-    "article": "https://mezha.ua/news/shanhayski-vcheni-stvorili-jistivnu-batareyu-lokshinu-b-noodle-318434",
-    "date": "2026-12-20T12:05:11+00:00"
-  },
-  {
-    "title": "konami повідомила про витік даних 2 24 млн облікових записів які зберігалися з 2003 року",
-    "article": "https://mezha.ua/news/konami-povidomila-pro-masshtabniy-vitik-danih-318436",
-    "date": "2026-12-20T13:00:11+00:00"
-  },
-  {
     "title": "як запустити нову сесію claude code у потрібному проєкті коли під рукою лише телефон",
     "article": "https://dou.ua/goto/VZov",
     "date": "2026-12-20T15:01:04+00:00"
@@ -958,5 +943,30 @@
     "title": "жуйка що втратила смак огляд фільму джуманджі велика втеча jumanji open world",
     "article": "https://mezha.ua/reviews/oglyad-filmu-dzhumandzhi-velika-vtecha-jumanji-open-world-318609",
     "date": "2026-12-27T07:31:51+00:00"
+  },
+  {
+    "title": "юрій андрійко full stack ai engineer у darly solutions продовжує збирати тіло для claude цього разу телефон порушив баланс робота тож стійкішу конструкцію вона проєктувала сама в cad і перевіряла падіннями в симуляторі mujoco щоправда одна з балок пройшла крізь мотор",
+    "article": "https://dou.ua/goto/xjYo",
+    "date": "2026-12-27T08:00:11+00:00"
+  },
+  {
+    "title": "openai похоже готовит gpt 6.3 sol и luna",
+    "article": "https://x.com/to_zix/status/2136942729632317524",
+    "date": "2026-12-27T09:46:31+00:00"
+  },
+  {
+    "title": "samsung display представить на ces 2027 oled панель для моніторів із частотою оновлення 1100 гц",
+    "article": "https://mezha.ua/news/samsung-display-anonsuvala-oled-panel-iz-chastotoyu-onovlennya-1100-gc-318620",
+    "date": "2026-12-27T12:46:51+00:00"
+  },
+  {
+    "title": "як передати телеметрію з дачі на відстань 16 км без мобільного зв язку та інтернету на місці автор під ніком flyman перевірив це за допомогою meshtastic",
+    "article": "https://dou.ua/goto/e0tV",
+    "date": "2026-12-27T13:01:07+00:00"
+  },
+  {
+    "title": "нова політика playstation дозволяє sony використовувати особисті дані гравців для навчання ші без можливості відмови",
+    "article": "https://mezha.ua/news/sony-vikoristovuvatime-dani-gravciv-playstation-dlya-navchannya-shi-318623",
+    "date": "2026-12-27T14:14:48+00:00"
   }
 ]
