@@ -1,10 +1,5 @@
 [
   {
-    "title": "вакансій для розробників поменшало на чверть а deftech зріс у 2 4 раза підсумки іт ринку 2026",
-    "article": "https://dou.ua/goto/zJnl",
-    "date": "2026-12-21T09:12:04+00:00"
-  },
-  {
     "title": "станіслав клевцов security engineering lead у creatio підготував огляд критичних вразливостей останніх тижнів у iis teamcity sql server та інших продуктах автор пояснює де можна обійти автентифікацію викрасти дані чи виконати код віддалено й розповідає про атаку на мін юст сша у якій використали одну з цих вразливостей подробиці на форумі dou",
     "article": "https://dou.ua/goto/cwIi",
     "date": "2026-12-21T13:00:08+00:00"
@@ -358,16 +353,6 @@
     "title": "святий грааль ракетобудування spacexsi впіймала starship та вперше в історії повернула всі ступені ракети",
     "article": "https://mezha.ua/news/spacexsi-vpiymala-starship-ta-povernula-vsi-chastini-orbitalnoji-raketi-318525",
     "date": "2026-12-22T22:30:12+00:00"
-  },
-  {
-    "title": "the next generation of game development",
-    "article": "https://openai.com/index/next-generation-game-development",
-    "date": "2026-12-21T05:44:00+00:00"
-  },
-  {
-    "title": "gpt ada helps physicists make progress on decades old problems",
-    "article": "https://openai.com/index/gpt-ada-physics",
-    "date": "2026-12-21T06:00:00+00:00"
   },
   {
     "title": "introducing openai voyager",
@@ -973,5 +958,45 @@
     "title": "у японії обрали словом року gyurareru так називають людей які втратили роботу через ші",
     "article": "https://mezha.ua/news/japan-s-word-of-the-year-318631",
     "date": "2026-12-28T00:50:55+00:00"
+  },
+  {
+    "title": "європейці та американці не довіряють ші й хочуть уповільнити його розвиток опитування",
+    "article": "https://mezha.ua/news/yevropeyci-ta-amerikanci-ne-doviryayut-shi-318632",
+    "date": "2026-12-28T07:10:55+00:00"
+  },
+  {
+    "title": "серіал гаррі поттер став найуспішнішим запуском hbo у британії із часів гри престолів",
+    "article": "https://mezha.ua/news/harry-potter-draws-2-7-million-uk-viewers-318629",
+    "date": "2026-12-28T07:50:55+00:00"
+  },
+  {
+    "title": "у claude виявили прихований модуль з ознаками шпигунського пз anthropic вже його вимкнула",
+    "article": "https://mezha.ua/news/anthropic-claude-spyware-318633",
+    "date": "2026-12-28T08:25:55+00:00"
+  },
+  {
+    "title": "сегодня завтра скорее всего выйдет grok 4.8",
+    "article": "",
+    "date": "2026-12-28T08:56:42+00:00"
+  },
+  {
+    "title": "netflix тихо видалив ші сцену із пригод кліффа бута яку висміяли за абсурдність",
+    "article": "https://mezha.ua/news/netflix-edits-cliff-booth-s-ai-scene-318630",
+    "date": "2026-12-28T09:05:56+00:00"
+  },
+  {
+    "title": "громадська організація spravdi та мінсоцполітики припиняють вести канали в telegram",
+    "article": "https://mezha.ua/news/ukrainian-organizations-and-media-leaving-telegram-318643",
+    "date": "2026-12-28T09:50:55+00:00"
+  },
+  {
+    "title": "увімкнення fp8 kv cache мало б допомогти заощадити пам ять але в одному з тестів warm rag продуктивність впала більш ніж удвічі лекс свірський розбирається чому так сталося аналізує cuda профілі перевіряє вплив розміру блоків на prefix caching і ділиться результатами експериментів на різних gpu а також пояснює що варто перевірити перед використанням fp8 у продакшені",
+    "article": "https://dou.ua/goto/rvDk",
+    "date": "2026-12-28T10:00:04+00:00"
+  },
+  {
+    "title": "google обмежила можливості gemini щоб ші не допомагав зламувати шифрування",
+    "article": "https://mezha.ua/news/google-gemini-cryptanalysis-318634",
+    "date": "2026-12-28T10:20:55+00:00"
   }
 ]
