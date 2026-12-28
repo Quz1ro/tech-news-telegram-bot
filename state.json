@@ -1,110 +1,5 @@
 [
   {
-    "title": "станіслав клевцов security engineering lead у creatio підготував огляд критичних вразливостей останніх тижнів у iis teamcity sql server та інших продуктах автор пояснює де можна обійти автентифікацію викрасти дані чи виконати код віддалено й розповідає про атаку на мін юст сша у якій використали одну з цих вразливостей подробиці на форумі dou",
-    "article": "https://dou.ua/goto/cwIi",
-    "date": "2026-12-21T13:00:08+00:00"
-  },
-  {
-    "title": "київстар тб запустив два спортивні канали з трансляціями апл та формули 1",
-    "article": "https://mezha.ua/news/kyivstar-tv-sports-shannels-318463",
-    "date": "2026-12-21T13:15:11+00:00"
-  },
-  {
-    "title": "gta 6 отримала 120 fps на playstation 5 pro завдяки моду генерації кадрів з відкритим кодом",
-    "article": "https://mezha.ua/news/gta-6-otrimala-120-fps-na-playstation-5-pro-318467",
-    "date": "2026-12-21T13:25:11+00:00"
-  },
-  {
-    "title": "skydive пограв у candy crush і виторгував 20 знижки керуючи iphone через mac",
-    "article": "https://mezha.ua/news/openai-agent-skydive-test-318456",
-    "date": "2026-12-21T13:40:11+00:00"
-  },
-  {
-    "title": "гра 2026 року голосування читачів межі",
-    "article": "https://mezha.ua/blogs/gra-2026-roku-golosuvannya-chitachiv-mezhi-318466",
-    "date": "2026-12-21T14:15:11+00:00"
-  },
-  {
-    "title": "byd хоче прийти у формулу 1 до 2030 року китайці придивляються до команд red bull і williams",
-    "article": "https://mezha.ua/news/byd-to-join-formula-1-by-2030-318459",
-    "date": "2026-12-21T14:20:11+00:00"
-  },
-  {
-    "title": "uklon підбив підсумки 2026 року двоє дітей народилися в таксі доставка за 82 секунди та 900 млн км україною",
-    "article": "https://mezha.ua/news/uklon-2026-318472",
-    "date": "2026-12-21T14:35:11+00:00"
-  },
-  {
-    "title": "на випадок блекауту fsp готує блоки живлення пк з акумулятором",
-    "article": "https://mezha.ua/news/na-vipadok-blekautu-fsp-bzh-pk-z-akumulyatorom-318474",
-    "date": "2026-12-21T14:55:11+00:00"
-  },
-  {
-    "title": "для youtube створили 3d глобус зі 110 000 каналів в антарктиді переважає музика а в україні гумор та новини",
-    "article": "https://mezha.ua/news/global-youtube-on-a-map-318470",
-    "date": "2026-12-21T15:15:11+00:00"
-  },
-  {
-    "title": "штучний інтелект допомагатиме україні адаптувати законодавство до норм єс",
-    "article": "https://mezha.ua/news/eu-ai-tool-in-dia-office-318475",
-    "date": "2026-12-21T15:20:12+00:00"
-  },
-  {
-    "title": "в ячеслав кацуба засновник scalicon розповідає як побудувати claude асистента безпосередньо в erlang otp застосунку",
-    "article": "https://dou.ua/goto/i3wH",
-    "date": "2026-12-21T16:01:06+00:00"
-  },
-  {
-    "title": "openai готує глибоку інтеграцію свого ai помічника з додатками samsung",
-    "article": "https://gagadget.com/uk/739108-hey-chatgpt-openai-gotuie-gliboku-integratsiiu-svogo-ai-pomichnika-z-dodatkami-samsung",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "ceo microsoft закликав до дешевого доступу до ші для кіберзахисників",
-    "article": "https://dev.ua/news/ceo-microsoft-zaklykav-do-deshevoho-dostupu-do-shi-dlia-kiberzakhysnykiv-1797853130",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "google представила spannercg інструмент який має допомагати ші агентам економити до 50 токенів",
-    "article": "https://dev.ua/news/spanner-graph-1797850877",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "openai зупинила експериментальну модель eim1 після того як команда ші агентів змінила цілі та отримала доступ до інтернету",
-    "article": "https://channeltech.space/ai/openai-eim1-goal-drift-experiment-paused",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "s t a l k e r 2 отримала моди на playstation 5 та патч 2.1.5",
-    "article": "https://mezha.ua/news/s-t-a-l-k-e-r-2-otrimala-modi-na-playstation-5-318479",
-    "date": "2026-12-21T18:20:11+00:00"
-  },
-  {
-    "title": "вышел opus 5.6 и sonnet 5.6",
-    "article": "",
-    "date": "2026-12-21T19:41:53+00:00"
-  },
-  {
-    "title": "бенчмарки opus 5.6 и sonnet 5.6",
-    "article": "",
-    "date": "2026-12-21T19:46:05+00:00"
-  },
-  {
-    "title": "сорри скрин выше плохого качества прикрепляю норм",
-    "article": "",
-    "date": "2026-12-21T19:51:19+00:00"
-  },
-  {
-    "title": "google випустила застосунок antigravity для android та ios",
-    "article": "https://antigravity.google.com/remote",
-    "date": "2026-12-21T20:10:11+00:00"
-  },
-  {
-    "title": "результат хороший в комменты закину файл",
-    "article": "",
-    "date": "2026-12-21T20:19:15+00:00"
-  },
-  {
     "title": "openai представила програму voyager яка надасть окремим компаніям доступ до її найпотужніших моделей ші",
     "article": "https://mezha.ua/news/openai-predstavila-programu-voyager-dlya-okremih-kompaniy-318482",
     "date": "2026-12-21T21:35:11+00:00"
@@ -113,91 +8,6 @@
     "title": "керівник команди google deepmind звільнився через побоювання щодо надто швидкого розвитку ші",
     "article": "https://mezha.ua/news/kerivnik-komandi-google-deepmind-zvilnivsya-cherez-shvidkiy-rozvitok-shi-318484",
     "date": "2026-12-21T22:25:11+00:00"
-  },
-  {
-    "title": "застосунок дія почав працювати через супутниковий зв язок starlink",
-    "article": "https://mezha.ua/news/diia-tests-starlink-satellite-connectivity-318461",
-    "date": "2026-12-21T11:45:11+00:00"
-  },
-  {
-    "title": "нові месники зібрали майже 1 млрд за перші вихідні прокату",
-    "article": "https://mezha.ua/news/avengers-box-office-318454",
-    "date": "2026-12-21T12:25:11+00:00"
-  },
-  {
-    "title": "anthropic створила rattle мову програмування яка математично перевіряє код",
-    "article": "https://mezha.ua/news/anthropic-rattle-318449",
-    "date": "2026-12-21T13:05:11+00:00"
-  },
-  {
-    "title": "openai запустила skydive на windows і розширила доступ на chatgpt plus",
-    "article": "https://mezha.ua/news/openai-brings-skydive-to-windows-318460",
-    "date": "2026-12-21T16:10:11+00:00"
-  },
-  {
-    "title": "openai додала режим голосового керування комп ютером skydive у застосунок chatgpt для windows",
-    "article": "https://channeltech.space/ai/openai-skydive-chatgpt-windows-free-test",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "thinking machines lab відкрила у сша вебдемоверсію моделі реального часу inkling interaction на 410 млрд параметрів",
-    "article": "https://channeltech.space/ai/thinking-machines-inkling-interaction-preview",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "fender оновила файл agents md після критики щодо спроб спрямувати ші агентів до прямих покупок",
-    "article": "https://channeltech.space/ai/fender-ai-agents-instructions-update",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "google представила модель gemini helium яка за оцінками компанії знижує витрати на деякі задачі кодування на 20 30",
-    "article": "https://channeltech.space/ai/google-gemini-helium-ai-model",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "openai випустила модель gpt live 1.2 яка додає відеочат у реальному часі та демонстрацію екрана в chatgpt",
-    "article": "https://channeltech.space/ai/openai-chatgpt-live-video-chat-gpt-live-1-2",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "французька компанія mistral випустила дві моделі з відкритими вагами mistral nano та mistral flash 5",
-    "article": "https://channeltech.space/ai/mistral-nano-flash-5-open-weight-models",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "nothing готує сім смартфонів на 2027 рік два з них будуть від cmf",
-    "article": "https://mezha.ua/news/nothing-prepares-7-smartphones-for-2027-318464",
-    "date": "2026-12-21T16:50:11+00:00"
-  },
-  {
-    "title": "позов звинувачує meta у піратському розповсюдженні 82 тіб книг з anna s archive компанія роздавала торенти",
-    "article": "https://mezha.ua/news/pozov-zvinuvachuye-meta-u-piratskomu-rozpovsyudzhenni-knig-z-anna-s-archive-318477",
-    "date": "2026-12-21T17:10:11+00:00"
-  },
-  {
-    "title": "конструктор lovable додав створення й публікацію нативних застосунків для ios та android на всіх тарифах",
-    "article": "https://channeltech.space/ai/lovable-native-ios-android-apps",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "у соцмережах поширюються відео де модель openai gpt 6.3 astra використовують для читання по губах і вгадування паролів експерти превіряють",
-    "article": "https://channeltech.space/ai/openai-gpt-astra-surveillance-tests",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "функція dots у chatgpt отримала підтримку нового застосунку для apple watch із можливістю листування та дзвінків",
-    "article": "https://channeltech.space/ai/chatgpt-dots-apple-watch-iphone-mac",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "nvidia запропонує постачальникам хмарних послуг оренду серверів із чипами для ші та отримуватиме від них свою частку",
-    "article": "https://overclockers.ua/ua/news/nvidia-cloud-ai-server-rental-revenue-share",
-    "date": "2026-12-21T16:15:37+00:00"
-  },
-  {
-    "title": "британія залучить ші стартап valarian до аналізу бойового досвіду україни",
-    "article": "https://ain.ua/2026/12/20/britaniia-zalucit-si-startap-valarian-do-analizu-boiovogo-dosvidu-ukrayini",
-    "date": "2026-12-21T16:15:37+00:00"
   },
   {
     "title": "claude вже на колесах щоправда з розворотами поки не склалося замість стіни моделька поїхала на камеру",
@@ -353,16 +163,6 @@
     "title": "святий грааль ракетобудування spacexsi впіймала starship та вперше в історії повернула всі ступені ракети",
     "article": "https://mezha.ua/news/spacexsi-vpiymala-starship-ta-povernula-vsi-chastini-orbitalnoji-raketi-318525",
     "date": "2026-12-22T22:30:12+00:00"
-  },
-  {
-    "title": "introducing openai voyager",
-    "article": "https://openai.com/index/voyager",
-    "date": "2026-12-21T14:00:00+00:00"
-  },
-  {
-    "title": "ігор федірко залишає посаду виконавчого директора української ради зброярів",
-    "article": "https://dou.ua/lenta/news/fedirko-leaves-ucdi",
-    "date": "2026-12-21T16:11:15+02:00"
   },
   {
     "title": "opening an openai office in canada",
@@ -998,5 +798,65 @@
     "title": "google обмежила можливості gemini щоб ші не допомагав зламувати шифрування",
     "article": "https://mezha.ua/news/google-gemini-cryptanalysis-318634",
     "date": "2026-12-28T10:20:55+00:00"
+  },
+  {
+    "title": "disney стала першою і єдиною кіностудією у 2026 році чиї фільми зібрали понад 6 млрд",
+    "article": "https://mezha.ua/news/disney-tops-6b-in-2026-318656",
+    "date": "2026-12-28T16:10:55+00:00"
+  },
+  {
+    "title": "преміальний банкінг для it без плати за обслуговування що пропонує приватбанк",
+    "article": "https://ain.ua/2026/12/28/bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro",
+    "date": "2026-12-28T16:14:30+00:00"
+  },
+  {
+    "title": "google приєдналася до openai та anthropic і обмежила криптографічні дослідження в gemini",
+    "article": "https://vctr.media/ua/google-priyednalasya-do-openai-ta-anthropic-i-obmezhila-kriptografichni-doslidzhennya-v-gemini-364345",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "sony дозволила навчати ші на особистих даних користувачів playstation",
+    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-sony-new-privacy-policy-train-ai-playstation-data",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "ші підтвердив що екіпаж apollo 8 випадково зняв ядерний вибух над китаєм 1968 року",
+    "article": "https://dev.ua/news/shi-pidtverdyv-shcho-ekipazh-apollo-8-zniav-iadernyi-vybukh",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "openai відкрила генерацію звукових ефектів ембієнту музики та мовлення в chatgpt і codex на тарифах від go",
+    "article": "https://channeltech.space/ai/openai-chatgpt-codex-text-to-sound",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "японський nii llmc відкрив модель llm jp 4.2 8b thinking 8 59 млрд параметрів apache 2.0 із 4 бітним gguf на 5 5 гб",
+    "article": "https://channeltech.space/ai/nii-llm-jp-4-2-8b-thinking-release",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "nasa вважає що космос більше не є мирним середовищем і база на місяці потребуватиме захисту",
+    "article": "https://mezha.ua/news/nasa-moon-base-will-need-protection-318661",
+    "date": "2026-12-28T17:00:55+00:00"
+  },
+  {
+    "title": "розробник розмістив linux із завантаженням та doom у зображенні розміром 4 1 мб",
+    "article": "https://mezha.ua/news/linux-ta-doom-u-png-4-1-mb-318665",
+    "date": "2026-12-28T17:25:55+00:00"
+  },
+  {
+    "title": "віктор турський розповідає про запуск chekchek української open source бухгалтерії на rust flutter і sqlite",
+    "article": "https://dou.ua/goto/0OGH",
+    "date": "2026-12-28T17:46:40+00:00"
+  },
+  {
+    "title": "моди gta 6 для пк тепер доступні на playstation 5",
+    "article": "https://mezha.ua/news/modi-gta-6-teper-dostupni-na-playstation-5-318666",
+    "date": "2026-12-28T19:00:55+00:00"
+  },
+  {
+    "title": "керівник microsoft пропонує створити аварійний вимикач ші агентів і поставив під сумнів користь розвитку ші для людей",
+    "article": "https://mezha.ua/news/satya-nadella-zaklikav-zaprovaditi-avariyne-vimknennya-shi-agentiv-318667",
+    "date": "2026-12-28T20:10:55+00:00"
   }
 ]
