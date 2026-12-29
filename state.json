@@ -1,90 +1,5 @@
 [
   {
-    "title": "розробники нам бракує ще 1 844 анкет дуже розраховуємо на вас",
-    "article": "https://dou.ua/goto/jX2A",
-    "date": "2026-12-22T12:00:08+00:00"
-  },
-  {
-    "title": "anthropic представила rattle дослідницьку мову програмування яка поєднує rust подібний синтаксис із формальною верифікацією",
-    "article": "https://dou.ua/goto/TLfx",
-    "date": "2026-12-22T13:01:04+00:00"
-  },
-  {
-    "title": "у xbox стався масштабний збій гравці не можуть увійти в акаунти та запускати ігри",
-    "article": "https://mezha.ua/news/xbox-another-major-outage-318509",
-    "date": "2026-12-22T13:50:12+00:00"
-  },
-  {
-    "title": "залужний подав до суду на дурова та три компанії пов язані із telegram",
-    "article": "https://mezha.ua/news/zaluzhnyi-sues-telegram-founder-318511",
-    "date": "2026-12-22T13:55:11+00:00"
-  },
-  {
-    "title": "nasa показало останні фото mars odyssey після завершення 25 річної місії",
-    "article": "https://mezha.ua/news/nasa-mars-odyssey-photos-318498",
-    "date": "2026-12-22T14:00:12+00:00"
-  },
-  {
-    "title": "windows 11 працює на playstation 5 без емуляції завдяки проєкту pswloader",
-    "article": "https://mezha.ua/news/windows-11-pracyuye-na-playstation-5-bez-emulyaciji-318483",
-    "date": "2026-12-22T14:25:11+00:00"
-  },
-  {
-    "title": "велике зло піднімається з глибини вийшов трейлер легенда про зельду the legend of zelda",
-    "article": "https://mezha.ua/news/first-official-trailer-of-the-legend-of-zelda-movie-318513",
-    "date": "2026-12-22T14:45:12+00:00"
-  },
-  {
-    "title": "spotify навчить плейлисти оновлюватися самостійно користувачі зможуть задавати власні правила",
-    "article": "https://mezha.ua/news/spotify-action-feature-to-organise-playlists-318507",
-    "date": "2026-12-22T15:25:11+00:00"
-  },
-  {
-    "title": "hulu показала перші кадри перезапуску втечі з в язниці prison break серіал вийде влітку 2027 року",
-    "article": "https://mezha.ua/news/first-look-at-new-prison-break-series-318504",
-    "date": "2026-12-22T16:00:11+00:00"
-  },
-  {
-    "title": "порт gta 6 на пк vodka 0.9.0 отримав стабільну версію з плавнішим геймплеєм та покращеною графікою",
-    "article": "https://mezha.ua/news/gta-6-na-pk-vodka-0-9-0-318517",
-    "date": "2026-12-22T16:10:12+00:00"
-  },
-  {
-    "title": "chatgpt за 20 хвилин відтворив гру над якою інді розробник працював 5 років тепер чоловік залишає геймдев",
-    "article": "https://mezha.ua/news/chatgpt-clones-indie-game-in-30-minutes-318515",
-    "date": "2026-12-22T16:40:11+00:00"
-  },
-  {
-    "title": "богдан написав на zig парсер mavlink програму яка розбирає повідомлення від дрона потім запустив її в браузері й додав візуалізацію щоб за обробкою даних можна було спостерігати наживо",
-    "article": "https://dou.ua/goto/FPew",
-    "date": "2026-12-22T17:00:08+00:00"
-  },
-  {
-    "title": "jolla представила smartpad зі змінним e ink екраном замість задньої кришки",
-    "article": "https://mezha.ua/news/jolla-e-ink-smartpad-318496",
-    "date": "2026-12-22T12:05:11+00:00"
-  },
-  {
-    "title": "фільми та серіали 2026 року голосування читачів межі",
-    "article": "https://mezha.ua/blogs/filmi-ta-seriali-2026-roku-golosuvannya-chitachiv-mezhi-318503",
-    "date": "2026-12-22T12:20:11+00:00"
-  },
-  {
-    "title": "proton запустила приватний ші перекладач на 75 мов із підтримкою української",
-    "article": "https://mezha.ua/news/proton-private-ai-translator-318499",
-    "date": "2026-12-22T12:45:11+00:00"
-  },
-  {
-    "title": "uklon розробила навігатор який допоможе водіям орієнтуватися без gps",
-    "article": "https://mezha.ua/news/uklon-own-navigation-service-318506",
-    "date": "2026-12-22T13:05:11+00:00"
-  },
-  {
-    "title": "the browser company закрила arc на macos та windows браузер більше не працює",
-    "article": "https://mezha.ua/news/arc-browser-is-officially-dead-318497",
-    "date": "2026-12-22T13:25:11+00:00"
-  },
-  {
     "title": "xiaomi представила redmi note 18 pro max з батареєю 10 080 ма год та процесором dimensity 7550 ultra",
     "article": "https://mezha.ua/news/xiaomi-redmi-note-18-pro-max-318521",
     "date": "2026-12-22T19:05:11+00:00"
@@ -108,31 +23,6 @@
     "title": "святий грааль ракетобудування spacexsi впіймала starship та вперше в історії повернула всі ступені ракети",
     "article": "https://mezha.ua/news/spacexsi-vpiymala-starship-ta-povernula-vsi-chastini-orbitalnoji-raketi-318525",
     "date": "2026-12-22T22:30:12+00:00"
-  },
-  {
-    "title": "українська балістична ракета fp 7 вперше успішно уразила російську військову ціль",
-    "article": "https://dou.ua/lenta/news/ukrainian-ballistics-took-off",
-    "date": "2026-12-22T13:48:16+02:00"
-  },
-  {
-    "title": "an update on openai s approach to safety cases",
-    "article": "https://openai.com/index/openai-safety-cases-update",
-    "date": "2026-12-22T12:00:00+00:00"
-  },
-  {
-    "title": "в українській команді nortal близько 30 айтівців втратили роботу у чому причина",
-    "article": "https://dou.ua/lenta/news/nortal-layoffs",
-    "date": "2026-12-22T14:30:06+02:00"
-  },
-  {
-    "title": "front end покинув чарт як змінився топ вакансій за 10 років динамічна інфографіка",
-    "article": "https://dou.ua/lenta/news/top-vacancies-2016-2026",
-    "date": "2026-12-22T16:51:44+02:00"
-  },
-  {
-    "title": "the new chatgpt for financial services gets smarter with gpt 6.3 astra",
-    "article": "https://openai.com/index/chatgpt-financial-services-updates",
-    "date": "2026-12-22T19:00:00+00:00"
   },
   {
     "title": "помер клінт іствуд легенда вестернів зірка брудного гаррі та чотириразовий лауреат оскара",
@@ -893,5 +783,65 @@
     "title": "spotify нарешті додає повноцінну двофакторну автентифікацію для звичайних користувачів",
     "article": "https://mezha.ua/news/spotify-2fa-update-318680",
     "date": "2026-12-29T10:07:44+00:00"
+  },
+  {
+    "title": "почніть 2027 й із сертифіката claude від anthropic",
+    "article": "https://app.telepost.me/api/bot-cdn/uploads/file/AgACAgIAAyEGAASRBUnOAAED4ZJrMnE8tFAeDhmBjS7FzBEdo7VkxQACailrG4ggmEnYb-OSQ2o44wEAAwIAA3kAAz0E/image.jpg",
+    "date": "2026-12-29T10:15:03+00:00"
+  },
+  {
+    "title": "єлисей горьков перевірив як claude code реалізує нічний режим гри за трьома тз двома у форматі gherkin та одним у вигляді списку",
+    "article": "https://dou.ua/goto/ws7A",
+    "date": "2026-12-29T12:02:01+00:00"
+  },
+  {
+    "title": "last call для розробників",
+    "article": "https://dou.ua/goto/uavE",
+    "date": "2026-12-29T13:00:01+00:00"
+  },
+  {
+    "title": "маркіян галабут пояснює чому написав власний рушій замість powersync і як він синхронізує sqlite з postgresql",
+    "article": "https://dou.ua/goto/5l2W",
+    "date": "2026-12-29T14:02:01+00:00"
+  },
+  {
+    "title": "dou це в першу чергу люди і цього року ми вирішили відзначити найактивніших тож зустрічайте наш перший рейтинг спільноти доузаври 2026",
+    "article": "https://dou.ua/douzavry",
+    "date": "2026-12-29T15:20:01+00:00"
+  },
+  {
+    "title": "поки в tinder шукають роботу linkedin перетворюється на сервіс знайомств",
+    "article": "https://mezha.ua/news/linkedin-is-tinder-now-318691",
+    "date": "2026-12-29T16:12:44+00:00"
+  },
+  {
+    "title": "грант замість інвестицій як айтівцям залучити до 2 5 млн грн на бізнес",
+    "article": "https://ain.ua/2026/12/28/grant-zamist-investicii-iak-aitivciam-otrimati-do-25-mln-grn-na-masstabuvannia-biznesu",
+    "date": "2026-12-29T16:26:31+00:00"
+  },
+  {
+    "title": "бюджетніший iphone 18e отримає кнопку camera control",
+    "article": "https://mezha.ua/news/iphone-18e-to-receive-camera-control-button-318709",
+    "date": "2026-12-29T16:37:44+00:00"
+  },
+  {
+    "title": "ші компанія mistral повідомила про витік даних користувачів закликають змінити паролі",
+    "article": "https://mezha.ua/news/mistral-discloses-data-breach-318702",
+    "date": "2026-12-29T16:52:44+00:00"
+  },
+  {
+    "title": "нікіта солонко порівняв ftlc gcc і clang на sqlite stockfish і rocksdb він перевірив швидкість компіляції та продуктивність зібраних програм зіставив результати із заявами розробників ftlc і розібрав баг оптимізатора на рівні асемблера",
+    "article": "https://dou.ua/goto/pdL7",
+    "date": "2026-12-29T17:02:02+00:00"
+  },
+  {
+    "title": "сша розширили розслідування щодо дверних ручок tesla на 3 7 млн автомобілів",
+    "article": "https://mezha.ua/news/nthsa-expands-hidden-door-handles-probe-to-3-7-mil-cars-318705",
+    "date": "2026-12-29T17:32:44+00:00"
+  },
+  {
+    "title": "100 000 та відпочинок ірландський картель підкупив співробітника nvidia в обмін на постачання чипів ші",
+    "article": "https://mezha.ua/news/kartel-pidkupiv-spivrobitnika-nvidia-318712",
+    "date": "2026-12-29T18:07:44+00:00"
   }
 ]
