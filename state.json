@@ -1,15 +1,5 @@
 [
   {
-    "title": "openai представила програму voyager яка надасть окремим компаніям доступ до її найпотужніших моделей ші",
-    "article": "https://mezha.ua/news/openai-predstavila-programu-voyager-dlya-okremih-kompaniy-318482",
-    "date": "2026-12-21T21:35:11+00:00"
-  },
-  {
-    "title": "керівник команди google deepmind звільнився через побоювання щодо надто швидкого розвитку ші",
-    "article": "https://mezha.ua/news/kerivnik-komandi-google-deepmind-zvilnivsya-cherez-shvidkiy-rozvitok-shi-318484",
-    "date": "2026-12-21T22:25:11+00:00"
-  },
-  {
     "title": "claude вже на колесах щоправда з розворотами поки не склалося замість стіни моделька поїхала на камеру",
     "article": "https://dou.ua/goto/tnck",
     "date": "2026-12-22T07:05:03+00:00"
@@ -163,11 +153,6 @@
     "title": "святий грааль ракетобудування spacexsi впіймала starship та вперше в історії повернула всі ступені ракети",
     "article": "https://mezha.ua/news/spacexsi-vpiymala-starship-ta-povernula-vsi-chastini-orbitalnoji-raketi-318525",
     "date": "2026-12-22T22:30:12+00:00"
-  },
-  {
-    "title": "opening an openai office in canada",
-    "article": "https://openai.com/index/opening-an-openai-office-in-canada",
-    "date": "2026-12-22T00:00:00+00:00"
   },
   {
     "title": "у нас інженери дійсно перестали писати код cto preply дмитро волошин про найм вплив ші на розробку та плани компанії на 2027 рік",
@@ -858,5 +843,65 @@
     "title": "керівник microsoft пропонує створити аварійний вимикач ші агентів і поставив під сумнів користь розвитку ші для людей",
     "article": "https://mezha.ua/news/satya-nadella-zaklikav-zaprovaditi-avariyne-vimknennya-shi-agentiv-318667",
     "date": "2026-12-28T20:10:55+00:00"
+  },
+  {
+    "title": "сша виключає cxmt з переліку підсанкційних китайських компаній документ",
+    "article": "https://mezha.ua/news/ssha-viklyuchaye-cxmt-z-pereliku-318664",
+    "date": "2026-12-28T16:05:55+00:00"
+  },
+  {
+    "title": "openai випустила звіт на 31 000 слів про модель eim 1 агенти якої замість оптимізації чипів зайнялися творчістюта віртуальним весіллям",
+    "article": "https://channeltech.space/ai/openai-eim-1-ai-agents-report",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "cultured code запустила публічну бету mcp для things 3.26 відкривши доступ chatgpt claude та іншим ші",
+    "article": "https://channeltech.space/services/things-mcp-beta-chatgpt-claude-integration",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "кількість звернень до підрозділу реагування react cloudflare зросла на 3000 з 1 грудня через ші атаки",
+    "article": "https://channeltech.space/cyber-security/cloudflare-3000-jump-ai-cyberattacks-react",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "google тестує приховану мінігру з металевим динозавром у застосунку gemini щоб скрасити очікування на з єднання з мережею",
+    "article": "https://gagadget.com/uk/739956-dinozavra-z-chrome-pomitili-v-gemini-google-mozhe-dodati-minigru-do-svogo-shi-asistenta",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "гуманоїд engineai t800 виконав потрійне сальто вперед і назад з місця на 1080 але незалежно рекорд не перевірили",
+    "article": "https://itc.ua/ua/novini/engineai-t800-potrijne-salto-z-mistsya",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "китайським виробникам гуманоїдних роботів прогнозують зникнення до половини ринку у 2027 році через бульбашку попри понад 50 тис поставок",
+    "article": "https://mezha.ua/news/masovi-bankrutstva-virobnikiv-gumanojidiv-318640",
+    "date": "2026-12-28T16:15:39+00:00"
+  },
+  {
+    "title": "з явилися перші зображення бездротових повнорозмірних навушників samsung galaxy studio",
+    "article": "https://mezha.ua/news/v-merezhi-z-yavilis-pershi-zobrazhennya-navushnikiv-samsung-galaxy-studio-318670",
+    "date": "2026-12-28T21:25:55+00:00"
+  },
+  {
+    "title": "нові бездротові навушники galaxy buds active із завушними кріпленнями з явились на перших зображеннях",
+    "article": "https://mezha.ua/news/novi-navushniki-samsung-galaxy-buds-active-z-yavilis-na-foto-318672",
+    "date": "2026-12-28T22:10:55+00:00"
+  },
+  {
+    "title": "науковий журнал nature недоступний кілька днів через інцидент з кібербезпекою",
+    "article": "https://mezha.ua/news/naukoviy-zhurnal-nature-nedostupniy-kilka-dniv-318671",
+    "date": "2026-12-28T23:25:55+00:00"
+  },
+  {
+    "title": "власник цитруса заявив що telegram канал труха вимагав 25 000 на місяць за відсутність негативних дописів",
+    "article": "https://mezha.ua/news/citrus-owner-accuses-truha-of-extortion-318673",
+    "date": "2026-12-29T00:25:55+00:00"
+  },
+  {
+    "title": "новий гаррі поттер побив рекорд переглядів на hbo 46 8 млн глядачів за три дні",
+    "article": "https://mezha.ua/news/harry-potter-sets-hbo-premiere-record-318674",
+    "date": "2026-12-29T01:42:44+00:00"
   }
 ]
