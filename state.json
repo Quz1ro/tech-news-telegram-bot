@@ -1,30 +1,5 @@
 [
   {
-    "title": "xiaomi представила redmi note 18 pro max з батареєю 10 080 ма год та процесором dimensity 7550 ultra",
-    "article": "https://mezha.ua/news/xiaomi-redmi-note-18-pro-max-318521",
-    "date": "2026-12-22T19:05:11+00:00"
-  },
-  {
-    "title": "у фільмі майкл непомітно змінили 20 сцен за допомогою ші щоб уникнути перезйомок",
-    "article": "https://mezha.ua/news/ai-dubbing-changed-michael-s-dialogue-318522",
-    "date": "2026-12-22T19:05:14+00:00"
-  },
-  {
-    "title": "у німеччині викрили підлітка який за допомогою ші створив даркнет платформу для продажу наркотиків",
-    "article": "https://mezha.ua/news/pidlitok-stvoriv-za-dopomogoyu-shi-darknet-platformu-dlya-torgivli-narkotikami-318523",
-    "date": "2026-12-22T20:55:12+00:00"
-  },
-  {
-    "title": "серія galaxy s27 може отримати можливість запису підводного відео у форматі 4k",
-    "article": "https://mezha.ua/news/seriya-galaxy-s27-mozhe-otrimati-pidtrimku-pidvodnoji-videozyomki-u-4k-318524",
-    "date": "2026-12-22T21:45:12+00:00"
-  },
-  {
-    "title": "святий грааль ракетобудування spacexsi впіймала starship та вперше в історії повернула всі ступені ракети",
-    "article": "https://mezha.ua/news/spacexsi-vpiymala-starship-ta-povernula-vsi-chastini-orbitalnoji-raketi-318525",
-    "date": "2026-12-22T22:30:12+00:00"
-  },
-  {
     "title": "помер клінт іствуд легенда вестернів зірка брудного гаррі та чотириразовий лауреат оскара",
     "article": "https://mezha.ua/news/clint-eastwood-passed-away-318527",
     "date": "2026-12-23T07:05:12+00:00"
@@ -368,16 +343,6 @@
     "title": "openai додала генерацію звуків у chatgpt і codex для користувачів платних тарифів",
     "article": "https://mezha.ua/news/openai-dodala-u-chatgpt-ta-codex-funkciyu-generaciji-zvukiv-318597",
     "date": "2026-12-24T22:10:12+00:00"
-  },
-  {
-    "title": "animating worlds",
-    "article": "https://openai.com/index/animating-worlds",
-    "date": "2026-12-23T00:00:00+00:00"
-  },
-  {
-    "title": "a sonnet for another machine",
-    "article": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-    "date": "2026-12-23T00:00:00+00:00"
   },
   {
     "title": "майже 3000 джуніорів в іт та оборонці хто найбільше наймав у 2026 і які ролі найпопулярніші",
@@ -843,5 +808,65 @@
     "title": "100 000 та відпочинок ірландський картель підкупив співробітника nvidia в обмін на постачання чипів ші",
     "article": "https://mezha.ua/news/kartel-pidkupiv-spivrobitnika-nvidia-318712",
     "date": "2026-12-29T18:07:44+00:00"
+  },
+  {
+    "title": "даруємо шанс виграти вихідні біля засніженого лісу за донат та розігруємо сертифікат на дві доби в уліс віняви неподалік львова",
+    "article": "https://ulis.ua/vinyavy",
+    "date": "2026-12-29T11:00:04+00:00"
+  },
+  {
+    "title": "норвегія встановила рекорд продажів нових автомобілів 98 із них електричні",
+    "article": "https://mezha.ua/news/ev-zahopili-avtorinok-norvegiji-318689",
+    "date": "2026-12-29T13:22:44+00:00"
+  },
+  {
+    "title": "північнокорейські хакери за 2026 рік викрали віртуальних активів майже на 7 млрд",
+    "article": "https://mezha.ua/news/north-korea-stole-almost-7bn-usd-in-2026-318694",
+    "date": "2026-12-29T13:57:45+00:00"
+  },
+  {
+    "title": "новий та цікавий бізнес кежуал огляд ноутбука asus expertbook a7",
+    "article": "https://mezha.ua/reviews/asus-expertbook-a7-a7406cma-318573",
+    "date": "2026-12-29T14:02:44+00:00"
+  },
+  {
+    "title": "китайська moore threads створила конкурента dlss та представила відеокарту з 96 гб пам яті для ігор",
+    "article": "https://mezha.ua/news/moore-threads-mtt-s180-mtagr-dlss-318698",
+    "date": "2026-12-29T14:27:44+00:00"
+  },
+  {
+    "title": "hdrezka втратила 83 органічного трафіку за два роки а київстар тб збільшив його більш ніж утричі",
+    "article": "https://mezha.ua/news/piratski-onlayn-kinoteatri-vtrachayut-trafik-318697",
+    "date": "2026-12-29T14:37:45+00:00"
+  },
+  {
+    "title": "google готує офлайн режим для чатів з gemini",
+    "article": "https://mezha.ua/news/google-tests-offline-gemini-chats-318700",
+    "date": "2026-12-29T15:02:44+00:00"
+  },
+  {
+    "title": "rtx 5090 за 12 000 південна корея стає хабом для контрабанди відеокарт nvidia в китай",
+    "article": "https://mezha.ua/news/rtx-5090-za-12-000-pivdenna-koreya-staye-habom-kontrabandi-videokart-nvidia-v-kitay-318707",
+    "date": "2026-12-29T15:37:44+00:00"
+  },
+  {
+    "title": "два студенти отримали 100 000 від spacex зламавши starlink не торкаючись його",
+    "article": "https://mezha.ua/news/students-broke-into-starlink-without-touching-it-318699",
+    "date": "2026-12-29T15:37:47+00:00"
+  },
+  {
+    "title": "google повідомила про викрадення коду двох моделей gemini 4 внаслідок хакерської атаки",
+    "article": "https://mezha.ua/news/google-zayavila-pro-vikradennya-kodu-gemini-4-hydrogen-ta-gemini-4-carbon-318713",
+    "date": "2026-12-29T19:32:44+00:00"
+  },
+  {
+    "title": "маск альтман амодей цукерберг та пічаї дадуть свідчення у конгресі сша щодо безпеки ші",
+    "article": "https://mezha.ua/news/kongres-ssha-viklikav-kerivnikiv-p-yati-shi-kompaniy-na-sluhannya-shchodo-bezpeki-shi-318716",
+    "date": "2026-12-29T20:42:45+00:00"
+  },
+  {
+    "title": "asus рекомендує припинити використання 239 моделей старих ноутбуків через вразливість драйвера тачпада",
+    "article": "https://mezha.ua/news/asus-zaklikala-ne-koristuvatisya-239-noutbukami-cherez-vrazlivist-tachpada-318717",
+    "date": "2026-12-29T22:04:56+00:00"
   }
 ]
