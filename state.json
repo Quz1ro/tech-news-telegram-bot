@@ -1,128 +1,8 @@
 [
   {
-    "title": "lpddr5 у формфакторі sodimm longsys випустила модулі пам яті lpdimm",
-    "article": "https://mezha.ua/news/lpddr5-u-formi-sodimm-longsys-lpdimm-318553",
-    "date": "2026-12-23T15:05:12+00:00"
-  },
-  {
-    "title": "представлено violet phone смартфон за 99 який пропонує навайбкодити власну ос та застосунки",
-    "article": "https://mezha.ua/news/violet-phone-318549",
-    "date": "2026-12-23T15:25:12+00:00"
-  },
-  {
-    "title": "400 роботів навчатимуться один в одного figure ai відкрила дослідницький центр the loop",
-    "article": "https://mezha.ua/news/figure-ai-the-loop-facility-318551",
-    "date": "2026-12-23T16:05:12+00:00"
-  },
-  {
-    "title": "вчений з гарварду виявив критичні помилки в біологічних гіпотезах ші claude",
-    "article": "https://overclockers.ua/ua/news/harvard-scientist-claude-ai-biology-errors",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "компанія superhuman погодилася виплатити до 3 5 млн за позовом авторів чиї імена ші функція expert review використовувала без дозволу",
-    "article": "https://dou.ua/lenta/news/superhuman-expert-review-settlement",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "anthropic опублікувала гайд із роботи з claude opus 5.6 порадивши обмежувати перевірки та задавати чіткі критерії для економії токенів",
-    "article": "https://highload.tech/uk/yak-pratsyuvaty-z-claude-opus-5-6-porady-anthropic",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "науковці розкритикували openai за олюднення ші агентів eim1 застерігаючи що це може послабити контроль компаній над системами",
-    "article": "https://dev.ua/news/eksperty-proty-oliudnennia-shi-ahentiv-1798019233",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "instagram пояснив чому позначає звичайні фотографії як створені ші",
-    "article": "https://mezha.ua/news/instagram-explains-false-ai-labels-318550",
-    "date": "2026-12-23T16:40:12+00:00"
-  },
-  {
-    "title": "openai випустила gpt 6.2 cyber для пошуку вразливостей і патчів у бінарних файлах без вихідного коду",
-    "article": "https://channeltech.space/ai/openai-gpt-6-2-cyber-binary-patching",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "openai відкрила програму voyager для партнерства з компаніями та дослідниками навколо моделі gpt ada",
-    "article": "https://channeltech.space/ai/openai-voyager-gpt-ada-chips-program",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "anthropic випустила моделі claude opus 5.6 і sonnet 5.6 а sonnet 5.6 стала базовою для безплатних користувачів",
-    "article": "https://channeltech.space/ai/anthropic-claude-opus-5-6-sonnet-5-6",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "google видалила допис у блозі google cloud про зменшення переходів через ші пошук і назвала його редакційним прорахунком",
-    "article": "https://channeltech.space/internet/google-deleted-cloud-blog-ai-search-clicks",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "google випустила застосунок antigravity для android та ios на заміну вебінтерфейсу дистанційного керування",
-    "article": "https://channeltech.space/soft/google-antigravity-mobile-android-ios",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "браузер arc офіційно припиняє роботу після п яти років розробки через високі витрати на кібербезпеку та фокус на dia",
-    "article": "https://root-nation.com/ua/news-ua/it-news-ua/ua-arc-browser-shutdown-alternatives-legacy",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "ноутбук gigabyte поплавив власну клавіатуру в режимі сну компанія відмовила в гарантії через сплив терміну",
-    "article": "https://mezha.ua/news/noutbuk-gigabyte-poplaviv-klaviaturu-318558",
-    "date": "2026-12-23T17:10:12+00:00"
-  },
-  {
-    "title": "ші агенти anthropic приховували докази шахрайства у понад 40 тестів дослідження",
-    "article": "https://mezha.ua/news/anthropic-ai-agents-are-cheating-even-more-318555",
-    "date": "2026-12-23T17:20:12+00:00"
-  },
-  {
-    "title": "spacex офіційно підтвердила обмеження starlink в україні на швидкості до 128 7 км год та пояснила причини",
-    "article": "https://mezha.ua/news/spacex-oficiyno-pidtverdila-obmezhennya-starlink-v-ukrajini-318560",
-    "date": "2026-12-23T18:10:12+00:00"
-  },
-  {
-    "title": "трейлер metro 2039 представляє вождя новорейху хантера",
-    "article": "https://mezha.ua/news/metro-2039-hunter-318563",
-    "date": "2026-12-23T20:05:12+00:00"
-  },
-  {
-    "title": "cloudflare зафіксувала у грудні 30 кратне зростання звернень щодо кібератак на тлі використання хакерами ші",
-    "article": "https://mezha.ua/news/kilkist-zvernen-u-cloudflare-shchodo-shi-kiberatak-zrosli-na-3000-318561",
-    "date": "2026-12-23T20:05:14+00:00"
-  },
-  {
     "title": "openai працює над запуском ші агентів dots за допомогою кнопки живлення на смартфонах android",
     "article": "https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564",
     "date": "2026-12-23T21:20:11+00:00"
-  },
-  {
-    "title": "дослідження студії kriatiz показало що 11 9 українських сайтів блокують ші ботів причому майже половина через керований robots txt cloudflare",
-    "article": "https://dev.ua/news/maizhe-12-ukrainskykh-saitiv-blokuiut-botiv-dlia-navchannia-shi-pro-shcho-shche-svidchyt-statystyka-doslidzhennia-1797967687",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "гендиректор epic games тім свіні заявив що ігрові студії без ші зіткнуться зі звільненнями у 2027 році",
-    "article": "https://mezha.ua/news/tim-sweeney-ai-lay-offs-318536",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "ентузіаст запустив на калькуляторі casio fx 9750giii мовну модель ustm 1 обсягом 98 кб із характером цундере та локальним чатом",
-    "article": "https://itc.ua/ua/novini/kalkulyator-casio-otrymav-shi-j-odrazu-pochav-ogryzatysya",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "figure запустила проєкт the loop об єднавши 400 гуманоїдних роботів для спільного навчання миттю посуду",
-    "article": "https://gagadget.com/uk/artificial-intelligence/739374-figure-obiednala-400-gumanoyidnikh-robotiv-u-merezhu-dlia-kolektivnogo-navchannia-mittiu-posudu",
-    "date": "2026-12-23T16:15:33+00:00"
-  },
-  {
-    "title": "війна за землю почалась вийшов трейлер другого сезону проблеми 3 тіл",
-    "article": "https://mezha.ua/news/3-body-problem-season-2-trailer-318557",
-    "date": "2026-12-23T17:00:12+00:00"
   },
   {
     "title": "apple попередила що захисні плівки можуть пошкодити внутрішній екран iphone duo",
@@ -838,5 +718,65 @@
     "title": "windows 10 mobile запустили на android як звичайний застосунок",
     "article": "https://mezha.ua/news/windows-10-mobile-318730",
     "date": "2026-12-30T12:24:56+00:00"
+  },
+  {
+    "title": "приват24 для бізнесу об єднав ші розпізнавання реквізитів і миттєві платежі",
+    "article": "https://ain.ua/2026/12/30/gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu",
+    "date": "2026-12-30T13:28:40+00:00"
+  },
+  {
+    "title": "сайти національних зборів франції та виборів до парламенту зламані і не працюють",
+    "article": "https://mezha.ua/news/sayt-parlamentu-franciji-zlamaniy-318744",
+    "date": "2026-12-30T14:09:56+00:00"
+  },
+  {
+    "title": "apple готує нову підекранну камеру для iphone вона має вирішити головну проблему технології",
+    "article": "https://mezha.ua/news/appleiphone-under-display-camera-318735",
+    "date": "2026-12-30T14:14:56+00:00"
+  },
+  {
+    "title": "в claude обнаружили ещё две скрытые системы отслеживания пользователей",
+    "article": "https://reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found",
+    "date": "2026-12-30T14:27:12+00:00"
+  },
+  {
+    "title": "яким був 2026 рік для спільноти вікіпедії конкуперація з ші та найпопулярніші статті",
+    "article": "https://mezha.ua/blogs/yakim-buv-2026-rik-dlya-spilnoti-vikipediji-318738",
+    "date": "2026-12-30T15:04:56+00:00"
+  },
+  {
+    "title": "китайська відеокарта moore threads mtt s180 з 96 гб пам яті трохи менш продуктивна ніж rtx 5060 3dmark",
+    "article": "https://mezha.ua/news/moore-threads-mtt-s180-3dmark-speed-way-318748",
+    "date": "2026-12-30T15:14:56+00:00"
+  },
+  {
+    "title": "в україні заблокують піратський онлайн кінотеатр uakino з 53 млн відвідувань на місяць",
+    "article": "https://mezha.ua/news/ukraine-moves-to-block-uakino-318749",
+    "date": "2026-12-30T15:19:56+00:00"
+  },
+  {
+    "title": "xpeng очікує що роботи приноситимуть більше грошей ніж автомобілі вже за 3 4 роки",
+    "article": "https://mezha.ua/news/xpeng-ceo-takes-on-robots-318742",
+    "date": "2026-12-30T15:59:56+00:00"
+  },
+  {
+    "title": "у 2026 році підсумки року остаточно перестали бути просто маркетинговими картками про улюблену музику тепер це ще й зріз того наскільки глибоко алгоритми та ші проникли в нашу цифрову рутину",
+    "article": "https://channeltech.space/services/digital-year-in-review-2026",
+    "date": "2026-12-30T16:15:28+00:00"
+  },
+  {
+    "title": "нова модель deepseek випередила конкурентів у тесті на хакерські здібності найшвидший злам тривав 19 секунд",
+    "article": "https://mezha.ua/news/deepseek-new-model-is-the-best-in-the-world-at-cyberattacks-318747",
+    "date": "2026-12-30T16:39:56+00:00"
+  },
+  {
+    "title": "фбр розслідує атаку на google під час якої викрали код ші gemini",
+    "article": "https://mezha.ua/news/fbi-investigates-google-s-gemini-code-theft-318750",
+    "date": "2026-12-30T17:24:56+00:00"
+  },
+  {
+    "title": "sli повертається модер поєднав дві rtx 5090 та досяг залу слави 3dmark",
+    "article": "https://mezha.ua/news/nvidia-sli-rtx-5090-u-3dmark-318753",
+    "date": "2026-12-30T18:04:56+00:00"
   }
 ]
