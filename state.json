@@ -1,45 +1,5 @@
 [
   {
-    "title": "помер клінт іствуд легенда вестернів зірка брудного гаррі та чотириразовий лауреат оскара",
-    "article": "https://mezha.ua/news/clint-eastwood-passed-away-318527",
-    "date": "2026-12-23T07:05:12+00:00"
-  },
-  {
-    "title": "математики сумніваються що openai та anthropic розуміють відкриття які генерує ші",
-    "article": "https://mezha.ua/news/sumnivi-matematikiv-shchodo-shi-vidkrittiv-openai-ta-anthropic-318526",
-    "date": "2026-12-23T07:40:12+00:00"
-  },
-  {
-    "title": "grammarly погодилася заплатити до 3 5 млн за ші поради від імені реальних авторів",
-    "article": "https://mezha.ua/news/grammarly-lawsuit-ai-review-318529",
-    "date": "2026-12-23T08:25:12+00:00"
-  },
-  {
-    "title": "весілля та донька ші експерти попереджають про ризики олюднення агентів",
-    "article": "https://mezha.ua/news/openai-wedding-concerns-318531",
-    "date": "2026-12-23T09:00:12+00:00"
-  },
-  {
-    "title": "андрій фурманець senior full stack engineer у folioflux створив mcp сервер щоб користувачі могли запитувати claude й chatgpt про свої фінанси та перевіряти звідки взялася кожна сума виявилося що авторизація потребує більше коду ніж самі інструменти а однакове підключення по різному працює в різних клієнтах",
-    "article": "https://dou.ua/goto/7pUp",
-    "date": "2026-12-23T10:00:06+00:00"
-  },
-  {
-    "title": "нова бібліотека jitnn дає змогу навчати та запускати нейромережі безпосередньо в jvm",
-    "article": "https://dou.ua/goto/n1xy",
-    "date": "2026-12-23T11:00:09+00:00"
-  },
-  {
-    "title": "андрій сильчук head of betting and gaming practice та head of r d center у dataart попереджає про атаку на skills sh зловмисники накрутили рейтинг тисячами підроблених скілів для ші агентів а понад 8000 уже містили шкідливий код агент міг сам запропонувати таку підробку коли ви шукали популярний інструмент",
-    "article": "https://dou.ua/goto/Icpd",
-    "date": "2026-12-23T12:00:10+00:00"
-  },
-  {
-    "title": "ну що ще один рік в it пережили",
-    "article": "https://dou.ua/goto/TLbj",
-    "date": "2026-12-23T14:00:04+00:00"
-  },
-  {
     "title": "lpddr5 у формфакторі sodimm longsys випустила модулі пам яті lpdimm",
     "article": "https://mezha.ua/news/lpddr5-u-formi-sodimm-longsys-lpdimm-318553",
     "date": "2026-12-23T15:05:12+00:00"
@@ -138,36 +98,6 @@
     "title": "openai працює над запуском ші агентів dots за допомогою кнопки живлення на смартфонах android",
     "article": "https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564",
     "date": "2026-12-23T21:20:11+00:00"
-  },
-  {
-    "title": "nasa терміново ремонтуватиме систему охолодження мкс астронавтам доведеться вийти у відкритий космос",
-    "article": "https://mezha.ua/news/nasa-iss-emergency-spacewalks-318537",
-    "date": "2026-12-23T11:40:12+00:00"
-  },
-  {
-    "title": "aurora silicon дозволяє запускати linux на macbook neo та інших комп ютерах apple",
-    "article": "https://mezha.ua/news/aurora-silicon-brings-linux-to-macs-318538",
-    "date": "2026-12-23T12:15:12+00:00"
-  },
-  {
-    "title": "whatsapp додає постквантове шифрування до особистих чатів",
-    "article": "https://mezha.ua/news/whatsapp-rolls-out-post-quantum-encryption-318541",
-    "date": "2026-12-23T12:50:12+00:00"
-  },
-  {
-    "title": "gta 6 запустили на steam deck та відтворили на тесті вагітності",
-    "article": "https://mezha.ua/news/gta-6-na-steam-deck-ta-na-testi-vagitnosti-318548",
-    "date": "2026-12-23T13:35:12+00:00"
-  },
-  {
-    "title": "anthropic дозволила claude використовувати паролі користувачів для входу на сайти",
-    "article": "https://mezha.ua/news/claude-can-now-save-and-use-passwords-318543",
-    "date": "2026-12-23T14:10:12+00:00"
-  },
-  {
-    "title": "google видалила блог у якому визнала що ші пошук зменшує кількість переходів на вебсайти",
-    "article": "https://mezha.ua/news/google-admitted-that-ai-cuts-traffic-and-deleted-the-blog-318545",
-    "date": "2026-12-23T14:45:12+00:00"
   },
   {
     "title": "дослідження студії kriatiz показало що 11 9 українських сайтів блокують ші ботів причому майже половина через керований robots txt cloudflare",
@@ -888,5 +818,25 @@
     "title": "withings заблокувала grapheneos для своїх смартгодинників розробники ос закликають вимагати повернення коштів",
     "article": "https://mezha.ua/news/withings-issues-with-grapheneos-318687",
     "date": "2026-12-29T12:42:44+00:00"
+  },
+  {
+    "title": "юрій андрійко full stack ai engineer продовжує серію про робота під керуванням claude у шостій частині він дозволяє їй самій вирішувати куди їхати й що роздивлятися за 15 хвилин вона встигає в їхати у стіну прийняти кота за капці та виїхати за поріг",
+    "article": "https://dou.ua/goto/QIog",
+    "date": "2026-12-30T08:00:08+00:00"
+  },
+  {
+    "title": "архіви fox 360 градусна тронна зала та понад 500 акторів масовки як знімали нових месників",
+    "article": "https://mezha.ua/blogs/yak-marvel-studios-stvoryuvala-avengers-doomsday-318729",
+    "date": "2026-12-30T12:04:56+00:00"
+  },
+  {
+    "title": "друзі 2027 рік невпинно наближається тож пропонуємо заглянути в цифрове майбутнє та дізнатися кому варто остерігатися фішингових повідомлень кому не довіряти підозрілим посиланням а кому час змінити пароль",
+    "article": "",
+    "date": "2026-12-30T12:15:37+00:00"
+  },
+  {
+    "title": "windows 10 mobile запустили на android як звичайний застосунок",
+    "article": "https://mezha.ua/news/windows-10-mobile-318730",
+    "date": "2026-12-30T12:24:56+00:00"
   }
 ]
