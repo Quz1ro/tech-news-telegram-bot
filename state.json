@@ -1,115 +1,5 @@
 [
   {
-    "title": "адвент календарі бувають і для net розробників",
-    "article": "https://dou.ua/goto/s0R4",
-    "date": "2026-12-24T10:00:04+00:00"
-  },
-  {
-    "title": "удобная платёжка для telegram проектов",
-    "article": "https://platega.com/ru",
-    "date": "2026-12-24T10:58:44+00:00"
-  },
-  {
-    "title": "lg переробить головний екран webos фільми й серіали можна буде обирати без запуску окремих застосунків",
-    "article": "https://mezha.ua/news/lg-webos-update-318569",
-    "date": "2026-12-24T11:45:12+00:00"
-  },
-  {
-    "title": "як створити криптографічну бібліотеку що працюватиме на різних платформах dart віталій маліборський розповідає про її архітектуру вибір алгоритмів і тестування за офіційними векторами а ще пояснює чому вирішив писати бібліотеку з нуля та що планує зробити перед стабільним релізом",
-    "article": "https://dou.ua/goto/cnwq",
-    "date": "2026-12-24T12:00:06+00:00"
-  },
-  {
-    "title": "nvidia app близько 30 000 разів перезаписує каталог галереї після створення скриншоту 1 тб даних на тиждень",
-    "article": "https://mezha.ua/news/nvidia-app-30-000-raziv-perezapisuye-katalog-galereji-318578",
-    "date": "2026-12-24T12:25:12+00:00"
-  },
-  {
-    "title": "чому два розробники з одного монорепозиторію можуть отримувати різні результати від claude code",
-    "article": "https://dou.ua/goto/VTuB",
-    "date": "2026-12-24T13:01:05+00:00"
-  },
-  {
-    "title": "google додала у now playing на pixel огляд розпізнаних пісень",
-    "article": "https://mezha.ua/news/pixel-now-playing-adds-song-overviews-318568",
-    "date": "2026-12-24T13:05:12+00:00"
-  },
-  {
-    "title": "ігрова індустрія у 2026 році пк та консолі проти мобільних ігор тотальна перемога gta vi та інші тренди",
-    "article": "https://mezha.ua/blogs/igrova-industriya-u-2026-roci-u-cifrah-318589",
-    "date": "2026-12-24T13:15:12+00:00"
-  },
-  {
-    "title": "1password позбавиться робочих пк з linux після останнього зламу",
-    "article": "https://mezha.ua/news/1password-pozbavlyayetsya-linux-318579",
-    "date": "2026-12-24T13:45:12+00:00"
-  },
-  {
-    "title": "відкриваємо святковий збір із розіграшем ігрового пк за донат",
-    "article": "https://send.monobank.ua/jar/6KgyzpWXmN",
-    "date": "2026-12-24T13:52:34+00:00"
-  },
-  {
-    "title": "друге покоління iphone duo отримає набір камер у стилі iphone 18 pro",
-    "article": "https://mezha.ua/news/iphone-duo-2-to-get-iphone-18-pro-style-cameras-318577",
-    "date": "2026-12-24T14:25:12+00:00"
-  },
-  {
-    "title": "aether дозволяє запускати android додатки на mac без емулятора",
-    "article": "https://mezha.ua/news/aether-let-you-run-android-apps-on-macos-318583",
-    "date": "2026-12-24T15:05:12+00:00"
-  },
-  {
-    "title": "книги одяг та техніка що українці найчастіше шукали продавали й купували на olx у 2026 році",
-    "article": "https://mezha.ua/news/shcho-ukrajinci-shukali-prodavali-y-kupuvali-na-olx-u-2026-roci-318575",
-    "date": "2026-12-24T09:10:12+00:00"
-  },
-  {
-    "title": "xiaomi 18 pro дві камери leica по 200 мп і додатковий екран",
-    "article": "https://youtube.com/watch?v=1Q7bKap6aSE",
-    "date": "2026-12-24T09:10:14+00:00"
-  },
-  {
-    "title": "youtube music додав повноекранні обкладинки та дозволив закріпити контент в бібліотеці",
-    "article": "https://mezha.ua/news/youtube-music-adds-fullscreen-art-318567",
-    "date": "2026-12-24T09:55:12+00:00"
-  },
-  {
-    "title": "україна посіла четверте місце в європі за розвитком відкритих даних",
-    "article": "https://mezha.ua/news/ukraine-is-4th-in-europe-in-open-data-maturity-2026-318580",
-    "date": "2026-12-24T10:25:12+00:00"
-  },
-  {
-    "title": "користувачі steam не запускають 44 ігор що придбають",
-    "article": "https://mezha.ua/blogs/koristuvachi-steam-ne-grayut-u-44-igor-shcho-kupuyut-318582",
-    "date": "2026-12-24T10:45:12+00:00"
-  },
-  {
-    "title": "doom 3 запустили на 3d принтері зі швидкістю близько 30 кадрів за секунду",
-    "article": "https://mezha.ua/news/doom-3-on-3d-printer-318570",
-    "date": "2026-12-24T11:10:12+00:00"
-  },
-  {
-    "title": "mits capital отримали відзнаку стратегічна інвестиція на ain awards 2026",
-    "article": "https://facebook.com/ainukraine?locale=uk_UA",
-    "date": "2026-12-24T15:33:00+00:00"
-  },
-  {
-    "title": "take two закрила порт gta 6 на пк vodka",
-    "article": "https://mezha.ua/news/take-two-zakrila-port-gta-6-na-pk-vodka-318593",
-    "date": "2026-12-24T15:40:12+00:00"
-  },
-  {
-    "title": "остання steamos preview впроваджує стабільну роботу відеокарт nvidia",
-    "article": "https://mezha.ua/news/steamos-vprovadzhuye-stabilnu-robotu-nvidia-318585",
-    "date": "2026-12-24T15:40:15+00:00"
-  },
-  {
-    "title": "у канадських наркоторговців вилучили копії клинків хаосу з god of war",
-    "article": "https://mezha.ua/news/drug-dealers-had-chaos-blades-from-god-of-war-games-318584",
-    "date": "2026-12-24T16:20:12+00:00"
-  },
-  {
     "title": "чому запити claude отримували відмови поки chatgpt проходив без проблем артур таратасюк розповідає як команда аналізувала серверні логи шести сайтів виправляла помилку перевірки ip адрес і шукала причину 107 невдалих запитів claude user",
     "article": "https://dou.ua/goto/fVyT",
     "date": "2026-12-24T17:00:03+00:00"
@@ -128,26 +18,6 @@
     "title": "openai додала генерацію звуків у chatgpt і codex для користувачів платних тарифів",
     "article": "https://mezha.ua/news/openai-dodala-u-chatgpt-ta-codex-funkciyu-generaciji-zvukiv-318597",
     "date": "2026-12-24T22:10:12+00:00"
-  },
-  {
-    "title": "федоров назвав третього співвласника mission defense partners це його колишній радник з міноборони",
-    "article": "https://dou.ua/lenta/news/fedorov-named-the-third-co-owner-of-mdp",
-    "date": "2026-12-24T10:39:29+02:00"
-  },
-  {
-    "title": "openai шукає директора для роботи з україною які умови та вимоги до кандидатів",
-    "article": "https://dou.ua/lenta/news/open-ai-hiring-an-account-director",
-    "date": "2026-12-24T11:50:53+02:00"
-  },
-  {
-    "title": "spacex підтвердила що навмисно обмежила starlink в україні що зроблять натомість",
-    "article": "https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions",
-    "date": "2026-12-24T12:58:25+02:00"
-  },
-  {
-    "title": "компанія spd technology скорочує 26 інженерів і продакт менеджерів у чому причина",
-    "article": "https://dou.ua/lenta/news/spd-technology-layoffs",
-    "date": "2026-12-24T15:31:09+02:00"
   },
   {
     "title": "apple tv закрила одразу 8 серіалів деякі залишилися без фіналу",
@@ -813,5 +683,65 @@
     "title": "навіщо телевізору кольорова підсвітка огляд samsung micro rgb r95h 75",
     "article": "https://mezha.ua/reviews/oglyad-samsung-micro-rgb-r95h-75-318682",
     "date": "2026-12-31T08:04:56+00:00"
+  },
+  {
+    "title": "фбр розслідує викрадення коду двох ші моделей google gemini 4 hydrogen і carbon",
+    "article": "https://ain.ua/2026/12/31/fbr-rozsliduje-vikradennia-kodu-dvox-si-modelei-google-shho-vidomo",
+    "date": "2026-12-31T09:59:20+00:00"
+  },
+  {
+    "title": "1 млн нових користувачів 66 млн підписів та 52 тис одружень дія підвела підсумки 2026 року",
+    "article": "https://mezha.ua/news/diia-2026-summary-318776",
+    "date": "2026-12-31T11:24:59+00:00"
+  },
+  {
+    "title": "погані ігри були завжди ceo epic games не переймається через низькоякісні ші ігри",
+    "article": "https://mezha.ua/news/epic-games-ceo-on-ai-generated-games-318767",
+    "date": "2026-12-31T12:14:56+00:00"
+  },
+  {
+    "title": "незалежний браузер ladybird достроково випустили для windows",
+    "article": "https://mezha.ua/news/ladybird-arrives-on-windows-318759",
+    "date": "2026-12-31T12:49:56+00:00"
+  },
+  {
+    "title": "смартфон honor x90 pro max з акумулятором 13 500 ма год потрапив до книги рекордів гіннеса",
+    "article": "https://mezha.ua/news/honor-x90-pro-max-13500-mah-guinnes-318779",
+    "date": "2026-12-31T13:19:56+00:00"
+  },
+  {
+    "title": "android версія google antigravity зібрала понад мільйон завантажень менш ніж за два тижні",
+    "article": "https://mezha.ua/news/google-antigravity-1-mil-downloads-on-android-318770",
+    "date": "2026-12-31T13:29:56+00:00"
+  },
+  {
+    "title": "антон ісаєв розповідає як експеримент із ші переріс в open source менеджер підключень rustconn із понад 300 релізами",
+    "article": "https://dou.ua/goto/AkCq",
+    "date": "2026-12-31T14:02:02+00:00"
+  },
+  {
+    "title": "новий спосіб розгону модери розблоковують cuda ядра на rtx 4080 gtx 1650 та інших відеокартах",
+    "article": "https://mezha.ua/news/moderi-rozblokovuyut-cuda-yadra-na-rtx-4080-318778",
+    "date": "2026-12-31T14:09:59+00:00"
+  },
+  {
+    "title": "snapchat обмежить використання платформи для підлітків до 90 хвилин на день",
+    "article": "https://mezha.ua/news/snapchat-to-limit-teens-to-90-minutes-daily-318758",
+    "date": "2026-12-31T14:54:56+00:00"
+  },
+  {
+    "title": "з прийдешнім новим роком підбиваючи підсумки зазначу що попри всі складнощі цього року mezha ua вдалося досягти хороших результатів у 2026 році сайт отримав майже 29 млн переглядів на 16 більше ніж торік кількість сесій зросла на 14 до 21 1 млн",
+    "article": "https://mezha.ua/blogs/z-priydeshnim-novim-rokom-318766",
+    "date": "2026-12-31T15:34:56+00:00"
+  },
+  {
+    "title": "anthropic готова сповільнити розробку ші заради захисту від хакерів",
+    "article": "https://mezha.ua/news/anthropic-slow-down-ai-318775",
+    "date": "2026-12-31T15:39:56+00:00"
+  },
+  {
+    "title": "після оновлення galaxy watch почали занижувати показники варіабельності серцевого ритму",
+    "article": "https://mezha.ua/news/galaxy-watch-bug-318769",
+    "date": "2026-12-31T16:19:56+00:00"
   }
 ]
