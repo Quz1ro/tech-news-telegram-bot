@@ -1,15 +1,5 @@
 [
   {
-    "title": "openai працює над запуском ші агентів dots за допомогою кнопки живлення на смартфонах android",
-    "article": "https://mezha.ua/news/openai-dozvolit-aktivuvati-dots-cherez-knopku-zhivlennya-android-smartfona-318564",
-    "date": "2026-12-23T21:20:11+00:00"
-  },
-  {
-    "title": "apple попередила що захисні плівки можуть пошкодити внутрішній екран iphone duo",
-    "article": "https://mezha.ua/news/apple-zahisni-plivki-mozhut-poshkoditi-vnutrishniy-ekran-iphone-duo-318565",
-    "date": "2026-12-23T21:55:12+00:00"
-  },
-  {
     "title": "tesla продала перший cybercab приватному покупцеві авто саме доїхало до його будинку",
     "article": "https://mezha.ua/news/first-tesla-cybercab-sold-318572",
     "date": "2026-12-24T07:10:12+00:00"
@@ -778,5 +768,50 @@
     "title": "sli повертається модер поєднав дві rtx 5090 та досяг залу слави 3dmark",
     "article": "https://mezha.ua/news/nvidia-sli-rtx-5090-u-3dmark-318753",
     "date": "2026-12-30T18:04:56+00:00"
+  },
+  {
+    "title": "claude блокує запити науковця чия програма допомогла anthropic зробити відкриття",
+    "article": "https://mezha.ua/news/claude-researcher-free-tool-318728",
+    "date": "2026-12-30T11:04:56+00:00"
+  },
+  {
+    "title": "чи забере ші роботу і що буде з джуніорами новий випуск подкасту сигнал і шум з головою microsoft в україні",
+    "article": "https://mezha.ua/blogs/chi-zabere-shi-robotu-i-shcho-bude-z-dzhuniorami-noviy-vipusk-podkastu-signal-i-shum-z-golovoyu-microsoft-v-ukrajini-318736",
+    "date": "2026-12-30T11:24:56+00:00"
+  },
+  {
+    "title": "маск міг обмежити роботу starshield в україні після погроз кремля збити супутники starlink змі",
+    "article": "https://mezha.ua/news/starlink-ukraine-restrict-318737",
+    "date": "2026-12-30T11:44:56+00:00"
+  },
+  {
+    "title": "як розумні розетки ajax socket і outlet бережуть техніку під час відключень світла",
+    "article": "https://mezha.ua/video/videooglyad-rozumnih-rozetok-ajax-socket-jeweller-ta-ajax-outlet-jeweller-318739",
+    "date": "2026-12-30T13:04:56+00:00"
+  },
+  {
+    "title": "gsc game world оприлюднила тизер другого доповнення до s t a l k e r 2",
+    "article": "https://mezha.ua/news/gsc-game-world-pokazala-tizer-novogo-dopovnennya-do-s-t-a-l-k-e-r-2-318741",
+    "date": "2026-12-30T13:34:56+00:00"
+  },
+  {
+    "title": "google тестує голосове керування застосунками android через gemini live",
+    "article": "https://mezha.ua/news/gemini-live-may-control-apps-318725",
+    "date": "2026-12-30T13:49:56+00:00"
+  },
+  {
+    "title": "samsung запускає функцію слухового апарату для galaxy buds pro",
+    "article": "https://mezha.ua/news/samsung-galaxy-buds-pro-hearing-aid-feature-318734",
+    "date": "2026-12-30T13:59:56+00:00"
+  },
+  {
+    "title": "spacex рік навчала grok на результатах claude доки anthropic не прикрила лавочку nyt",
+    "article": "https://mezha.ua/news/spacex-rik-navchala-grok-na-rezultatah-claude-318755",
+    "date": "2026-12-30T23:14:56+00:00"
+  },
+  {
+    "title": "до 100 000 суд попередньо визнав неконституційною платню за ранній доступ до постів трампа у truth social",
+    "article": "https://mezha.ua/news/sud-viznav-nekonstituciynoyu-platnyu-za-ranniy-dostup-do-trampa-u-truth-social-318756",
+    "date": "2026-12-31T00:09:56+00:00"
   }
 ]
