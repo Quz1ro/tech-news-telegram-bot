@@ -1,20 +1,5 @@
 [
   {
-    "title": "tesla продала перший cybercab приватному покупцеві авто саме доїхало до його будинку",
-    "article": "https://mezha.ua/news/first-tesla-cybercab-sold-318572",
-    "date": "2026-12-24T07:10:12+00:00"
-  },
-  {
-    "title": "сем альтман пропонує створити в сша регулятора для найпотужніших моделей ші",
-    "article": "https://mezha.ua/news/open-ai-federal-ai-control-318571",
-    "date": "2026-12-24T07:55:12+00:00"
-  },
-  {
-    "title": "цього разу claude нарешті отримала зір і одразу в їхала в коробку",
-    "article": "https://dou.ua/goto/Bco7",
-    "date": "2026-12-24T08:00:09+00:00"
-  },
-  {
     "title": "адвент календарі бувають і для net розробників",
     "article": "https://dou.ua/goto/s0R4",
     "date": "2026-12-24T10:00:04+00:00"
@@ -143,11 +128,6 @@
     "title": "openai додала генерацію звуків у chatgpt і codex для користувачів платних тарифів",
     "article": "https://mezha.ua/news/openai-dodala-u-chatgpt-ta-codex-funkciyu-generaciji-zvukiv-318597",
     "date": "2026-12-24T22:10:12+00:00"
-  },
-  {
-    "title": "майже 3000 джуніорів в іт та оборонці хто найбільше наймав у 2026 і які ролі найпопулярніші",
-    "article": "https://dou.ua/lenta/articles/junior-analytics-2026",
-    "date": "2026-12-24T10:00:07+02:00"
   },
   {
     "title": "федоров назвав третього співвласника mission defense partners це його колишній радник з міноборони",
@@ -813,5 +793,25 @@
     "title": "до 100 000 суд попередньо визнав неконституційною платню за ранній доступ до постів трампа у truth social",
     "article": "https://mezha.ua/news/sud-viznav-nekonstituciynoyu-platnyu-za-ranniy-dostup-do-trampa-u-truth-social-318756",
     "date": "2026-12-31T00:09:56+00:00"
+  },
+  {
+    "title": "джеймс кемерон виграв суд у справі про використання зовнішності акторки для створення нейтірі в аватарі",
+    "article": "https://mezha.ua/news/dzheyms-kemeron-sud-avatar-318760",
+    "date": "2026-12-31T01:44:56+00:00"
+  },
+  {
+    "title": "вісім літературних премій за рік австралійського письменника підозрюють у написанні творів за допомогою ші",
+    "article": "https://mezha.ua/news/writer-ai-usage-318764",
+    "date": "2026-12-31T07:14:56+00:00"
+  },
+  {
+    "title": "хакери намагалися атакувати anthropic одночасно з викраденням коду gemini",
+    "article": "https://mezha.ua/news/anthropic-foils-hacking-attempts-318757",
+    "date": "2026-12-31T07:54:56+00:00"
+  },
+  {
+    "title": "навіщо телевізору кольорова підсвітка огляд samsung micro rgb r95h 75",
+    "article": "https://mezha.ua/reviews/oglyad-samsung-micro-rgb-r95h-75-318682",
+    "date": "2026-12-31T08:04:56+00:00"
   }
 ]
