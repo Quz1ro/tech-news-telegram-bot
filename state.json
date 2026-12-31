@@ -1,25 +1,5 @@
 [
   {
-    "title": "чому запити claude отримували відмови поки chatgpt проходив без проблем артур таратасюк розповідає як команда аналізувала серверні логи шести сайтів виправляла помилку перевірки ip адрес і шукала причину 107 невдалих запитів claude user",
-    "article": "https://dou.ua/goto/fVyT",
-    "date": "2026-12-24T17:00:03+00:00"
-  },
-  {
-    "title": "акції xerox злетіли на 110 оскільки інвестори вбачають у паперових документах захист від ші кібератак",
-    "article": "https://mezha.ua/news/akciji-xerox-zrosli-na-110-cherez-zrostannya-kilkosti-ai-kiberatak-318594",
-    "date": "2026-12-24T20:35:12+00:00"
-  },
-  {
-    "title": "roblox виплатить 75 млн для врегулювання позову щодо безпеки дітей",
-    "article": "https://mezha.ua/news/roblox-viplatit-75-mln-dlya-vregulyuvannya-pozovu-shchodo-bezpeki-ditey-318595",
-    "date": "2026-12-24T21:25:12+00:00"
-  },
-  {
-    "title": "openai додала генерацію звуків у chatgpt і codex для користувачів платних тарифів",
-    "article": "https://mezha.ua/news/openai-dodala-u-chatgpt-ta-codex-funkciyu-generaciji-zvukiv-318597",
-    "date": "2026-12-24T22:10:12+00:00"
-  },
-  {
     "title": "apple tv закрила одразу 8 серіалів деякі залишилися без фіналу",
     "article": "https://mezha.ua/news/apple-tv-drops-eight-shows-318599",
     "date": "2026-12-25T07:38:23+00:00"
@@ -743,5 +723,30 @@
     "title": "після оновлення galaxy watch почали занижувати показники варіабельності серцевого ритму",
     "article": "https://mezha.ua/news/galaxy-watch-bug-318769",
     "date": "2026-12-31T16:19:56+00:00"
+  },
+  {
+    "title": "ghost of yōtei legends kena bridge of spirits і party animals ігри ps plus у січні 2027 го",
+    "article": "https://mezha.ua/news/ps-plus-jan-2027-318761",
+    "date": "2026-12-31T08:39:56+00:00"
+  },
+  {
+    "title": "першим електромобілем volkswagen із технологіями rivian стане id up",
+    "article": "https://mezha.ua/news/volkswagen-id-up-stane-pershim-elektromobilem-brendu-z-tehnologiyami-rivian-318763",
+    "date": "2026-12-31T09:19:56+00:00"
+  },
+  {
+    "title": "анб назвало алгоритми шифрування які радить замінити через відкриття ші",
+    "article": "https://mezha.ua/news/nsa-vulnerable-cryptographic-algorithms-318768",
+    "date": "2026-12-31T09:59:56+00:00"
+  },
+  {
+    "title": "трамп підписав закон про заборону китайських авто у сша щонайменше до 2042 року",
+    "article": "https://mezha.ua/news/zaborona-kitayskih-avto-u-ssha-do-2042-roku-318772",
+    "date": "2026-12-31T10:44:56+00:00"
+  },
+  {
+    "title": "з явились нові подробиці про фітнес трекер samsung galaxy fit4 який можуть представити вже в січні",
+    "article": "https://mezha.ua/news/rozkriti-novi-podrobici-pro-fitnes-treker-samsung-galaxy-fit4-318780",
+    "date": "2026-12-31T19:14:56+00:00"
   }
 ]
