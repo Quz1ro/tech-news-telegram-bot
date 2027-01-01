@@ -1,30 +1,5 @@
 [
   {
-    "title": "apple tv закрила одразу 8 серіалів деякі залишилися без фіналу",
-    "article": "https://mezha.ua/news/apple-tv-drops-eight-shows-318599",
-    "date": "2026-12-25T07:38:23+00:00"
-  },
-  {
-    "title": "xiaomi 18 pro компактний флагман із додатковим дисплеєм та камерами leica",
-    "article": "https://mezha.ua/reviews/oglyad-xiaomi-18-pro-318309",
-    "date": "2026-12-25T08:03:23+00:00"
-  },
-  {
-    "title": "возможно следующим флагманом google станет gemini 4 neon 2 вместо ожидаемого krypton",
-    "article": "",
-    "date": "2026-12-25T08:51:26+00:00"
-  },
-  {
-    "title": "google сделала рождественский подарок пользователям antigravity",
-    "article": "https://funpay.com/go/NeurobatyaTGgemini",
-    "date": "2026-12-25T08:59:06+00:00"
-  },
-  {
-    "title": "openai шукає фахівця для співпраці з урядом україни які вимоги",
-    "article": "https://mezha.ua/news/openai-regional-director-ukraine-318598",
-    "date": "2026-12-25T09:23:23+00:00"
-  },
-  {
     "title": "у нідерландах заборонили продаж розумних окулярів meta",
     "article": "https://mezha.ua/news/meta-glasses-sales-halted-in-netherlands-318596",
     "date": "2026-12-25T12:13:22+00:00"
@@ -48,16 +23,6 @@
     "title": "цього тижня в рубриці пет проєкт друга спільноти dou антона калакуцького",
     "article": "https://dou.ua/goto/13Iu",
     "date": "2026-12-25T16:03:03+00:00"
-  },
-  {
-    "title": "відмовляють у роботі через місце проживання як зараз живеться айтівцям у запоріжжі",
-    "article": "https://dou.ua/lenta/articles/life-in-zaporizhzhia-winter-2026",
-    "date": "2026-12-25T10:00:06+02:00"
-  },
-  {
-    "title": "nodera group колишня develux скоротила команду майже на 40 що говорять у компанії",
-    "article": "https://dou.ua/lenta/news/nodera-group-layoffs",
-    "date": "2026-12-25T11:49:52+02:00"
   },
   {
     "title": "ai прискорює власний розвиток нові моделі квантові загрози та відкриття ai шумлять 11",
@@ -773,5 +738,10 @@
     "title": "український іт експорт у листопаді скоротився майже на 6 аналізуємо цифри нбу",
     "article": "https://dou.ua/lenta/news/it-export-november-2026",
     "date": "2026-12-31T15:39:41+02:00"
+  },
+  {
+    "title": "як it компанії вітають із зимовими святами фотоогляд подарунків",
+    "article": "https://dou.ua/lenta/articles/it-companies-holiday-gifts-2026",
+    "date": "2027-01-01T10:00:06+02:00"
   }
 ]
