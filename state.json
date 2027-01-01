@@ -1,35 +1,5 @@
 [
   {
-    "title": "у нідерландах заборонили продаж розумних окулярів meta",
-    "article": "https://mezha.ua/news/meta-glasses-sales-halted-in-netherlands-318596",
-    "date": "2026-12-25T12:13:22+00:00"
-  },
-  {
-    "title": "windows 11 у 2027 році ще менше споживання пам яті нативний nvme та інші покращення",
-    "article": "https://mezha.ua/news/windows-11-u-2027-roci-pam-yat-ta-nvme-318605",
-    "date": "2026-12-25T14:03:23+00:00"
-  },
-  {
-    "title": "макети iphone 18 iphone 18e та iphone air 2 у фінальному дизайні з явились на фото",
-    "article": "https://mezha.ua/news/maketi-iphone-18-iphone-18e-ta-iphone-air-2-z-yavilis-v-interneti-318604",
-    "date": "2026-12-25T14:28:23+00:00"
-  },
-  {
-    "title": "довгі пости в x тепер можуть робити всі користувачі",
-    "article": "https://mezha.ua/news/x-articles-available-for-all-318607",
-    "date": "2026-12-25T14:58:23+00:00"
-  },
-  {
-    "title": "цього тижня в рубриці пет проєкт друга спільноти dou антона калакуцького",
-    "article": "https://dou.ua/goto/13Iu",
-    "date": "2026-12-25T16:03:03+00:00"
-  },
-  {
-    "title": "ai прискорює власний розвиток нові моделі квантові загрози та відкриття ai шумлять 11",
-    "article": "https://dou.ua/lenta/articles/ai-tools-11",
-    "date": "2026-12-25T13:00:07+02:00"
-  },
-  {
     "title": "менше люті більше буденності огляд мультфільму angry birds у кіно 3 the angry birds movie 3",
     "article": "https://mezha.ua/reviews/oglyad-multfilmu-angry-birds-u-kino-3-the-angry-birds-movie-3-318608",
     "date": "2026-12-26T07:31:51+00:00"
@@ -743,5 +713,25 @@
     "title": "як it компанії вітають із зимовими святами фотоогляд подарунків",
     "article": "https://dou.ua/lenta/articles/it-companies-holiday-gifts-2026",
     "date": "2027-01-01T10:00:06+02:00"
+  },
+  {
+    "title": "tesla показала optimus gen 3 роботи грають у футбол переносять меблі та працюють без дистанційного керування",
+    "article": "https://mezha.ua/news/tesla-pokazala-robotiv-optimus-gen-3-318774",
+    "date": "2027-01-01T12:24:56+00:00"
+  },
+  {
+    "title": "як запустити локальні llm з erlang otp без облікового запису openai",
+    "article": "https://dou.ua/goto/ddxy",
+    "date": "2027-01-01T13:01:03+00:00"
+  },
+  {
+    "title": "платіжний qr код може бути звичайним посиланням із закодованими реквізитами але за ним ховаються обмеження довжини кодування контрольних цифр і навіть апострофів",
+    "article": "https://dou.ua/goto/eE1d",
+    "date": "2027-01-01T15:01:01+00:00"
+  },
+  {
+    "title": "anthropic понад 2 роки ненавмисно передавала геолокацію користувачів та назви чатів claude сторонній компанії",
+    "article": "https://mezha.ua/news/anthropic-shared-claude-data-with-sift-318784",
+    "date": "2027-01-01T18:19:56+00:00"
   }
 ]
